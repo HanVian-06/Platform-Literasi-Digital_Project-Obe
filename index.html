@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Platform Literasi Digital Mahasiswa</title>
+    <meta
+      name="description"
+      content="Platform edukasi literasi digital mahasiswa — Gelar Karya OBE Informatika FTIK UPS Tegal 2026: 10 artikel tepercaya, 10 istilah digital, etika Pancasila, dan kuis interaktif berperingkat."
+    />
+    <meta property="og:title" content="Platform Literasi Digital Mahasiswa" />
+    <meta
+      property="og:description"
+      content="Platform edukasi literasi digital mahasiswa — Gelar Karya OBE Informatika FTIK UPS Tegal 2026: 10 artikel tepercaya, 10 istilah digital, etika Pancasila, dan kuis interaktif berperingkat."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1D4ED8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="LitDigital" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="pwa-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="pwa-512x512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      /* Terapkan tema gelap/terang & bersihkan cache Service Worker versi lama */
+      (function () {
+        try {
+          if (localStorage.getItem('pldm_theme_v1') === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+          var savedLang = localStorage.getItem('pldm_language_v1');
+          if (savedLang === 'en' || savedLang === 'id') {
+            document.documentElement.lang = savedLang;
+          }
+          if (localStorage.getItem('pldm_device_user_v1')) {
+            document.documentElement.classList.add('has-saved-user');
+          }
+        } catch (e) {
+          /* Abaikan jika penyimpanan dibatasi browser */
+        }
+
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.getRegistrations().then(function (regs) {
+            regs.forEach(function (reg) {
+              reg.unregister();
+            });
+          }).catch(function () {});
+        }
+        if ('caches' in window) {
+          caches.keys().then(function (keys) {
+            keys.forEach(function (key) {
+              if (key.indexOf('workbox') !== -1 || key.indexOf('vite') !== -1) {
+                caches.delete(key);
+              }
+            });
+          }).catch(function () {});
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- =====================================================================
+         1. HALAMAN ONBOARDING INPUT NAMA (Tanpa logo di dalam kotak)
+         ===================================================================== -->
+    <div id="screen-onboarding" class="onboarding-shell" data-testid="screen-onboarding">
+      <header class="onboarding-topbar">
+        <div class="onboarding-brand">
+          <img
+            src="icon.svg"
+            alt="Literasi Digital"
+            class="brand-icon"
+            width="36"
+            height="36"
+          />
+          <span class="brand-text" data-i18n="brandShort">Literasi Digital</span>
+        </div>
+
+        <div class="onboarding-controls">
+          <div
+            class="onboarding-lang-group"
+            role="group"
+            aria-label="Bahasa"
+            id="onboarding-lang-group"
+          >
+            <button
+              type="button"
+              class="onboarding-lang-btn is-active"
+              data-lang-btn="id"
+              aria-pressed="true"
+            >
+              ID
+            </button>
+            <button
+              type="button"
+              class="onboarding-lang-btn"
+              data-lang-btn="en"
+              aria-pressed="false"
+            >
+              EN
+            </button>
+          </div>
+
+          <button
+            type="button"
+            id="onboarding-theme-btn"
+            class="icon-square-btn"
+            aria-label="Ubah mode gelap atau terang"
+          >
+            <span id="onboarding-theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </header>
+
+      <main class="onboarding-main">
+        <section class="onboarding-card" aria-labelledby="onboarding-heading">
+          <h1 id="onboarding-heading" class="onboarding-heading">
+            Selamat Datang di Platform Literasi Digital
+          </h1>
+          <p id="onboarding-desc" class="onboarding-desc">
+            Masukkan nama Anda untuk memulai. Nama ini tersimpan otomatis di perangkat ini dan akan digunakan pada papan skor kuis.
+          </p>
+
+          <form id="onboarding-form" class="onboarding-form" novalidate>
+            <div class="form-group">
+              <label for="onboarding-name-input" id="onboarding-name-label" class="form-label">
+                Nama User
+              </label>
+              <div class="input-with-icon">
+                <span class="input-icon-left" aria-hidden="true">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <input
+                  id="onboarding-name-input"
+                  name="playerName"
+                  type="text"
+                  autocomplete="name"
+                  maxlength="40"
+                  placeholder="Masukkan nama anda"
+                  class="text-input"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="onboarding-error" class="form-error" role="alert" hidden></p>
+            </div>
+
+            <button type="submit" id="onboarding-submit-btn" class="btn-primary btn-full">
+              <span id="onboarding-submit-text">Masuk ke Platform</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+          </form>
+
+          <div class="onboarding-note">
+            <svg class="onboarding-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 16v-4"></path>
+              <path d="M12 8h.01"></path>
+            </svg>
+            <span id="onboarding-device-note">
+              Nama dapat diganti kapan saja melalui menu pojok kanan atas, dan skor leaderboard milikmu akan otomatis menyesuaikan dengan nama baru.
+            </span>
+          </div>
+        </section>
+      </main>
+
+      <footer class="onboarding-footer">
+        <p>
+          <strong class="footer-brand" data-i18n="footerBrand">Platform Literasi Digital</strong>
+          • <span data-i18n="footerSubtitle">Gelaran OBE • Prodi Informatika</span>
+        </p>
+      </footer>
+    </div>
+
+    <!-- =====================================================================
+         2. KERANGKA UTAMA APLIKASI (TopNav, Konten Utama, Footer, Mobile Nav)
+         ===================================================================== -->
+    <div id="screen-main-app" class="app-shell" data-testid="screen-main-app" hidden>
+      <!-- Bilah Navigasi Atas (Sticky) -->
+      <header class="top-header">
+        <div class="top-header-inner">
+          <!-- Logo Kiri Atas -->
+          <button
+            type="button"
+            id="brand-home-btn"
+            class="brand-btn"
+            aria-label="Literasi Digital — Kembali ke Beranda"
+          >
+            <img
+              src="icon.svg"
+              alt=""
+              aria-hidden="true"
+              class="brand-btn-icon"
+              width="40"
+              height="40"
+            />
+            <span class="brand-btn-text" data-i18n="brandShort">Literasi Digital</span>
+          </button>
+
+          <!-- Navigasi Tengah Desktop -->
+          <nav id="desktop-nav" class="desktop-nav" aria-label="Navigasi utama">
+            <button type="button" class="desktop-nav-link is-active" data-nav="beranda" aria-current="page">
+              <span data-i18n="navHome">Beranda</span>
+              <span class="desktop-nav-underline" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="desktop-nav-link" data-nav="artikel">
+              <span data-i18n="navArticles">Artikel</span>
+              <span class="desktop-nav-underline" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="desktop-nav-link" data-nav="etika">
+              <span data-i18n="navEthics">Etika</span>
+              <span class="desktop-nav-underline" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="desktop-nav-link" data-nav="kuis">
+              <span data-i18n="navQuiz">Kuis</span>
+              <span class="desktop-nav-underline" aria-hidden="true"></span>
+            </button>
+          </nav>
+
+          <!-- Kontrol Pojok Kanan Atas: Tombol Install PWA + Menu Pengaturan -->
+          <div id="menu-container" class="top-right-controls">
+            <button
+              type="button"
+              id="pwa-install-btn"
+              class="pwa-install-btn"
+              aria-label="Install aplikasi ke perangkat Anda"
+              hidden
+            >
+              <svg class="icon-sm pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span class="pwa-install-label" id="pwa-install-label">Install App</span>
+            </button>
+
+            <button
+              type="button"
+              id="menu-toggle-btn"
+              class="menu-toggle-btn"
+              aria-expanded="false"
+              aria-haspopup="menu"
+              aria-controls="top-right-settings-popover"
+              aria-label="Buka menu pengaturan"
+            >
+              <svg id="menu-icon-open" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" x2="20" y1="12" y2="12"></line>
+                <line x1="4" x2="20" y1="6" y2="6"></line>
+                <line x1="4" x2="20" y1="18" y2="18"></line>
+              </svg>
+              <svg id="menu-icon-close" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+
+            <!-- Panel Menu Popover Pojok Kanan Atas -->
+            <div
+              id="top-right-settings-popover"
+              class="settings-popover"
+              role="dialog"
+              aria-label="Menu profil dan pengaturan tampilan"
+              hidden
+            >
+              <!-- 1. Nama User + Tombol Ikon Kecil Ganti Nama / Keluar -->
+              <div class="popover-section popover-user-row">
+                <div class="popover-avatar">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </div>
+                <div class="popover-user-info">
+                  <p id="popover-user-label" class="popover-kicker">Nama User</p>
+                  <div class="popover-user-name-row">
+                    <p id="menu-user-name" class="popover-user-name" data-testid="menu-user-name">—</p>
+                    <button
+                      type="button"
+                      id="user-logout-btn"
+                      data-testid="user-logout-btn"
+                      class="popover-rename-btn"
+                      title="Ganti nama / Keluar"
+                      aria-label="Ganti nama / Keluar"
+                    >
+                      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" x2="9" y1="12" y2="12"></line>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Sakelar Mode Gelap / Terang -->
+              <div class="popover-section popover-theme-row">
+                <div class="popover-theme-meta">
+                  <div id="popover-theme-badge" class="popover-theme-icon-box" aria-hidden="true"></div>
+                  <div class="min-w-0">
+                    <p id="popover-appearance-label" class="popover-item-title">Tampilan</p>
+                    <p id="popover-theme-status" class="popover-item-sub">Mode Terang</p>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  id="popover-theme-switch"
+                  role="switch"
+                  aria-checked="false"
+                  aria-label="Ubah mode gelap atau terang"
+                  class="theme-switch"
+                >
+                  <span class="theme-switch-thumb" id="popover-theme-thumb" aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <!-- 3. Pemilih Bahasa (Indonesia / English) -->
+              <div class="popover-lang-section">
+                <div class="popover-subhead">
+                  <svg class="icon-sm popover-subhead-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                    <path d="M2 12h20"></path>
+                  </svg>
+                  <span id="popover-language-label" class="popover-item-title">Bahasa</span>
+                </div>
+
+                <div class="popover-lang-grid" role="group" aria-label="Bahasa" id="popover-lang-group">
+                  <button
+                    type="button"
+                    class="popover-lang-btn is-active"
+                    data-lang-btn="id"
+                    aria-pressed="true"
+                  >
+                    Indonesia
+                  </button>
+                  <button
+                    type="button"
+                    class="popover-lang-btn"
+                    data-lang-btn="en"
+                    aria-pressed="false"
+                  >
+                    English
+                  </button>
+                </div>
+              </div>
+
+              <!-- 4. Status Admin Aktif (Hanya tampil saat Admin sudah login via #admin) -->
+              <div id="popover-admin-section" class="popover-admin-section" hidden>
+                <div class="popover-admin-header">
+                  <div class="popover-subhead">
+                    <span id="popover-admin-shield" aria-hidden="true"></span>
+                    <span id="popover-admin-label" class="popover-item-title">Akses Admin</span>
+                  </div>
+                  <span id="popover-admin-badge" class="admin-active-badge">Admin Aktif</span>
+                </div>
+
+                <div id="popover-admin-active-box" class="popover-admin-active">
+                  <p id="popover-admin-email" class="popover-admin-email"></p>
+                  <button
+                    type="button"
+                    id="admin-logout-btn"
+                    data-testid="admin-logout-btn"
+                    class="btn-admin-logout"
+                  >
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                      <polyline points="16 17 21 12 16 7"></polyline>
+                      <line x1="21" x2="9" y1="12" y2="12"></line>
+                    </svg>
+                    <span id="admin-logout-label">Logout Admin</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Konten Utama Dinamis -->
+      <main class="app-main" id="app-main">
+        <div id="page-view-container" class="page-view-container"></div>
+      </main>
+
+      <!-- Footer Terpusat -->
+      <footer class="app-footer">
+        <div class="app-footer-inner">
+          <p data-testid="footer-brand-text">
+            <strong class="footer-brand" data-i18n="footerBrand">Platform Literasi Digital</strong>
+            • <span data-i18n="footerSubtitle">Gelaran OBE • Prodi Informatika</span>
+          </p>
+        </div>
+      </footer>
+
+      <!-- Bilah Navigasi Bawah Khusus Perangkat Mobile -->
+      <nav id="mobile-nav" class="mobile-bottom-nav" aria-label="Navigasi bawah perangkat mobile">
+        <div class="mobile-bottom-nav-grid">
+          <button type="button" class="mobile-nav-item is-active" data-nav="beranda" aria-current="page" aria-label="Beranda">
+            <span class="mobile-nav-pill" aria-hidden="true"></span>
+            <span class="mobile-nav-top-indicator" aria-hidden="true"></span>
+            <span class="mobile-nav-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+                <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              </svg>
+            </span>
+            <span class="mobile-nav-label" data-i18n="navHome">Beranda</span>
+          </button>
+
+          <button type="button" class="mobile-nav-item" data-nav="artikel" aria-label="Artikel">
+            <span class="mobile-nav-pill" aria-hidden="true"></span>
+            <span class="mobile-nav-top-indicator" aria-hidden="true"></span>
+            <span class="mobile-nav-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 7v14"></path>
+                <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path>
+              </svg>
+            </span>
+            <span class="mobile-nav-label" data-i18n="navArticles">Artikel</span>
+          </button>
+
+          <button type="button" class="mobile-nav-item" data-nav="etika" aria-label="Etika">
+            <span class="mobile-nav-pill" aria-hidden="true"></span>
+            <span class="mobile-nav-top-indicator" aria-hidden="true"></span>
+            <span class="mobile-nav-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
+                <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path>
+                <path d="M7 21h10"></path>
+                <path d="M12 3v18"></path>
+                <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path>
+              </svg>
+            </span>
+            <span class="mobile-nav-label" data-i18n="navEthics">Etika</span>
+          </button>
+
+          <button type="button" class="mobile-nav-item" data-nav="kuis" aria-label="Kuis">
+            <span class="mobile-nav-pill" aria-hidden="true"></span>
+            <span class="mobile-nav-top-indicator" aria-hidden="true"></span>
+            <span class="mobile-nav-icon" aria-hidden="true">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </span>
+            <span class="mobile-nav-label" data-i18n="navQuiz">Kuis</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Indikator Mode Offline -->
+    <div id="offline-banner" class="offline-banner" role="status" aria-live="polite" hidden>
+      <div class="offline-banner-inner">
+        <svg class="icon-sm offline-banner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 20h.01"></path>
+          <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
+          <path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path>
+          <path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path>
+          <path d="M2 8.82a15 15 0 0 1 4.177-2.643"></path>
+          <path d="M22 8.82a15 15 0 0 0-11.288-3.764"></path>
+          <path d="m2 2 20 20"></path>
+        </svg>
+        <span id="offline-banner-text">
+          Anda sedang offline. Artikel, Etika, dan Kuis tetap dapat diakses dari cache lokal.
+        </span>
+      </div>
+    </div>
+
+    <!-- Modal Panduan Install iOS -->
+    <div id="ios-install-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ios-install-title" hidden>
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="ios-install-title" class="modal-title">Install Literasi Digital</h2>
+            <p id="ios-install-subtitle" class="modal-subtitle">
+              Pasang aplikasi ini ke layar utama agar dapat dibuka seperti aplikasi asli dan tetap dapat diakses secara offline.
+            </p>
+          </div>
+          <button type="button" id="ios-modal-close-btn" class="modal-close-btn" aria-label="Tutup panduan instalasi">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <ol id="ios-install-steps" class="modal-steps"></ol>
+        <button type="button" id="ios-modal-gotit-btn" class="btn-primary btn-full modal-gotit-btn">
+          Mengerti
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal Login Admin Khusus (#admin) -->
+    <div id="admin-login-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title" data-testid="admin-login-modal" hidden>
+      <div class="modal-card admin-modal-card">
+        <div class="modal-header">
+          <div class="admin-modal-heading-wrap">
+            <div class="admin-modal-icon" id="admin-modal-shield" aria-hidden="true"></div>
+            <div>
+              <h2 id="admin-modal-title" class="modal-title">Akses Admin</h2>
+              <p id="admin-modal-subtitle" class="modal-subtitle">
+                Masuk menggunakan akun Google Admin terverifikasi untuk membuka fitur reset papan skor kuis.
+              </p>
+            </div>
+          </div>
+          <button type="button" id="admin-modal-x-btn" class="modal-close-btn" aria-label="Tutup jendela akses admin">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div id="admin-modal-active-panel" class="admin-modal-active-panel" hidden>
+          <div class="admin-modal-status-row">
+            <span id="admin-modal-active-badge" class="admin-active-badge">Admin Aktif</span>
+            <p id="admin-modal-active-email" class="admin-modal-email"></p>
+          </div>
+          <button
+            type="button"
+            id="admin-modal-logout-btn"
+            class="btn-admin-logout admin-modal-action-btn"
+          >
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" x2="9" y1="12" y2="12"></line>
+            </svg>
+            <span id="admin-modal-logout-label">Logout Admin</span>
+          </button>
+        </div>
+
+        <div id="admin-modal-login-panel" class="admin-modal-actions">
+          <button
+            type="button"
+            id="admin-login-btn"
+            data-testid="admin-login-btn"
+            class="btn-primary btn-full admin-modal-login-btn"
+          >
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+              <polyline points="10 17 15 12 10 7"></polyline>
+              <line x1="15" x2="3" y1="12" y2="12"></line>
+            </svg>
+            <span id="admin-login-label">Login Admin (Google)</span>
+          </button>
+
+          <p id="admin-auth-error" class="admin-auth-error" role="alert" data-testid="admin-auth-error" hidden></p>
+        </div>
+
+        <button type="button" id="admin-modal-close-btn" class="btn-outline admin-modal-close-btn">
+          Tutup
+        </button>
+      </div>
+    </div>
+
+    <!-- Modul Logika Pendukung (Firebase & Mesin Kuis) -->
+    <script src="js/firebase.js"></script>
+    <script src="js/quiz.js"></script>
+
+    <!-- Aplikasi Utama & Data ES Modules (crossorigin use-credentials untuk proxy/iframe) -->
+    <script type="module" crossorigin="use-credentials" src="js/app.js"></script>
+  </body>
+</html>
