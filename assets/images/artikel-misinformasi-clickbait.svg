@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a9-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a9-dots)"/>
+  <!-- Diagram Venn 3 Gangguan Informasi (Mis, Dis, Mal) -->
+  <circle cx="246" cy="210" r="108" fill="#F3E8D0" fill-opacity="0.78" stroke="#A66D12" stroke-width="2.4"/>
+  <circle cx="358" cy="210" r="108" fill="#F2DDD4" fill-opacity="0.78" stroke="#B43E18" stroke-width="2.4"/>
+  <circle cx="302" cy="312" r="108" fill="#DCE8E1" fill-opacity="0.76" stroke="#1F6F47" stroke-width="2.4"/>
+  <circle cx="302" cy="244" r="24" fill="#1C1916"/>
+  <path d="M302 234V246M302 253H302.2" stroke="#F6F3EC" stroke-width="4" stroke-linecap="round"/>
+  <!-- Kartu Clickbait vs Fakta -->
+  <rect x="498" y="92" width="214" height="138" rx="16" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.4"/>
+  <rect x="522" y="116" width="96" height="22" rx="11" fill="#B43E18"/>
+  <rect x="538" y="124" width="64" height="6" rx="3" fill="#FCFBF8"/>
+  <rect x="522" y="156" width="164" height="11" rx="5" fill="#1C1916"/>
+  <rect x="522" y="178" width="128" height="11" rx="5" fill="#1C1916"/>
+  <rect x="522" y="200" width="92" height="8" rx="4" fill="#7A7268"/>
+  <!-- Neraca Penimbang Fakta -->
+  <line x1="605" y1="266" x2="605" y2="408" stroke="#1C1916" stroke-width="4" stroke-linecap="round"/>
+  <line x1="556" y1="408" x2="654" y2="408" stroke="#1C1916" stroke-width="6" stroke-linecap="round"/>
+  <line x1="520" y1="302" x2="690" y2="284" stroke="#1C1916" stroke-width="4" stroke-linecap="round"/>
+  <path d="M526 302L504 352H548L526 302Z" fill="#F2DDD4" stroke="#B43E18" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M684 284L662 334H706L684 284Z" fill="#DCE8E1" stroke="#1F6F47" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

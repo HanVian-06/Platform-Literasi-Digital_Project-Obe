@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a6-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a6-dots)"/>
+  <circle cx="548" cy="252" r="168" fill="#DCE8E1" fill-opacity="0.72"/>
+  <!-- Sisi Kiri: Serangan Komentar Kasar & Doxing -->
+  <path d="M84 114H262L242 168H132L102 192V168H84V114Z" fill="#F2DDD4" stroke="#B4232C" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M112 141H220" stroke="#B4232C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M68 224H238L218 278H116L88 302V278H68V224Z" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M96 251H196" stroke="#1C1916" stroke-width="6" stroke-linecap="round"/>
+  <path d="M96 334H258L240 388H140L114 410V388H96V334Z" fill="#F2DDD4" stroke="#B43E18" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M124 361H214" stroke="#B43E18" stroke-width="6" stroke-linecap="round"/>
+  <!-- Penghalang Empati & Perlindungan -->
+  <path d="M318 82C362 158 362 342 318 418" stroke="#1C1916" stroke-width="4" stroke-linecap="round"/>
+  <path d="M338 102C374 166 374 334 338 398" stroke="#1F6F47" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="7 7"/>
+  <!-- Sisi Kanan: Lingkaran Komunitas Mahasiswa Aman -->
+  <rect x="404" y="106" width="308" height="288" rx="18" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.4"/>
+  <!-- 3 Mahasiswa Terhubung Saling Dukung -->
+  <circle cx="558" cy="182" r="30" fill="#1C1916"/>
+  <circle cx="558" cy="176" r="10" fill="#F6F3EC"/>
+  <path d="M542 199C545 190 551 187 558 187C565 187 571 190 574 199" fill="#F6F3EC"/>
+  <circle cx="480" cy="278" r="26" fill="#B43E18"/>
+  <circle cx="480" cy="273" r="8.5" fill="#FCFBF8"/>
+  <path d="M466 293C469 285 474 282 480 282C486 282 491 285 494 293" fill="#FCFBF8"/>
+  <circle cx="636" cy="278" r="26" fill="#1F6F47"/>
+  <circle cx="636" cy="273" r="8.5" fill="#FCFBF8"/>
+  <path d="M622 293C625 285 630 282 636 282C642 282 647 285 650 293" fill="#FCFBF8"/>
+  <line x1="538" y1="206" x2="496" y2="256" stroke="#1C1916" stroke-width="2.2"/>
+  <line x1="578" y1="206" x2="620" y2="256" stroke="#1C1916" stroke-width="2.2"/>
+  <line x1="508" y1="278" x2="608" y2="278" stroke="#1C1916" stroke-width="2.2" stroke-dasharray="5 5"/>
+  <!-- Bilah Dukungan Aman -->
+  <rect x="448" y="332" width="220" height="34" rx="17" fill="#DCE8E1"/>
+  <path d="M476 349L484 357L499 341" stroke="#1F6F47" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="514" y="345" width="128" height="8" rx="4" fill="#1C1916"/>
+</svg>

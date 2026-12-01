@@ -7,7 +7,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Mengenal 4 Pilar Literasi Digital & Cara Menghentikan Pesan Berantai Hoaks",
       "summary": "Kerangka 4 Pilar Literasi Digital (Cakap, Aman, Budaya, dan Etis) dari Kemkomdigi dan Siberkreasi membantu mahasiswa memutus rantai pesan berantai yang menyesatkan.",
-      "imageSrc": "assets/images/artikel_pesan_berantai_1795886917324.jpg",
+      "imageSrc": "assets/images/artikel-pesan-berantai.svg",
       "imageAlt": "Ilustrasi minimalis ponsel dengan gelembung pesan dan kaca pembesar bertanda centang",
       "paragraphs": [
         "Kementerian Komunikasi dan Digital (Kemkomdigi) bersama Gerakan Nasional Literasi Digital (GNLD) Siberkreasi dan Jaringan Pegiat Literasi Digital (Japelidi) merumuskan empat pilar utama literasi digital yang mudah diingat sebagai CABE: Cakap Bermedia Digital (Digital Skills), Aman Bermedia Digital (Digital Safety), Budaya Bermedia Digital (Digital Culture), dan Etis Bermedia Digital (Digital Ethics).",
@@ -46,7 +46,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Teknik Cek Fakta Profesional: Verifikasi Sumber, Tanggal, dan Bukti Visual",
       "summary": "Belajar metode periksa fakta ala jurnalis dan MAFINDO untuk mengecek keaslian berita, foto lama yang didaur ulang, serta kredibilitas media.",
-      "imageSrc": "assets/images/artikel_sumber_tanggal_1795886919142.jpg",
+      "imageSrc": "assets/images/artikel-sumber-tanggal.svg",
       "imageAlt": "Ilustrasi minimalis halaman dokumen, kalender, dan kompas pengecekan konteks",
       "paragraphs": [
         "Di tengah derasnya arus unggahan media sosial, membaca judul atau melihat potongan tangkapan layar saja sangat rawan menimbulkan salah paham. Para pemeriksa fakta profesional—seperti MAFINDO dan kanal cek fakta media arus utama terverifikasi IFCN—menekankan bahwa verifikasi harus menyentuh isi berita secara utuh, sumber rujukan, dan konteks waktu.",
@@ -85,7 +85,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Memahami Echo Chamber, Filter Bubble, dan Cara Menjaga Objektivitas Daring",
       "summary": "Algoritma media sosial cenderung menyajikan konten yang sesuai selera kita saja. Kenali cara kerja filter bubble dan echo chamber agar tetap berpikir kritis.",
-      "imageSrc": "assets/images/artikel_saring_sharing_1795886920660.jpg",
+      "imageSrc": "assets/images/artikel-saring-sharing.svg",
       "imageAlt": "Ilustrasi minimalis corong penyaring yang menyaring ikon berbagi dan perisai",
       "paragraphs": [
         "Pernahkah linimasa media sosialmu terasa dipenuhi pendapat yang seragam seolah semua orang setuju dengan pandanganmu? Fenomena ini berkaitan erat dengan dua konsep literasi media penting, yaitu filter bubble (gelembung filter) dan echo chamber (ruang gema).",
@@ -124,7 +124,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Waspada Phishing, Jebakan File APK, dan Rekayasa Sosial (Social Engineering)",
       "summary": "Kenali modus penipuan digital yang menyamar sebagai instansi resmi, tautan tiruan, dan manipulasi psikologis berdasarkan imbauan resmi BSSN dan Kemkomdigi.",
-      "imageSrc": "assets/images/artikel_phishing_keamanan_1795898810952.jpg",
+      "imageSrc": "assets/images/artikel-phishing-keamanan.svg",
       "imageAlt": "Ilustrasi minimalis ponsel dengan perisai gembok yang menangkis kail pancing surat mencurigakan",
       "paragraphs": [
         "Badan Siber dan Sandi Negara (BSSN) mencatat bahwa phishing merupakan salah satu metode serangan siber paling sering menargetkan pengguna individu maupun instansi. Dalam serangan phishing, pelaku menyamar sebagai pihak terpercaya—seperti admin kampus, bank, kurir paket, atau lembaga pemerintah—untuk mencuri kata sandi, PIN, nomor kartu, maupun kode OTP.",
@@ -158,8 +158,8 @@ export const ARTICLES_DATA = {
       "readMinutes": 5,
       "title": "Melindungi Data Pribadi & Jejak Digital Menurut UU PDP No. 27 Tahun 2022",
       "summary": "Pahami perbedaan data pribadi umum dan spesifik yang dilindungi UU PDP serta cara bijak menjaga jejak digital demi keamanan dan masa depan karier.",
-      "imageSrc": "assets/images/artikel_jejak_privasi_1795898812030.jpg",
-      "imageAlt": "Ilustrasi minimalis jejak kaki digital di dalam perisai biru bersama kartu profil bergembok",
+      "imageSrc": "assets/images/artikel-jejak-privasi.svg",
+      "imageAlt": "Ilustrasi editorial kartu identitas terlindungi dan sidik jari privasi digital",
       "paragraphs": [
         "Setiap kali kita mengunggah foto, menulis komentar, mengisi formulir daring, atau memberi izin lokasi pada aplikasi, kita meninggalkan jejak digital (digital footprint). Jejak digital terbagi menjadi dua: jejak aktif yang sengaja kita bagikan (seperti unggahan media sosial) dan jejak pasif yang terekam otomatis oleh sistem (seperti alamat IP, cookies, dan riwayat pencarian).",
         "Di Indonesia, pelindungan data pribadi kini memiliki payung hukum kuat melalui Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) yang diundangkan pada 17 Oktober 2022. UU PDP membedakan dua kategori data, yaitu data pribadi bersifat umum (nama lengkap, jenis kelamin, kewarganegaraan) dan data pribadi bersifat spesifik (data kesehatan, data biometrik, data genetika, catatan kejahatan, serta data keuangan pribadi).",
@@ -192,8 +192,8 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Mencegah Cyberbullying, Doxing, dan Kekerasan Digital di Lingkungan Kampus",
       "summary": "Pelajari bentuk-bentuk perundungan siber, ancaman doxing, dan panduan penanganan bagi korban maupun saksi berdasarkan rujukan UNICEF Indonesia dan SAFEnet.",
-      "imageSrc": "assets/images/artikel_cyberbullying_kampus_1795898812266.jpg",
-      "imageAlt": "Ilustrasi minimalis balon obrolan ramah berhati biru dengan perisai pelindung yang menghalau pesan kasar",
+      "imageSrc": "assets/images/artikel-cyberbullying-kampus.svg",
+      "imageAlt": "Ilustrasi editorial komunitas mahasiswa yang terlindungi perisai dari komentar kasar",
       "paragraphs": [
         "Menurut UNICEF Indonesia, cyberbullying adalah perundungan yang dilakukan menggunakan teknologi digital—baik melalui media sosial, aplikasi pesan, platform gim, maupun ponsel—secara berulang untuk menakuti, membuat marah, atau mempermalukan pihak yang menjadi sasaran.",
         "Bentuk kekerasan digital yang kerap ditemui di lingkungan mahasiswa mencakup komentar penghinaan fisik (body shaming), penyebaran rumor lewat akun anonim, pengucilan di grup akademik, hingga doxing—yaitu membocorkan data pribadi seseorang (seperti nomor ponsel atau alamat rumah) tanpa izin demi mengintimidasi korban.",
@@ -226,7 +226,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Mewaspadai Deepfake & Manipulasi Audio-Visual Berbasis Kecerdasan Buatan (AI)",
       "summary": "Teknologi AI kini mampu meniru wajah dan suara tokoh publik maupun kerabat. Pelajari tanda-tanda deepfake dan cara memverifikasinya agar tidak tertipu.",
-      "imageSrc": "assets/images/artikel_deepfake_ai_1795900861627.jpg",
+      "imageSrc": "assets/images/artikel-deepfake-ai.svg",
       "imageAlt": "Ilustrasi minimalis layar ponsel berisi topeng wajah sintetis dan gelombang suara yang diperiksa kaca pembesar",
       "paragraphs": [
         "Deepfake adalah konten video, gambar, atau rekaman suara palsu yang diciptakan menggunakan kecerdasan buatan (Artificial Intelligence / deep learning) sehingga tampak dan terdengar sangat meyakinkan seolah-olah seseorang benar-benar mengatakan atau melakukan sesuatu.",
@@ -265,7 +265,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Keamanan Kata Sandi Kuat & Pentingnya Autentikasi Dua Faktor (2FA)",
       "summary": "Satu kata sandi yang dipakai berulang di banyak layanan membuat akun rentan dibobol. Pelajari strategi passphrase dan perlindungan ganda 2FA.",
-      "imageSrc": "assets/images/artikel_password_2fa_1795900862213.jpg",
+      "imageSrc": "assets/images/artikel-password-2fa.svg",
       "imageAlt": "Ilustrasi minimalis gembok digital terhubung ke ponsel berlogo perisai dan kunci autentikasi dua faktor",
       "paragraphs": [
         "Banyak kasus pengambilalihan akun mahasiswa bermula dari kebiasaan memakai kata sandi yang terlalu mudah ditebak—seperti tanggal lahir, NIM, atau kata \"123456\"—serta menggunakan satu kata sandi yang sama di berbagai situs. Jika satu situs mengalami kebocoran data, peretas dapat langsung mencoba kombinasi email dan sandi yang sama ke akun lain (teknik credential stuffing).",
@@ -299,7 +299,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Membedakan Misinformasi, Disinformasi, Malinformasi, dan Jebakan Clickbait",
       "summary": "Tidak semua informasi keliru dibuat dengan niat yang sama. Pahami 3 kategori gangguan informasi versi UNESCO serta cara mengenali judul clickbait.",
-      "imageSrc": "assets/images/artikel_misinformasi_clickbait_1795900862603.jpg",
+      "imageSrc": "assets/images/artikel-misinformasi-clickbait.svg",
       "imageAlt": "Ilustrasi minimalis kartu berita bertanda seru sensasional dibanding dokumen terverifikasi dengan kaca pembesar",
       "paragraphs": [
         "Dalam panduan literasi media UNESCO, gangguan informasi (information disorder) dibagi menjadi tiga kategori utama berdasarkan kebenaran konten dan ada tidaknya niat merugikan: Misinformasi, Disinformasi, dan Malinformasi.",
@@ -338,7 +338,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 5,
       "title": "Etika Sitasi Akademik, Hak Cipta Digital, dan Pencegahan Plagiarisme Mahasiswa",
       "summary": "Menghargai karya orang lain di internet adalah wujud integritas mahasiswa. Pahami aturan UU Hak Cipta No. 28 Tahun 2014 dan cara sitasi bebas plagiarisme.",
-      "imageSrc": "assets/images/artikel_hak_cipta_sitasi_1795900865184.jpg",
+      "imageSrc": "assets/images/artikel-hak-cipta-sitasi.svg",
       "imageAlt": "Ilustrasi minimalis buku akademik terbuka dengan tanda kutip, pena, dan perisai simbol hak cipta",
       "paragraphs": [
         "Kemudahan menyalin-tempel (copy-paste) teks, gambar, kode program, maupun makalah dari internet sering membuat sebagian pelajar lupa bahwa hampir semua karya digital dilindungi hukum. Di Indonesia, perlindungan kekayaan intelektual atas karya ilmu pengetahuan, seni, sastra, dan program komputer diatur dalam Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta.",
@@ -379,7 +379,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Understanding the 4 Pillars of Digital Literacy & Stopping Chain-Message Hoaxes",
       "summary": "The 4 Pillars of Digital Literacy framework (Skills, Safety, Culture, and Ethics) from Kemkomdigi and Siberkreasi helps students break misleading chain messages.",
-      "imageSrc": "assets/images/artikel_pesan_berantai_1795886917324.jpg",
+      "imageSrc": "assets/images/artikel-pesan-berantai.svg",
       "imageAlt": "Minimalist illustration of a smartphone with message bubbles and a verified magnifying glass",
       "paragraphs": [
         "Indonesia’s Ministry of Communication and Digital Affairs (Kemkomdigi), together with the National Digital Literacy Movement (GNLD) Siberkreasi and Japelidi, formulated four core pillars remembered in Indonesia as CABE: Digital Skills (Cakap), Digital Safety (Aman), Digital Culture (Budaya), and Digital Ethics (Etis).",
@@ -418,7 +418,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Professional Fact-Checking Techniques: Verifying Sources, Dates, and Visual Proof",
       "summary": "Learn journalist-style verification methods used by MAFINDO and IFCN-verified fact-checkers to check news authenticity, recycled old photos, and media credibility.",
-      "imageSrc": "assets/images/artikel_sumber_tanggal_1795886919142.jpg",
+      "imageSrc": "assets/images/artikel-sumber-tanggal.svg",
       "imageAlt": "Minimalist illustration of document pages, a calendar, and a context-checking compass",
       "paragraphs": [
         "Amid fast-moving social media feeds, relying only on headlines or cropped screenshots easily causes misunderstandings. Professional fact-checkers—such as MAFINDO and IFCN-verified mainstream fact-checking desks—emphasize verifying the full body of an article, its cited sources, and its time context.",
@@ -457,7 +457,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Understanding Echo Chambers, Filter Bubbles, and Staying Objective Online",
       "summary": "Social media algorithms tend to serve only content that matches our preferences. Learn how filter bubbles and echo chambers work so you stay critical.",
-      "imageSrc": "assets/images/artikel_saring_sharing_1795886920660.jpg",
+      "imageSrc": "assets/images/artikel-saring-sharing.svg",
       "imageAlt": "Minimalist illustration of a filter funnel screening sharing icons and a protective shield",
       "paragraphs": [
         "Has your social media timeline ever felt filled with identical opinions as if everyone agrees with you? This phenomenon stems from two vital media literacy concepts: filter bubbles and echo chambers.",
@@ -496,7 +496,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Beware of Phishing, Malicious APK Traps, and Social Engineering",
       "summary": "Recognize digital scams impersonating official agencies, look-alike URLs, and psychological manipulation based on advisories from BSSN and Kemkomdigi.",
-      "imageSrc": "assets/images/artikel_phishing_keamanan_1795898810952.jpg",
+      "imageSrc": "assets/images/artikel-phishing-keamanan.svg",
       "imageAlt": "Minimalist illustration of a smartphone with a padlock shield blocking a phishing hook and suspicious envelope",
       "paragraphs": [
         "Indonesia’s National Cyber and Crypto Agency (BSSN) notes that phishing remains one of the most frequent cyberattacks targeting individuals and institutions. In a phishing attack, perpetrators impersonate trusted parties—such as campus admins, banks, delivery couriers, or government offices—to steal passwords, PINs, card details, or OTP codes.",
@@ -530,8 +530,8 @@ export const ARTICLES_DATA = {
       "readMinutes": 5,
       "title": "Protecting Personal Data & Digital Footprints Under Law No. 27 of 2022 (UU PDP)",
       "summary": "Understand the difference between general and specific personal data protected by Indonesia’s Personal Data Protection Law and how to safeguard your digital footprint.",
-      "imageSrc": "assets/images/artikel_jejak_privasi_1795898812030.jpg",
-      "imageAlt": "Minimalist illustration of a digital footprint inside a blue shield alongside a locked profile card",
+      "imageSrc": "assets/images/artikel-jejak-privasi.svg",
+      "imageAlt": "Editorial illustration of a protected identity card and digital privacy fingerprint",
       "paragraphs": [
         "Every time we upload a photo, post a comment, fill out an online form, or grant app location access, we leave behind a digital footprint. Digital footprints fall into two types: active footprints we intentionally share (such as social posts) and passive footprints automatically recorded by systems (such as IP addresses, cookies, and search logs).",
         "In Indonesia, personal data protection now has strong legal standing under Law No. 27 of 2022 on Personal Data Protection (UU PDP), enacted on October 17, 2022. UU PDP distinguishes general personal data (full name, gender, nationality) from specific personal data (health records, biometric data, genetic data, criminal records, and personal financial data).",
@@ -564,8 +564,8 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Preventing Cyberbullying, Doxing, and Online Harassment on Campus",
       "summary": "Learn forms of cyberbullying, the dangers of doxing, and response guides for both targets and bystanders based on UNICEF Indonesia and SAFEnet.",
-      "imageSrc": "assets/images/artikel_cyberbullying_kampus_1795898812266.jpg",
-      "imageAlt": "Minimalist illustration of a friendly speech bubble with a blue heart protected by a shield deflecting harsh messages",
+      "imageSrc": "assets/images/artikel-cyberbullying-kampus.svg",
+      "imageAlt": "Editorial illustration of a supportive student community shielded from harsh online messages",
       "paragraphs": [
         "According to UNICEF Indonesia, cyberbullying is repeated bullying carried out through digital technologies—across social media, messaging apps, gaming platforms, or mobile phones—intended to scare, anger, or humiliate the targeted person.",
         "Forms of digital harm commonly encountered among students include body-shaming comments, spreading rumors via anonymous accounts, social exclusion in academic group chats, and doxing—publishing someone’s private details (such as phone numbers or home addresses) without consent to intimidate them.",
@@ -598,7 +598,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Spotting Deepfakes & AI-Generated Audio-Visual Manipulation",
       "summary": "AI can now imitate the faces and voices of public figures and relatives alike. Learn the telltale signs of deepfakes and how to verify them.",
-      "imageSrc": "assets/images/artikel_deepfake_ai_1795900861627.jpg",
+      "imageSrc": "assets/images/artikel-deepfake-ai.svg",
       "imageAlt": "Minimalist illustration of a smartphone screen displaying a synthetic face mask and audio waveform inspected under a magnifying glass",
       "paragraphs": [
         "Deepfakes are fabricated videos, photos, or audio recordings created with Artificial Intelligence (deep learning) so they look and sound highly convincing—as if a real person actually spoke or performed those actions.",
@@ -637,7 +637,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Strong Password Hygiene & Why Two-Factor Authentication (2FA) Matters",
       "summary": "Reusing one password across multiple platforms leaves every account exposed. Master passphrases and dual-layer 2FA protection.",
-      "imageSrc": "assets/images/artikel_password_2fa_1795900862213.jpg",
+      "imageSrc": "assets/images/artikel-password-2fa.svg",
       "imageAlt": "Minimalist illustration of a digital padlock connected to a smartphone showing a shield and two-factor authentication key",
       "paragraphs": [
         "Many student account takeovers begin with predictable passwords—such as birth dates, student IDs, or \"123456\"—combined with reusing the same password across sites. When one platform suffers a data breach, attackers automatically test those leaked email-password pairs on other services (credential stuffing).",
@@ -671,7 +671,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 4,
       "title": "Distinguishing Misinformation, Disinformation, Malinformation, and Clickbait Traps",
       "summary": "Not all misleading information is created with the same intent. Learn UNESCO’s 3 categories of information disorder and how to recognize clickbait.",
-      "imageSrc": "assets/images/artikel_misinformasi_clickbait_1795900862603.jpg",
+      "imageSrc": "assets/images/artikel-misinformasi-clickbait.svg",
       "imageAlt": "Minimalist illustration of a sensational news card with exclamation marks compared against a verified document under a magnifying glass",
       "paragraphs": [
         "In UNESCO’s media literacy handbook, information disorder is divided into three main categories based on factual accuracy and intent to cause harm: Misinformation, Disinformation, and Malinformation.",
@@ -710,7 +710,7 @@ export const ARTICLES_DATA = {
       "readMinutes": 5,
       "title": "Academic Citation Ethics, Digital Copyright, and Preventing Student Plagiarism",
       "summary": "Respecting others’ work online reflects student integrity. Understand Copyright Law No. 28 of 2014 and plagiarism-free citation standards.",
-      "imageSrc": "assets/images/artikel_hak_cipta_sitasi_1795900865184.jpg",
+      "imageSrc": "assets/images/artikel-hak-cipta-sitasi.svg",
       "imageAlt": "Minimalist illustration of an open academic book with quotation marks, a fountain pen, and a copyright shield",
       "paragraphs": [
         "Because copying and pasting text, images, source code, or papers from the internet takes seconds, some students forget that nearly all digital creations are legally protected. In Indonesia, intellectual property protection for scientific, artistic, literary works, and computer programs is governed by Law No. 28 of 2014 on Copyright.",

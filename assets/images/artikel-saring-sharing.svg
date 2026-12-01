@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a3-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a3-dots)"/>
+  <!-- Kubah Echo Chamber Terbuka (Kiri) -->
+  <path d="M358 106C282 70 188 94 142 164C94 236 108 334 176 388C234 434 316 436 376 392" stroke="#B43E18" stroke-width="2.75" stroke-dasharray="8 7" stroke-linecap="round"/>
+  <circle cx="272" cy="252" r="126" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.2"/>
+  <circle cx="272" cy="252" r="80" fill="#F2DDD4" fill-opacity="0.55" stroke="#B43E18" stroke-opacity="0.4" stroke-width="1.75"/>
+  <!-- Siluet Pembaca Kritis di Tengah -->
+  <circle cx="272" cy="236" r="18" fill="#1C1916"/>
+  <path d="M242 284C246 265 258 258 272 258C286 258 298 265 302 284" fill="#1C1916"/>
+  <!-- Sinar Prisma Sudut Pandang Terbuka ke Kanan -->
+  <path d="M398 252H506" stroke="#1C1916" stroke-width="2.75" stroke-linecap="round"/>
+  <path d="M400 220L514 140" stroke="#1F6F47" stroke-width="2.75" stroke-linecap="round"/>
+  <path d="M400 284L514 364" stroke="#A66D12" stroke-width="2.75" stroke-linecap="round"/>
+  <!-- 3 Kartu Sumber & Perspektif Berimbang -->
+  <rect x="514" y="88" width="206" height="86" rx="14" fill="#FCFBF8" stroke="#1F6F47" stroke-width="2.2"/>
+  <circle cx="548" cy="131" r="16" fill="#DCE8E1"/>
+  <circle cx="548" cy="131" r="7" fill="#1F6F47"/>
+  <rect x="578" y="118" width="116" height="9" rx="4.5" fill="#1C1916"/>
+  <rect x="578" y="137" width="84" height="7" rx="3.5" fill="#7A7268" fill-opacity="0.65"/>
+
+  <rect x="506" y="209" width="214" height="86" rx="14" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.4"/>
+  <circle cx="540" cy="252" r="16" fill="#F2DDD4"/>
+  <circle cx="540" cy="252" r="7" fill="#B43E18"/>
+  <rect x="570" y="239" width="124" height="9" rx="4.5" fill="#1C1916"/>
+  <rect x="570" y="258" width="94" height="7" rx="3.5" fill="#7A7268" fill-opacity="0.65"/>
+
+  <rect x="514" y="330" width="206" height="86" rx="14" fill="#FCFBF8" stroke="#A66D12" stroke-width="2.2"/>
+  <circle cx="548" cy="373" r="16" fill="#F3E8D0"/>
+  <circle cx="548" cy="373" r="7" fill="#A66D12"/>
+  <rect x="578" y="360" width="112" height="9" rx="4.5" fill="#1C1916"/>
+  <rect x="578" y="379" width="78" height="7" rx="3.5" fill="#7A7268" fill-opacity="0.65"/>
+</svg>

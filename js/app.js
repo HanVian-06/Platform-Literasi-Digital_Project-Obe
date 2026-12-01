@@ -24,42 +24,51 @@ import { QUIZ_DATA } from './data/kuis.js';
   var Quiz = window.LitDigitalQuiz;
   var Firebase = window.LitDigitalFirebase;
 
-  /* Ikon SVG Inline (Lucide) */
+  /* Ikon SVG Inline Baru — Editorial Geometric (stroke 1.6 seragam) */
   var ICONS = {
-    sun: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>',
-    moon: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>',
-    sunThumb: '<svg class="icon-xs theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>',
-    moonThumb: '<svg class="icon-xs theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>',
-    shield: '<svg class="icon-sm popover-subhead-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg>',
-    shieldCheck: '<svg class="icon-sm admin-shield-active" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>',
-    bookOpen: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>',
-    bookMarked: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v8l3-3 3 3V2"></path><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path></svg>',
-    scale: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg>',
-    checkCircle: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>',
-    xCircle: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg>',
-    arrowRight: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>',
-    arrowLeft: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>',
-    search: '<svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>',
-    x: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>',
-    check: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>',
-    externalLink: '<svg class="icon-sm source-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>',
-    trophy: '<svg class="lb-trophy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>',
-    trophySm: '<svg class="icon-sm" style="color:var(--text-accent)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>',
-    medal: '<svg class="lb-medal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"></path><path d="M11 12 5.12 2.2"></path><path d="m13 12 5.88-9.8"></path><path d="M8 7h8"></path><circle cx="12" cy="17" r="5"></circle><path d="M12 18v-2h-.5"></path></svg>',
-    clock: '<svg class="lb-clock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>',
-    clockSm: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>',
-    cloud: '<svg class="icon-xs lb-sync-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>',
-    hardDrive: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="2" y1="12" y2="12"></line><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path><line x1="6" x2="6.01" y1="16" y2="16"></line><line x1="10" x2="10.01" y1="16" y2="16"></line></svg>',
-    rotateCcw: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>',
-    user: '<svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>',
-    userSm: '<svg class="icon-sm" style="color:var(--text-accent)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>',
-    info: '<svg class="icon-sm" style="margin-top:2px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>',
+    sun: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2"></path><path d="M12 19.5v2"></path><path d="M2.5 12h2"></path><path d="M19.5 12h2"></path><path d="m5.3 5.3 1.4 1.4"></path><path d="m17.3 17.3 1.4 1.4"></path><path d="m18.7 5.3-1.4 1.4"></path><path d="m6.7 17.3-1.4 1.4"></path></svg>',
+    moon: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7Z"></path></svg>',
+    sunThumb: '<svg class="icon-xs theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2"></path><path d="M12 19.5v2"></path><path d="M2.5 12h2"></path><path d="M19.5 12h2"></path></svg>',
+    moonThumb: '<svg class="icon-xs theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7Z"></path></svg>',
+    shield: '<svg class="icon-sm popover-subhead-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6.2v5.6c0 4.6 3.1 8 7.5 9.2 4.4-1.2 7.5-4.6 7.5-9.2V6.2Z"></path></svg>',
+    shieldCheck: '<svg class="icon-sm admin-shield-active" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6.2v5.6c0 4.6 3.1 8 7.5 9.2 4.4-1.2 7.5-4.6 7.5-9.2V6.2Z"></path><path d="m8.8 12.2 2.2 2.2 4.3-4.4"></path></svg>',
+    bookOpen: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h11A2.5 2.5 0 0 1 18.5 7v12.5H7.5A2.5 2.5 0 0 0 5 21z"></path><path d="M8.5 8.5h6.5"></path><path d="M8.5 12h6.5"></path><path d="M8.5 15.5h4"></path></svg>',
+    bookMarked: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4h13a1.5 1.5 0 0 1 1.5 1.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13A1.5 1.5 0 0 1 5.5 4Z"></path><path d="M9 4v7.5l3-2 3 2V4"></path></svg>',
+    scale: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"></path><path d="M7.5 20h9"></path><path d="M4.5 8h15"></path><path d="m6 8-2.5 6h5z"></path><path d="m18 8-2.5 6h5z"></path></svg>',
+    checkCircle: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3.5"></rect><path d="m8.5 12.2 2.4 2.4 4.8-5"></path></svg>',
+    xCircle: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3.5"></rect><path d="m9.5 9.5 5 5"></path><path d="m14.5 9.5-5 5"></path></svg>',
+    arrowRight: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15"></path><path d="m13.5 6 6 6-6 6"></path></svg>',
+    arrowLeft: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12h-15"></path><path d="m10.5 6-6 6 6 6"></path></svg>',
+    search: '<svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg>',
+    x: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>',
+    check: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>',
+    externalLink: '<svg class="icon-sm source-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h5v5"></path><path d="M19 5 10.5 13.5"></path><path d="M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"></path></svg>',
+    trophy: '<svg class="lb-trophy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5h10v5a5 5 0 0 1-10 0z"></path><path d="M7 6.5H4.5a2 2 0 0 0 0 4H7"></path><path d="M17 6.5h2.5a2 2 0 0 1 0 4H17"></path><path d="M12 14.5v5"></path><path d="M8.5 19.5h7"></path></svg>',
+    trophySm: '<svg class="icon-sm icon-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5h10v5a5 5 0 0 1-10 0z"></path><path d="M7 6.5H4.5a2 2 0 0 0 0 4H7"></path><path d="M17 6.5h2.5a2 2 0 0 1 0 4H17"></path><path d="M12 14.5v5"></path><path d="M8.5 19.5h7"></path></svg>',
+    medal: '<svg class="lb-medal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="5"></circle><path d="M8.5 4h7l-1.5 6.5h-4z"></path></svg>',
+    clock: '<svg class="lb-clock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5V12l3 1.8"></path></svg>',
+    clockSm: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5V12l3 1.8"></path></svg>',
+    cloud: '<svg class="icon-xs lb-sync-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h10.2a4.3 4.3 0 0 0 .8-8.5A6 6 0 0 0 6.3 8.8 4.5 4.5 0 0 0 7 18.5Z"></path></svg>',
+    hardDrive: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="13" width="17" height="6.5" rx="2"></rect><path d="M5.5 13 7.5 6a1.5 1.5 0 0 1 1.4-1h6.2a1.5 1.5 0 0 1 1.4 1l2 7"></path><circle cx="7.5" cy="16.25" r="0.6" fill="currentColor"></circle></svg>',
+    rotateCcw: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4.5 9"></path><path d="M4.5 4.5V9H9"></path></svg>',
+    user: '<svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 19.5c1.5-3.2 4.1-4.8 7-4.8s5.5 1.6 7 4.8"></path></svg>',
+    userSm: '<svg class="icon-sm icon-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 19.5c1.5-3.2 4.1-4.8 7-4.8s5.5 1.6 7 4.8"></path></svg>',
+    info: '<svg class="icon-sm icon-offset-top" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5"></path><circle cx="12" cy="8" r="0.6" fill="currentColor"></circle></svg>',
+  };
+
+  var PALETTE_THEME_COLORS = {
+    terracotta: { light: '#f6f3ec', dark: '#141210' },
+    sage: { light: '#f3f5f1', dark: '#101512' },
+    cobalt: { light: '#f4f5f7', dark: '#101218' },
+    plum: { light: '#f6f3f6', dark: '#151116' },
+    monochrome: { light: '#f5f5f4', dark: '#111111' },
   };
 
   /* State Aplikasi Global */
   var state = {
     user: null,
     theme: 'light',
+    palette: 'terracotta',
     language: 'id',
     menuOpen: false,
     adminModalOpen: false,
@@ -229,12 +238,13 @@ import { QUIZ_DATA } from './data/kuis.js';
     var lang = state.language;
     return {
       heroImage: (e.heroImage && (e.heroImage[lang] || e.heroImage.id)) || {
-        src: 'assets/images/hero_literasi_digital_1795886916239.jpg',
-        darkSrc: 'assets/images/hero_literasi_digital_dark.png',
+        src: 'assets/images/hero-literasi-light.svg',
+        darkSrc: 'assets/images/hero-literasi-dark.svg',
         alt: '',
       },
       ethicsImage: (e.ethicsImage && (e.ethicsImage[lang] || e.ethicsImage.id)) || {
-        src: 'assets/images/etika_pancasila_digital_1795886919805.jpg',
+        src: 'assets/images/etika-pancasila-light.svg',
+        darkSrc: 'assets/images/etika-pancasila-dark.svg',
         alt: '',
       },
       principles: (e.principles && (e.principles[lang] || e.principles.id)) || [],
@@ -371,6 +381,9 @@ import { QUIZ_DATA } from './data/kuis.js';
     var alt = escapeHtml(opts.alt || '');
     var frameClass = opts.frameClass || '';
     var imgClass = opts.imgClass || '';
+    var loadingAttr = opts.eager
+      ? 'loading="eager" fetchpriority="high"'
+      : 'loading="lazy"';
 
     if (darkSrc) {
       return (
@@ -381,14 +394,18 @@ import { QUIZ_DATA } from './data/kuis.js';
         src +
         '" alt="' +
         alt +
-        '" loading="lazy" class="illustrated-img illustrated-img-light ' +
+        '" ' +
+        loadingAttr +
+        ' class="illustrated-img illustrated-img-light ' +
         imgClass +
         '" />' +
         '<img src="' +
         darkSrc +
         '" alt="' +
         alt +
-        '" loading="lazy" class="illustrated-img illustrated-img-dark ' +
+        '" ' +
+        loadingAttr +
+        ' class="illustrated-img illustrated-img-dark ' +
         imgClass +
         '" />' +
         '</div>'
@@ -403,7 +420,9 @@ import { QUIZ_DATA } from './data/kuis.js';
       src +
       '" alt="' +
       alt +
-      '" loading="lazy" class="illustrated-img illustrated-img-auto ' +
+      '" ' +
+      loadingAttr +
+      ' class="illustrated-img illustrated-img-auto ' +
       imgClass +
       '" />' +
       '</div>'
@@ -411,8 +430,46 @@ import { QUIZ_DATA } from './data/kuis.js';
   }
 
   /* --------------------------------------------------------------------------
-     Sinkronisasi Tema, Bahasa, & Header Shell
+     Sinkronisasi Tema, Palet Warna, Bahasa, & Header Shell
      -------------------------------------------------------------------------- */
+  function applyPaletteToDocument() {
+    var rootEl = document.documentElement;
+    var activePalette = PALETTE_THEME_COLORS[state.palette]
+      ? state.palette
+      : 'terracotta';
+    rootEl.setAttribute('data-palette', activePalette);
+
+    var isDark = state.theme === 'dark';
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta && PALETTE_THEME_COLORS[activePalette]) {
+      themeMeta.setAttribute(
+        'content',
+        isDark
+          ? PALETTE_THEME_COLORS[activePalette].dark
+          : PALETTE_THEME_COLORS[activePalette].light
+      );
+    }
+
+    var t = getT();
+    var paletteNames = (t && t.menu && t.menu.palettes) || {};
+    var nameEl = document.getElementById('popover-palette-name');
+    if (nameEl) {
+      nameEl.textContent = paletteNames[activePalette] || activePalette;
+    }
+
+    var swatchButtons = document.querySelectorAll('[data-palette-btn]');
+    swatchButtons.forEach(function (btn) {
+      var code = btn.getAttribute('data-palette-btn');
+      var isSelected = code === activePalette;
+      btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+      btn.classList.toggle('is-active', isSelected);
+      if (paletteNames[code]) {
+        btn.setAttribute('aria-label', paletteNames[code]);
+        btn.setAttribute('title', paletteNames[code]);
+      }
+    });
+  }
+
   function applyThemeToDocument() {
     var rootEl = document.documentElement;
     var isDark = state.theme === 'dark';
@@ -421,6 +478,8 @@ import { QUIZ_DATA } from './data/kuis.js';
     } else {
       rootEl.classList.remove('dark');
     }
+
+    applyPaletteToDocument();
 
     var t = getT();
     var onboardingThemeIcon = document.getElementById('onboarding-theme-icon');
@@ -490,8 +549,6 @@ import { QUIZ_DATA } from './data/kuis.js';
     if (obInput) obInput.placeholder = t.onboarding.namePlaceholder;
     var obSubmit = document.getElementById('onboarding-submit-text');
     if (obSubmit) obSubmit.textContent = t.onboarding.submitButton;
-    var obNote = document.getElementById('onboarding-device-note');
-    if (obNote) obNote.textContent = t.onboarding.deviceNote;
     var obThemeBtn = document.getElementById('onboarding-theme-btn');
     if (obThemeBtn) obThemeBtn.setAttribute('aria-label', t.menu.toggleThemeAria);
 
@@ -558,6 +615,15 @@ import { QUIZ_DATA } from './data/kuis.js';
 
     var popSwitch = document.getElementById('popover-theme-switch');
     if (popSwitch) popSwitch.setAttribute('aria-label', t.menu.toggleThemeAria);
+
+    var popPaletteLabel = document.getElementById('popover-palette-label');
+    if (popPaletteLabel && t.menu.paletteLabel) {
+      popPaletteLabel.textContent = t.menu.paletteLabel;
+    }
+    var popPaletteGroup = document.getElementById('popover-palette-group');
+    if (popPaletteGroup && t.menu.paletteLabel) {
+      popPaletteGroup.setAttribute('aria-label', t.menu.paletteLabel);
+    }
 
     var popLangLabel = document.getElementById('popover-language-label');
     if (popLangLabel) popLangLabel.textContent = t.menu.languageLabel;
@@ -710,8 +776,8 @@ import { QUIZ_DATA } from './data/kuis.js';
     }
     if (modalSub) {
       modalSub.textContent = isEn
-        ? 'Sign in with a verified Admin Google account to unlock leaderboard reset controls.'
-        : 'Masuk menggunakan akun Google Admin terverifikasi untuk membuka fitur reset papan skor kuis.';
+        ? 'Sign in with a registered Admin Google account to manage and reset the quiz leaderboards.'
+        : 'Masuk dengan akun Google Admin terdaftar untuk mengelola dan mereset papan skor kuis.';
     }
     if (modalXBtn) {
       modalXBtn.setAttribute(
@@ -823,7 +889,8 @@ import { QUIZ_DATA } from './data/kuis.js';
     var pillars = [
       {
         id: 'artikel',
-        step: '01.',
+        step: '01',
+        spanClass: 'is-wide',
         title: t.home.card1Title,
         description: t.home.card1Description,
         ctaLabel: t.home.card1Action(articlesCount),
@@ -831,7 +898,8 @@ import { QUIZ_DATA } from './data/kuis.js';
       },
       {
         id: 'istilah',
-        step: '02.',
+        step: '02',
+        spanClass: 'is-narrow',
         title: t.home.card2Title,
         description: t.home.card2Description,
         ctaLabel: t.home.card2Action(glossaryCount),
@@ -839,7 +907,8 @@ import { QUIZ_DATA } from './data/kuis.js';
       },
       {
         id: 'etika',
-        step: '03.',
+        step: '03',
+        spanClass: 'is-narrow',
         title: t.home.card3Title,
         description: t.home.card3Description,
         ctaLabel: t.home.card3Action,
@@ -847,7 +916,8 @@ import { QUIZ_DATA } from './data/kuis.js';
       },
       {
         id: 'kuis',
-        step: '04.',
+        step: '04',
+        spanClass: 'is-wide is-emphasis',
         title: t.home.card4Title,
         description: t.home.card4Description,
         ctaLabel: t.home.card4Action,
@@ -864,7 +934,9 @@ import { QUIZ_DATA } from './data/kuis.js';
     var pillarsHtml = pillars
       .map(function (pillar) {
         return (
-          '<article class="pillar-card">' +
+          '<article class="pillar-card ' +
+          pillar.spanClass +
+          '">' +
           '<div class="min-w-0">' +
           '<div class="pillar-top">' +
           '<span class="pillar-step">' +
@@ -900,38 +972,28 @@ import { QUIZ_DATA } from './data/kuis.js';
       '<div class="home-stack ' +
       getPageAnimClass() +
       '">' +
-      '<section aria-labelledby="beranda-heading" class="hero-card">' +
+      '<section aria-labelledby="beranda-heading" class="hero-masthead">' +
       '<div class="hero-grid">' +
-      '<div class="hero-text-col">' +
+      '<div class="hero-head-col hero-stagger-1">' +
       '<h1 id="beranda-heading" class="hero-title">' +
       escapeHtml(t.home.heroTitle) +
       '</h1>' +
-      '<p class="hero-desc">' +
-      escapeHtml(t.home.heroDescription) +
-      '</p>' +
       '</div>' +
-      '<div class="hero-art-col">' +
+      '<div class="hero-art-col hero-stagger-2">' +
       renderIllustratedFrameHtml({
         src: heroImage.src,
         darkSrc: heroImage.darkSrc,
         alt: heroImage.alt,
         imgClass: 'hero-art-img',
+        eager: true,
       }) +
       '</div>' +
-      '</div>' +
-      '<div class="about-section">' +
-      '<p class="eyebrow-text">' +
-      escapeHtml(t.home.aboutEyebrow) +
+      '<p class="hero-desc hero-stagger-3">' +
+      escapeHtml(t.home.heroDescription) +
       '</p>' +
-      '<h2 class="about-heading">' +
-      escapeHtml(t.home.aboutHeading) +
-      '</h2>' +
-      '<div class="about-paragraphs">' +
-      paragraphsHtml +
-      '</div>' +
       '</div>' +
       '</section>' +
-      '<section aria-labelledby="pilar-heading" class="pillars-section">' +
+      '<section aria-labelledby="pilar-heading" class="pillars-section" data-reveal>' +
       '<div class="section-intro">' +
       '<p class="eyebrow-text">' +
       escapeHtml(t.home.featuresEyebrow) +
@@ -942,6 +1004,19 @@ import { QUIZ_DATA } from './data/kuis.js';
       '</div>' +
       '<div class="pillars-grid">' +
       pillarsHtml +
+      '</div>' +
+      '</section>' +
+      '<section aria-labelledby="about-heading" class="about-editorial" data-reveal>' +
+      '<header class="about-editorial-header">' +
+      '<p class="eyebrow-text">' +
+      escapeHtml(t.home.aboutEyebrow) +
+      '</p>' +
+      '<h2 id="about-heading" class="about-heading">' +
+      escapeHtml(t.home.aboutHeading) +
+      '</h2>' +
+      '</header>' +
+      '<div class="about-paragraphs">' +
+      paragraphsHtml +
       '</div>' +
       '</section>' +
       '</div>'
@@ -986,15 +1061,11 @@ import { QUIZ_DATA } from './data/kuis.js';
           t.articles.exploreTermBtn + ': ' + item.term;
 
         return (
-          '<article class="glossary-card">' +
+          '<article class="glossary-card" data-reveal>' +
           '<div class="min-w-0">' +
           '<div class="card-meta-row">' +
           '<span class="card-meta-category">' +
           escapeHtml(item.category) +
-          '</span>' +
-          '<span aria-hidden="true">·</span>' +
-          '<span class="tabular-nums">' +
-          escapeHtml(t.articles.readMinutes(item.readMinutes)) +
           '</span>' +
           '</div>' +
           '<h2 class="card-title-numbered">' +
@@ -1053,31 +1124,33 @@ import { QUIZ_DATA } from './data/kuis.js';
     if (activeTab === 'artikel') {
       var articleCardsHtml = articles
         .map(function (article, idx) {
-          var numStr = String(idx + 1).padStart(2, '0') + '.';
+          var numStr = String(idx + 1).padStart(2, '0');
           var ariaLabel = t.articles.readArticleBtn + ': ' + article.title;
+          var isFeatured = idx === 0;
           return (
-            '<article class="article-card">' +
+            '<article class="article-card ' +
+            (isFeatured ? 'is-featured' : '') +
+            '"' +
+            (isFeatured ? '' : ' data-reveal') +
+            '>' +
             renderIllustratedFrameHtml({
               src: article.imageSrc,
               alt: article.imageAlt,
               frameClass: 'article-card-media',
               imgClass: 'article-card-media-img',
+              eager: isFeatured,
             }) +
             '<div class="article-card-body">' +
             '<div class="min-w-0">' +
             '<div class="card-meta-row">' +
-            '<span class="card-meta-category">' +
-            escapeHtml(article.category) +
-            '</span>' +
-            '<span aria-hidden="true">·</span>' +
-            '<span class="tabular-nums">' +
-            escapeHtml(t.articles.readMinutes(article.readMinutes)) +
-            '</span>' +
-            '</div>' +
-            '<h2 class="card-title-numbered">' +
             '<span class="card-number-prefix">' +
             escapeHtml(numStr) +
             '</span>' +
+            '<span class="card-meta-category">' +
+            escapeHtml(article.category) +
+            '</span>' +
+            '</div>' +
+            '<h2 class="card-title-numbered">' +
             escapeHtml(article.title) +
             '</h2>' +
             '<p class="article-card-summary">' +
@@ -1272,6 +1345,7 @@ import { QUIZ_DATA } from './data/kuis.js';
     }
 
     panelHost.innerHTML = renderArticlesTabPanelHtml(nextTab);
+    initScrollReveal();
   }
 
   /* --------------------------------------------------------------------------
@@ -1363,8 +1437,7 @@ import { QUIZ_DATA } from './data/kuis.js';
             '<p class="related-card-meta">' +
             '<span class="card-meta-category">' +
             escapeHtml(item.category) +
-            '</span> · ' +
-            escapeHtml(t.articleDetail.readTime(item.readMinutes)) +
+            '</span>' +
             '</p>' +
             '<h3 class="related-card-title">' +
             escapeHtml(item.title) +
@@ -1428,10 +1501,6 @@ import { QUIZ_DATA } from './data/kuis.js';
       '<span aria-hidden="true">·</span>' +
       '<span>' +
       escapeHtml(article.category) +
-      '</span>' +
-      '<span aria-hidden="true">·</span>' +
-      '<span class="tabular-nums">' +
-      escapeHtml(t.articleDetail.readTime(article.readMinutes)) +
       '</span>' +
       '</div>' +
       '<h1 class="detail-title">' +
@@ -1616,8 +1685,7 @@ import { QUIZ_DATA } from './data/kuis.js';
             '<p class="related-card-meta">' +
             '<span class="card-meta-category">' +
             escapeHtml(item.category) +
-            '</span> · ' +
-            escapeHtml(t.glossaryDetail.readTime(item.readMinutes)) +
+            '</span>' +
             '</p>' +
             '<h3 class="related-card-title">' +
             escapeHtml(item.term) +
@@ -1685,10 +1753,6 @@ import { QUIZ_DATA } from './data/kuis.js';
       '<span>' +
       escapeHtml(term.category) +
       '</span>' +
-      '<span aria-hidden="true">·</span>' +
-      '<span class="tabular-nums">' +
-      escapeHtml(t.glossaryDetail.readTime(term.readMinutes)) +
-      '</span>' +
       '</div>' +
       '<h1 class="detail-title">' +
       escapeHtml(term.term) +
@@ -1738,6 +1802,7 @@ import { QUIZ_DATA } from './data/kuis.js';
         var isSelected = idx === activeIdx;
         var mobileLabel =
           state.language === 'en' ? 'P' + item.number : item.shortLabel;
+        var numBadge = String(item.number).padStart(2, '0');
         return (
           '<button type="button" role="tab" id="sila-tab-' +
           item.number +
@@ -1754,7 +1819,17 @@ import { QUIZ_DATA } from './data/kuis.js';
           escapeHtml(mobileLabel) +
           '</span>' +
           '<span class="sila-label-desktop">' +
+          '<span class="sila-tab-num">' +
+          escapeHtml(numBadge) +
+          '</span>' +
+          '<span class="sila-tab-copy">' +
+          '<span class="sila-tab-short">' +
           escapeHtml(item.shortLabel) +
+          '</span>' +
+          '<span class="sila-tab-preview">' +
+          escapeHtml(item.silaTitle) +
+          '</span>' +
+          '</span>' +
           '</span>' +
           '</button>'
         );
@@ -1831,25 +1906,27 @@ import { QUIZ_DATA } from './data/kuis.js';
       '">' +
       '<section aria-labelledby="etika-heading" class="ethics-hero-card">' +
       '<div class="hero-grid">' +
-      '<div class="hero-text-col">' +
+      '<div class="hero-head-col">' +
       '<p class="eyebrow-text">' +
       escapeHtml(t.ethics.eyebrow) +
       '</p>' +
-      '<h1 id="etika-heading" class="hero-title" style="margin-top:0.375rem">' +
+      '<h1 id="etika-heading" class="hero-title ethics-hero-title">' +
       escapeHtml(t.ethics.heading) +
       '</h1>' +
-      '<p class="hero-desc">' +
-      escapeHtml(t.ethics.subtitle) +
-      '</p>' +
       '</div>' +
       '<div class="hero-art-col">' +
       renderIllustratedFrameHtml({
         src: ethicsImage.src,
+        darkSrc: ethicsImage.darkSrc,
         alt: ethicsImage.alt,
         frameClass: 'ethics-hero-frame',
         imgClass: 'ethics-hero-img',
+        eager: true,
       }) +
       '</div>' +
+      '<p class="hero-desc">' +
+      escapeHtml(t.ethics.subtitle) +
+      '</p>' +
       '</div>' +
       '</section>' +
       '<section aria-labelledby="pancasila-heading" class="ethics-section">' +
@@ -1888,7 +1965,7 @@ import { QUIZ_DATA } from './data/kuis.js';
       '</div>' +
       '</div>' +
       '</section>' +
-      '<section aria-labelledby="hak-kewajiban-heading" class="ethics-section">' +
+      '<section aria-labelledby="hak-kewajiban-heading" class="ethics-section" data-reveal>' +
       '<div class="section-intro">' +
       '<p class="eyebrow-text-md">' +
       escapeHtml(t.ethics.civicEyebrow) +
@@ -1901,7 +1978,7 @@ import { QUIZ_DATA } from './data/kuis.js';
       '</p>' +
       '</div>' +
       '<div class="civic-grid">' +
-      '<div class="civic-card">' +
+      '<div class="civic-card is-rights">' +
       '<h3 class="civic-card-title">' +
       escapeHtml(t.ethics.rightsTitle) +
       '</h3>' +
@@ -1912,7 +1989,7 @@ import { QUIZ_DATA } from './data/kuis.js';
       renderCivicItems(rights) +
       '</div>' +
       '</div>' +
-      '<div class="civic-card">' +
+      '<div class="civic-card is-duties">' +
       '<h3 class="civic-card-title">' +
       escapeHtml(t.ethics.dutiesTitle) +
       '</h3>' +
@@ -2084,7 +2161,7 @@ import { QUIZ_DATA } from './data/kuis.js';
             '">' +
             rankContent +
             '</span>' +
-            '<div class="min-w-0" style="flex:1">' +
+            '<div class="flex-1-min">' +
             '<p class="lb-player-name">' +
             escapeHtml(entry.playerName) +
             youBadge +
@@ -2128,7 +2205,7 @@ import { QUIZ_DATA } from './data/kuis.js';
       (compact ? 'is-compact' : '') +
       '">' +
       '<div class="lb-header">' +
-      '<div class="min-w-0" style="flex:1">' +
+      '<div class="flex-1-min">' +
       '<div class="lb-kicker-row">' +
       '<span>' +
       escapeHtml(t.leaderboard.topTenTag) +
@@ -2231,12 +2308,9 @@ import { QUIZ_DATA } from './data/kuis.js';
 
     var headerHtml =
       '<section aria-labelledby="kuis-heading" class="quiz-header-block">' +
-      '<div class="quiz-eyebrow-row">' +
-      '<span class="eyebrow-text-md">' +
-      escapeHtml(t.quiz.eyebrow(selectedMode)) +
-      '</span>' +
-      topChipHtml +
-      '</div>' +
+      (topChipHtml
+        ? '<div class="quiz-eyebrow-row">' + topChipHtml + '</div>'
+        : '') +
       '<h1 id="kuis-heading" class="quiz-heading">' +
       escapeHtml(t.quiz.heading) +
       '</h1>' +
@@ -2297,6 +2371,8 @@ import { QUIZ_DATA } from './data/kuis.js';
         '<section aria-label="' +
         escapeHtml(t.quiz.readyCardTitle) +
         '" class="quiz-setup-card">' +
+        '<div class="quiz-setup-desk">' +
+        '<div class="quiz-setup-left">' +
         '<p class="eyebrow-text">' +
         escapeHtml(t.quiz.readyCardEyebrow) +
         '</p>' +
@@ -2331,8 +2407,10 @@ import { QUIZ_DATA } from './data/kuis.js';
         modeBtnsHtml +
         '</div>' +
         '</div>' +
+        '</div>' +
+        '<div class="quiz-setup-right">' +
         '<div class="quiz-stats-strip">' +
-        '<div>' +
+        '<div class="quiz-stat-cell">' +
         '<p class="quiz-stat-val quiz-stat-val-accent">' +
         selectedMode +
         '</p>' +
@@ -2340,7 +2418,7 @@ import { QUIZ_DATA } from './data/kuis.js';
         escapeHtml(t.quiz.statQuestions) +
         '</p>' +
         '</div>' +
-        '<div class="quiz-stat-mid">' +
+        '<div class="quiz-stat-cell quiz-stat-mid">' +
         '<p class="quiz-stat-val">' +
         pool.length +
         '</p>' +
@@ -2348,9 +2426,9 @@ import { QUIZ_DATA } from './data/kuis.js';
         escapeHtml(t.quiz.statBank) +
         '</p>' +
         '</div>' +
-        '<div>' +
+        '<div class="quiz-stat-cell">' +
         '<p class="quiz-stat-val">' +
-        (topEntryForMode ? topEntryForMode.score + '/' + selectedMode : '-') +
+        (topEntryForMode ? topEntryForMode.score + '/' + selectedMode : '—') +
         '</p>' +
         '<p class="quiz-stat-label">' +
         escapeHtml(
@@ -2361,12 +2439,14 @@ import { QUIZ_DATA } from './data/kuis.js';
         '</p>' +
         '</div>' +
         '</div>' +
-        '<button type="button" data-testid="quiz-start-btn" data-action="start-quiz-session" class="btn-primary btn-full quiz-start-btn">' +
+        '<button type="button" data-testid="quiz-start-btn" data-action="start-quiz-session" class="btn-accent btn-full quiz-start-btn">' +
         '<span>' +
         escapeHtml(t.quiz.startButton(selectedMode)) +
         '</span>' +
         ICONS.arrowRight +
         '</button>' +
+        '</div>' +
+        '</div>' +
         '</section>' +
         '<section aria-labelledby="all-leaderboards-heading" class="leaderboards-section">' +
         '<div class="leaderboards-top-row">' +
@@ -2383,7 +2463,7 @@ import { QUIZ_DATA } from './data/kuis.js';
         '</div>' +
         adminNoticeHtml +
         '</div>' +
-        '<div data-testid="all-leaderboards-grid" class="leaderboards-grid">' +
+        '<div data-testid="all-leaderboards-grid" class="leaderboards-grid" data-reveal>' +
         '<div data-testid="leaderboard-slot-20" class="leaderboard-slot">' +
         renderLeaderboardCardHtml({
           mode: 20,
@@ -3079,12 +3159,96 @@ import { QUIZ_DATA } from './data/kuis.js';
     }
   }
 
+  /* --------------------------------------------------------------------------
+     Scroll-Reveal Ringan (GPU transform/opacity) & Bilah Progres Baca
+     -------------------------------------------------------------------------- */
+  var revealObserver = null;
+  var readingProgressRaf = null;
+
+  function initScrollReveal() {
+    if (revealObserver) {
+      revealObserver.disconnect();
+      revealObserver = null;
+    }
+
+    var targets = document.querySelectorAll('[data-reveal]');
+    if (!targets.length) return;
+
+    var prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (prefersReduced || typeof IntersectionObserver === 'undefined') {
+      targets.forEach(function (el) {
+        el.classList.add('is-revealed');
+      });
+      return;
+    }
+
+    var visibleQueue = 0;
+    revealObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var el = entry.target;
+          var delayMs = Math.min(visibleQueue * 45, 220);
+          visibleQueue += 1;
+          el.style.setProperty('--reveal-delay', delayMs + 'ms');
+          el.classList.add('is-revealed');
+          revealObserver.unobserve(el);
+        });
+        window.setTimeout(function () {
+          visibleQueue = 0;
+        }, 120);
+      },
+      { threshold: 0.06, rootMargin: '0px 0px -24px 0px' }
+    );
+
+    targets.forEach(function (el) {
+      el.classList.remove('is-revealed');
+      revealObserver.observe(el);
+    });
+  }
+
+  function updateReadingProgressBar() {
+    var bar = document.getElementById('reading-progress-bar');
+    if (!bar) return;
+    var isDetailView =
+      state.user &&
+      state.route.page === 'artikel' &&
+      Boolean(state.route.articleId || state.route.termId);
+
+    if (!isDetailView) {
+      bar.classList.remove('is-visible');
+      bar.style.transform = 'scaleX(0)';
+      return;
+    }
+
+    var doc = document.documentElement;
+    var scrollable = doc.scrollHeight - window.innerHeight;
+    var ratio = scrollable > 20 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+    bar.classList.add('is-visible');
+    bar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+  }
+
+  function scheduleReadingProgressUpdate() {
+    if (readingProgressRaf !== null) return;
+    readingProgressRaf = window.requestAnimationFrame(function () {
+      readingProgressRaf = null;
+      updateReadingProgressBar();
+    });
+  }
+
   function renderCurrentPage(scrollTop) {
     renderAppVisibility();
     applyShellTranslations();
     updateNavActiveIndicators();
 
-    if (!state.user) return;
+    if (!state.user) {
+      updateReadingProgressBar();
+      return;
+    }
 
     var container = document.getElementById('page-view-container');
     if (!container) return;
@@ -3120,6 +3284,9 @@ import { QUIZ_DATA } from './data/kuis.js';
     if (scrollTop) {
       window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
     }
+
+    initScrollReveal();
+    updateReadingProgressBar();
   }
 
   function navigateToRoute(nextRoute, opts) {
@@ -3215,8 +3382,21 @@ import { QUIZ_DATA } from './data/kuis.js';
       popThemeSwitch.addEventListener('click', handleToggleTheme);
     }
 
-    /* 3. Tombol Bahasa (ID / EN) */
+    /* 3. Tombol Bahasa (ID / EN) & 5 Palet Warna Minimalis */
     document.addEventListener('click', function (event) {
+      var paletteBtn = event.target.closest('[data-palette-btn]');
+      if (paletteBtn) {
+        var nextPalette = paletteBtn.getAttribute('data-palette-btn');
+        if (PALETTE_THEME_COLORS[nextPalette]) {
+          state.palette = nextPalette;
+          if (typeof Quiz.savePalette === 'function') {
+            Quiz.savePalette(nextPalette);
+          }
+          applyPaletteToDocument();
+        }
+        return;
+      }
+
       var langBtn = event.target.closest('[data-lang-btn]');
       if (langBtn) {
         var nextLang = langBtn.getAttribute('data-lang-btn');
@@ -3226,6 +3406,13 @@ import { QUIZ_DATA } from './data/kuis.js';
           renderCurrentPage(false);
         }
       }
+    });
+
+    window.addEventListener('scroll', scheduleReadingProgressUpdate, {
+      passive: true,
+    });
+    window.addEventListener('resize', scheduleReadingProgressUpdate, {
+      passive: true,
     });
 
     /* 4. Menu Popover Pojok Kanan Atas */
@@ -3636,6 +3823,10 @@ import { QUIZ_DATA } from './data/kuis.js';
     if (!Quiz) return;
 
     state.theme = Quiz.loadTheme();
+    state.palette =
+      typeof Quiz.loadPalette === 'function'
+        ? Quiz.loadPalette()
+        : 'terracotta';
     state.language = Quiz.loadLanguage();
     state.user = Quiz.loadDeviceUser();
 

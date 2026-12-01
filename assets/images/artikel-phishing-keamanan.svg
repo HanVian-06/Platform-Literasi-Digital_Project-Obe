@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a4-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a4-dots)"/>
+  <circle cx="592" cy="322" r="118" fill="#F2DDD4" fill-opacity="0.8"/>
+  <!-- Ponsel dengan File APK Palsu yang Diblokir -->
+  <rect x="116" y="66" width="236" height="368" rx="28" fill="#1C1916"/>
+  <rect x="134" y="92" width="200" height="316" rx="16" fill="#FCFBF8"/>
+  <rect x="206" y="78" width="56" height="5" rx="2.5" fill="#635B52"/>
+  <!-- Lampiran .APK Palsu -->
+  <rect x="154" y="124" width="160" height="114" rx="12" fill="#F2DDD4" stroke="#B4232C" stroke-width="2"/>
+  <rect x="172" y="142" width="56" height="24" rx="6" fill="#B4232C"/>
+  <rect x="184" y="151" width="32" height="6" rx="3" fill="#FCFBF8"/>
+  <rect x="172" y="182" width="124" height="8" rx="4" fill="#1C1916"/>
+  <rect x="172" y="200" width="90" height="7" rx="3.5" fill="#7A7268"/>
+  <!-- Status Blokir Aman -->
+  <rect x="154" y="262" width="160" height="120" rx="12" fill="#DCE8E1" stroke="#1F6F47" stroke-width="2"/>
+  <circle cx="234" cy="306" r="24" fill="#1F6F47"/>
+  <path d="M223 306.5L230.5 314L246 298" stroke="#FCFBF8" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="182" y="346" width="104" height="8" rx="4" fill="#1C1916"/>
+  <!-- Kail Phishing di Atas -->
+  <path d="M474 44V174C474 206 498 228 526 228C552 228 572 208 572 184V166" stroke="#B43E18" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M560 178L572 162L584 178" stroke="#B43E18" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tanda Pemutus Kail -->
+  <line x1="452" y1="112" x2="496" y2="128" stroke="#1C1916" stroke-width="4" stroke-linecap="round"/>
+  <!-- Perisai Pertahanan Siber Kanan -->
+  <path d="M578 206L678 242V316C678 372 636 414 578 434C520 414 478 372 478 316V242L578 206Z" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M578 232L652 259V314C652 356 621 388 578 403C535 388 504 356 504 314V259L578 232Z" fill="#1C1916"/>
+  <path d="M548 318L569 339L612 294" stroke="#EE8259" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

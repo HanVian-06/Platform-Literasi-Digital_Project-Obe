@@ -11,7 +11,7 @@ export const GLOSSARY_DATA = {
         "Menurut Badan Siber dan Sandi Negara (BSSN) serta CISA (Cybersecurity and Infrastructure Security Agency), phishing merupakan gerbang serangan siber yang paling umum karena menargetkan kelengahan manusia, bukan sekadar celah teknis perangkat lunak.",
         "Pelaku phishing biasanya menciptakan rasa panik (\"akun Anda akan diblokir dalam 2 jam\") atau umpan menarik (\"bantuan kuota mahasiswa\", \"undian berhadiah\") agar korban segera mengeklik tautan tiruan atau memasang file berbahaya tanpa mengecek keaslian pengirim."
       ],
-      "variantsTitle": "Jenis-Jenis Serangan Phishing yang Sering Terjadi",
+      "variantsTitle": "Ragam Modus Phishing",
       "variants": [
         {
           "name": "Email Phishing (Massal)",
@@ -39,7 +39,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Seseorang mengirim tautan situs tiruan berkedok pembaruan akun kampus atau file \"Undangan_Resmi.apk\" lewat WhatsApp untuk mencuri kata sandi email dan menyadap kode OTP.",
-      "realCasesTitle": "Contoh Nyata Kasus Phishing di Masyarakat",
+      "realCasesTitle": "Kasus di Lapangan",
       "realCases": [
         "Modus file .apk berkedok \"Undangan Pernikahan Digital\" dan \"Foto Paket Kurir\" lewat WhatsApp yang berkali-kali diperingatkan oleh BSSN dan Polri karena menguras saldo rekening lewat penyadapan SMS OTP.",
         "Pesan berantai berisi situs palsu \"Perubahan Tarif Transfer Antarbank\" yang meminta nasabah mengisi nomor kartu ATM, PIN, dan kode OTP di formulir tiruan.",
@@ -76,10 +76,10 @@ export const GLOSSARY_DATA = {
       "term": "Doxing",
       "definition": "Tindakan mencari, mengumpulkan, lalu menyebarluaskan data pribadi seseorang ke ruang publik tanpa persetujuan untuk mengintimidasi, mempermalukan, atau membahayakan korban.",
       "overview": [
-        "Istilah doxing berasal dari kata \"dropping docs\" (membocorkan dokumen). Di era media sosial, pelaku sering menggabungkan potongan data publik yang tersebar (OSINT) seperti foto lama, tag lokasi, hingga kebocoran data untuk membongkar identitas asli seseorang.",
+        "Istilah doxing berasal dari kata \"dropping docs\" (membocorkan dokumen). Di media sosial, pelaku kerap menggabungkan potongan data publik yang tersebar (OSINT) seperti foto lama, tag lokasi, hingga kebocoran data untuk membongkar identitas asli seseorang.",
         "Di Indonesia, penyebaran data pribadi orang lain secara melawan hukum melanggar Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) dan dapat menimbulkan ancaman keselamatan fisik maupun tekanan psikologis berat bagi korban."
       ],
-      "variantsTitle": "Bentuk-Bentuk Doxing yang Kerap Terjadi",
+      "variantsTitle": "Bentuk Doxing",
       "variants": [
         {
           "name": "Deanonymization (Pembongkaran Identitas)",
@@ -95,7 +95,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Saat terjadi perdebatan di media sosial, sebuah akun mengunggah nomor ponsel pribadi, alamat rumah, dan foto KTM mahasiswa lain tanpa persetujuan.",
-      "realCasesTitle": "Contoh Nyata Kasus Doxing",
+      "realCasesTitle": "Kasus di Lapangan",
       "realCases": [
         "Penyebaran foto KTP, nomor HP, dan alamat rumah seseorang di platform X/TikTok oleh warganet setelah terjadi perselisihan pendapat viral, memicu teror pesan dan telepon dari orang tak dikenal.",
         "Praktik pinjaman daring ilegal yang mengakses daftar kontak lalu menyebarkan foto KTP dan identitas peminjam ke kerabat atau rekan kampus sebagai alat intimidasi.",
@@ -146,7 +146,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Karena selalu menyukai dan membagikan unggahan dari satu sudut pandang saja, linimasa media sosial hanya memunculkan pendapat serupa sehingga informasi pembanding hampir tidak pernah terlihat.",
-      "realCasesTitle": "Contoh Nyata Echo Chamber di Ruang Digital",
+      "realCasesTitle": "Contoh di Ruang Digital",
       "realCases": [
         "Menjelang pemilu atau isu kebijakan publik, pengguna media sosial sering hanya melihat potongan video yang memuji satu kubu dan menyerang kubu lain karena interaksi sebelumnya direkam algoritma.",
         "Grup komunitas kesehatan alternatif yang terus meneruskan klaim \"obat herbal penyembuh instan\" dan menolak tautan klarifikasi medis dari dokter atau Kemenkes.",
@@ -181,7 +181,7 @@ export const GLOSSARY_DATA = {
         "Clickbait memanfaatkan \"curiosity gap\" (celah rasa penasaran)—yakni memberikan informasi yang sengaja dipotong tepat sebelum inti cerita agar pembaca terdorong mengeklik tautan.",
         "Meskipun tidak semua artikel clickbait berisi kebohongan total, judul yang menyesatkan sangat berbahaya karena banyak pengguna media sosial hanya membaca judul lalu langsung membagikan ulang sehingga memicu salah paham massal."
       ],
-      "variantsTitle": "Pola & Jenis Clickbait yang Umum Dijumpai",
+      "variantsTitle": "Pola Clickbait",
       "variants": [
         {
           "name": "Curiosity Gap (Judul Menggantung)",
@@ -197,7 +197,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Sebuah tautan bertuliskan \"Mahasiswa Wajib Tahu! Aturan Kuliah Berubah Besok!\" padahal isinya hanya pengumuman libur rutin atau iklan promosi.",
-      "realCasesTitle": "Contoh Nyata Jebakan Clickbait",
+      "realCasesTitle": "Contoh di Lapangan",
       "realCases": [
         "Artikel berita bertajuk \"RESMI! Daftar Daerah yang Dapat Bantuan Tunai Bulan Ini\" yang memecah informasi menjadi 5 halaman penuh iklan sebelum menyebut bahwa program tersebut hanya untuk kriteria sangat terbatas.",
         "Video singkat bertuliskan \"Kabar Duka Artis Ternama Hari Ini\" yang ternyata hanya membahas karakter sinetron atau berita lama bertahun-tahun lalu.",
@@ -232,7 +232,7 @@ export const GLOSSARY_DATA = {
         "Kata deepfake merupakan gabungan dari \"deep learning\" dan \"fake\". Dengan model AI generatif modern, pelaku cukup mengumpulkan beberapa foto atau cuplikan audio singkat seseorang untuk menciptakan tiruan wajah maupun suara yang sulit dibedakan sekilas.",
         "BSSN dan TurnBackHoax.id (MAFINDO) mencatat lonjakan penyalahgunaan deepfake untuk penipuan finansial, pencatutan nama pejabat/tokoh publik, hingga penipuan panggilan telepon berbasis kloning suara."
       ],
-      "variantsTitle": "Jenis-Jenis Manipulasi Deepfake",
+      "variantsTitle": "Ragam Manipulasi Deepfake",
       "variants": [
         {
           "name": "Face-Swap Video (Tukar Wajah)",
@@ -248,7 +248,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Video singkat wajah seorang tokoh publik yang seolah mempromosikan tautan investasi cepat kaya, padahal gerak bibirnya kurang sinkron dan audionya hasil rekayasa AI.",
-      "realCasesTitle": "Contoh Nyata Kasus Deepfake",
+      "realCasesTitle": "Kasus Terdokumentasi",
       "realCases": [
         "Video deepfake mencatut nama dan wajah pejabat negara maupun presenter berita televisi nasional yang seolah mempromosikan situs judi daring dan dana hibah palsu (telah berulang kali dibantah TurnBackHoax.id).",
         "Kasus penipuan kloning suara (AI voice scam) yang meniru suara anggota keluarga seolah mengalami kecelakaan lalu mendesak korban mentransfer uang ke rekening baru.",
@@ -288,7 +288,7 @@ export const GLOSSARY_DATA = {
         "UNICEF Indonesia menekankan bahwa cyberbullying berbeda dari perundungan tatap muka karena serangannya bisa berlangsung 24 jam tanpa jeda, pelakunya dapat bersembunyi di balik akun anonim, dan jejak penghinaannya mudah disebar ulang oleh banyak orang.",
         "Dampak cyberbullying mencakup stres berkepanjangan, kecemasan sosial, penurunan prestasi akademik, hingga rasa tidak aman di lingkungan kampus jika saksi memilih diam atau ikut menertawakan."
       ],
-      "variantsTitle": "Bentuk-Bentuk Cyberbullying yang Sering Muncul",
+      "variantsTitle": "Bentuk Cyberbullying",
       "variants": [
         {
           "name": "Harassment & Flaming (Pelecehan & Makian)",
@@ -308,7 +308,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Akun anonim mengirim komentar penghinaan fisik secara terus-menerus atau menyebarkan meme yang mempermalukan salah satu mahasiswa di grup angkatan.",
-      "realCasesTitle": "Contoh Nyata Cyberbullying di Lingkungan Pelajar & Mahasiswa",
+      "realCasesTitle": "Kasus di Lingkungan Kampus",
       "realCases": [
         "Penggunaan akun menfess atau akun anonim kampus untuk menyebarkan foto candid mahasiswa disertai komentar body shaming yang memicu hujatan berantai.",
         "Serangan komentar massal di unggahan media sosial seseorang setelah potongan videonya diedit keluar konteks hingga korban terpaksa menutup seluruh akunnya.",
@@ -355,7 +355,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Komentar kasar yang pernah ditulis di forum publik bertahun-tahun lalu masih muncul di hasil pencarian nama saat mahasiswa melamar magang atau pekerjaan.",
-      "realCasesTitle": "Contoh Nyata Dampak Jejak Digital",
+      "realCasesTitle": "Dampak di Lapangan",
       "realCases": [
         "Perekrut perusahaan dan panitia beasiswa kini rutin menelusuri nama kandidat di mesin pencari dan media sosial; unggahan kasar atau tidak etis di masa lalu dapat menggugurkan lamaran.",
         "Kebiasaan menandai lokasi (check-in) secara real-time di media sosial publik dimanfaatkan pelaku kejahatan untuk mengetahui waktu rumah sedang kosong.",
@@ -390,7 +390,7 @@ export const GLOSSARY_DATA = {
         "Mengandalkan kata sandi saja tidak lagi cukup karena kebocoran data situs pihak ketiga atau serangan phishing dapat membuat sandi jatuh ke tangan peretas.",
         "Dengan mengaktifkan 2FA (Two-Factor Authentication), akun tetap terkunci rapat meskipun kata sandi utama sudah diketahui orang lain, sebab penyerang tidak memiliki bukti verifikasi kedua yang hanya ada di perangkat pemilik akun."
       ],
-      "variantsTitle": "Jenis-Jenis Metode 2FA (Dari Dasar Hingga Paling Aman)",
+      "variantsTitle": "Metode Autentikasi 2FA",
       "variants": [
         {
           "name": "Kode OTP via SMS",
@@ -410,7 +410,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Saat seseorang mencoba masuk ke email mahasiswa dari perangkat baru, sistem menolak akses sebelum memasukkan kode 6 digit dari aplikasi autentikator di ponsel pemilik akun.",
-      "realCasesTitle": "Contoh Nyata Pentingnya 2FA",
+      "realCasesTitle": "Kasus Pengamanan Akun",
       "realCases": [
         "Riset keamanan Google dan CISA menunjukkan bahwa mengaktifkan 2FA secara drastis memblokir sebagian besar serangan pengambilalihan akun massal berbasis kata sandi bocor (credential stuffing).",
         "Kasus pembajakan akun WhatsApp dan Instagram mahasiswa sering terjadi karena pengguna tidak mengaktifkan verifikasi dua langkah (Two-Step Verification PIN), sehingga pelaku mudah merebut akun.",
@@ -461,7 +461,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Meneruskan jadwal ujian yang ternyata sudah diubah karena lupa mengecek adalah misinformasi, sedangkan membuat pengumuman beasiswa palsu untuk mencuri data pendaftar adalah disinformasi.",
-      "realCasesTitle": "Contoh Nyata Misinformasi, Disinformasi & Malinformasi",
+      "realCasesTitle": "Contoh di Lapangan",
       "realCases": [
         "Misinformasi: Anggota grup keluarga meneruskan pesan tips kesehatan keliru tentang pengobatan darurat dengan niat baik ingin menolong, padahal informasinya tidak terbukti secara medis.",
         "Disinformasi: Situs palsu mengatasnamakan program bantuan pemerintah atau beasiswa nasional yang sengaja dibuat penipu lengkap dengan formulir pengumpul data NIK dan nomor rekening.",
@@ -501,7 +501,7 @@ export const GLOSSARY_DATA = {
         "Berbeda dengan peretasan yang menembus celah kode program, social engineering (rekayasa sosial) meretas sisi psikologis manusia—memanfaatkan rasa takut, panik, empati, kepatuhan pada otoritas, hingga ketamakan akan hadiah instan.",
         "BSSN menegaskan bahwa sebagian besar insiden penipuan rekening, pembajakan WhatsApp, dan pencurian akun mahasiswa berawal dari taktik rekayasa sosial yang membuat korban tidak sempat berpikir jernih."
       ],
-      "variantsTitle": "Teknik-Teknik Utama Social Engineering",
+      "variantsTitle": "Teknik Utama Social Engineering",
       "variants": [
         {
           "name": "Pretexting (Skenario Palsu Terencana)",
@@ -521,7 +521,7 @@ export const GLOSSARY_DATA = {
         }
       ],
       "sampleExample": "Pelaku menelepon mahasiswa dengan mengaku petugas akademik yang panik dan mendesak agar segera menyebutkan kode OTP akun agar data KRS tidak terhapus.",
-      "realCasesTitle": "Contoh Nyata Social Engineering di Sekitar Kita",
+      "realCasesTitle": "Skenario di Sekitar Kita",
       "realCases": [
         "Penipu membajak satu akun WhatsApp mahasiswa lalu mengirim pesan ke seluruh kontak dengan nada darurat (\"pinjam uang sebentar, ATM saya terblokir\") memanfaatkan rasa percaya antar teman.",
         "Panggilan telepon mengaku \"petugas bank pusat\" yang menyebut ada transaksi mencurigakan jutaan rupiah dan meminta korban membacakan kode OTP \"pembatalan transaksi\"—padahal kode itu dipakai menguras saldo.",

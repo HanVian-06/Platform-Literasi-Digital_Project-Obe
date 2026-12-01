@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a1-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a1-dots)"/>
+  <circle cx="628" cy="148" r="98" fill="#F2DDD4" fill-opacity="0.8"/>
+  <circle cx="192" cy="366" r="84" fill="#DCE8E1" fill-opacity="0.8"/>
+  <!-- Ponsel Penerima Pesan Berantai (Kiri) -->
+  <rect x="82" y="76" width="212" height="348" rx="26" fill="#1C1916"/>
+  <rect x="96" y="94" width="184" height="312" rx="16" fill="#FCFBF8"/>
+  <rect x="164" y="104" width="48" height="4.5" rx="2.25" fill="#1C1916" fill-opacity="0.18"/>
+  <!-- Gelembung Pesan "Diteruskan Berkali-kali" -->
+  <rect x="112" y="126" width="152" height="96" rx="12" fill="#F2DDD4" stroke="#B43E18" stroke-width="1.8"/>
+  <!-- Ikon Double Forward -->
+  <path d="M130 146L140 153L130 160M141 146L151 153L141 160" stroke="#B43E18" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="160" y="149" width="84" height="7" rx="3.5" fill="#B43E18"/>
+  <rect x="128" y="174" width="118" height="7" rx="3.5" fill="#1C1916" fill-opacity="0.72"/>
+  <rect x="128" y="191" width="92" height="7" rx="3.5" fill="#1C1916" fill-opacity="0.48"/>
+  <!-- Gelembung Balasan "Tahan & Cek Dulu" -->
+  <rect x="112" y="244" width="152" height="136" rx="12" fill="#DCE8E1" stroke="#1F6F47" stroke-width="1.8"/>
+  <circle cx="188" cy="288" r="22" fill="#1F6F47"/>
+  <path d="M178 288.5L185 295.5L199 280.5" stroke="#FCFBF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="142" y="324" width="92" height="7" rx="3.5" fill="#1C1916"/>
+  <rect x="156" y="340" width="64" height="6" rx="3" fill="#1F6F47"/>
+  <!-- Gelombang Rantai Viral yang Diputus -->
+  <path d="M294 174H382" stroke="#B43E18" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <path d="M356 174C386 174 386 122 426 122" stroke="#B43E18" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M356 174C386 174 386 226 426 226" stroke="#B43E18" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Perisai Gerbang 4 Pilar (Tengah-Kanan) -->
+  <rect x="424" y="88" width="292" height="324" rx="18" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.4"/>
+  <!-- Atap & Pondasi 4 Pilar CABE -->
+  <path d="M454 144L570 110L686 144H454Z" fill="#EFEAE0" stroke="#1C1916" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="454" y="144" width="232" height="14" rx="3" fill="#1C1916"/>
+  <!-- 4 Kolom Pilar Bermakna (Cakap, Aman, Budaya, Etis) -->
+  <g stroke="#1C1916" stroke-width="2">
+    <rect x="466" y="158" width="40" height="162" rx="6" fill="#FCFBF8"/>
+    <rect x="522" y="158" width="40" height="162" rx="6" fill="#FCFBF8"/>
+    <rect x="578" y="158" width="40" height="162" rx="6" fill="#FCFBF8"/>
+    <rect x="634" y="158" width="40" height="162" rx="6" fill="#FCFBF8"/>
+  </g>
+  <!-- Titik Aksen Tiap Pilar -->
+  <circle cx="486" cy="186" r="8" fill="#B43E18"/>
+  <circle cx="542" cy="186" r="8" fill="#1F6F47"/>
+  <circle cx="598" cy="186" r="8" fill="#A66D12"/>
+  <circle cx="654" cy="186" r="8" fill="#1C1916"/>
+  <!-- Garis Fluting Arsitektur Pilar -->
+  <g stroke="#1C1916" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round">
+    <line x1="486" y1="210" x2="486" y2="300"/>
+    <line x1="542" y1="210" x2="542" y2="300"/>
+    <line x1="598" y1="210" x2="598" y2="300"/>
+    <line x1="654" y1="210" x2="654" y2="300"/>
+  </g>
+  <!-- Pondasi & Lencana Stop Hoaks -->
+  <rect x="454" y="320" width="232" height="18" rx="4" fill="#1C1916"/>
+  <rect x="454" y="354" width="232" height="34" rx="10" fill="#F2EEE6"/>
+  <circle cx="478" cy="371" r="9" fill="#1F6F47"/>
+  <path d="M474.5 371L477 373.5L482 368.5" stroke="#FCFBF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="498" y="367.5" width="164" height="7" rx="3.5" fill="#1C1916" fill-opacity="0.72"/>
+  <!-- Lencana Stop di Titik Pemutus Rantai -->
+  <circle cx="384" cy="174" r="28" fill="#B43E18" stroke="#FCFBF8" stroke-width="4"/>
+  <path d="M374 164L394 184M394 164L374 184" stroke="#FCFBF8" stroke-width="4" stroke-linecap="round"/>
+</svg>

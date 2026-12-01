@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a5-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a5-dots)"/>
+  <circle cx="210" cy="348" r="102" fill="#DCE8E1" fill-opacity="0.82"/>
+  <!-- Map Berkas Hukum UU PDP -->
+  <path d="M104 98C104 88 112 80 122 80H268L296 106H480C490 106 498 114 498 124V352C498 362 490 370 480 370H122C112 370 104 362 104 352V98Z" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.5"/>
+  <rect x="132" y="132" width="110" height="128" rx="12" fill="#EFEAE0" stroke="#1C1916" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="187" cy="176" r="22" fill="#1C1916"/>
+  <path d="M155 236C160 214 172 206 187 206C202 206 214 214 219 236" fill="#1C1916"/>
+  <!-- Baris Data Pribadi Tersensor -->
+  <rect x="266" y="142" width="182" height="12" rx="5" fill="#1C1916"/>
+  <rect x="266" y="168" width="144" height="9" rx="4.5" fill="#7A7268" fill-opacity="0.55"/>
+  <rect x="266" y="196" width="194" height="28" rx="7" fill="#F2DDD4" stroke="#B43E18" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g fill="#B43E18">
+    <circle cx="286" cy="210" r="4"/>
+    <circle cx="304" cy="210" r="4"/>
+    <circle cx="322" cy="210" r="4"/>
+    <circle cx="340" cy="210" r="4"/>
+    <circle cx="358" cy="210" r="4"/>
+    <circle cx="376" cy="210" r="4"/>
+    <circle cx="394" cy="210" r="4"/>
+  </g>
+  <rect x="266" y="242" width="132" height="9" rx="4.5" fill="#7A7268" fill-opacity="0.55"/>
+  <rect x="132" y="294" width="268" height="44" rx="10" fill="#1C1916"/>
+  <rect x="154" y="311" width="144" height="10" rx="5" fill="#F6F3EC"/>
+  <rect x="330" y="309" width="48" height="14" rx="7" fill="#EE8259"/>
+  <!-- Sidik Jari Jejak Digital Kanan -->
+  <circle cx="580" cy="272" r="118" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.5"/>
+  <g stroke="#1F6F47" stroke-width="4" stroke-linecap="round">
+    <path d="M530 272C530 244 553 222 580 222C607 222 630 244 630 272C630 298 619 318 602 329"/>
+    <path d="M548 272C548 254 562 240 580 240C598 240 612 254 612 272C612 292 603 308 590 318"/>
+    <path d="M566 272C566 264 572 258 580 258C588 258 594 264 594 272C594 287 586 302 570 311"/>
+    <path d="M542 300C549 314 560 322 576 329"/>
+  </g>
+  <!-- Gembok Privasi -->
+  <rect x="444" y="324" width="88" height="94" rx="16" fill="#1F6F47" stroke="#FCFBF8" stroke-width="4"/>
+  <path d="M470 358V346C470 336 478 328 488 328C498 328 506 336 506 346V358" stroke="#FCFBF8" stroke-width="5" stroke-linecap="round"/>
+  <rect x="462" y="358" width="52" height="40" rx="8" fill="#FCFBF8"/>
+  <circle cx="488" cy="378" r="6" fill="#1F6F47"/>
+</svg>

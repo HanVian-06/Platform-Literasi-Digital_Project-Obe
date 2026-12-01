@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a10-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a10-dots)"/>
+  <circle cx="608" cy="170" r="110" fill="#F3E8D0" fill-opacity="0.82"/>
+  <!-- Naskah Sitasi Akademik -->
+  <rect x="104" y="80" width="420" height="340" rx="18" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.4"/>
+  <!-- Tanda Kutip Besar -->
+  <path d="M144 162C144 140 158 124 180 120V136C168 139 163 146 163 154H180V184H144V162ZM194 162C194 140 208 124 230 120V136C218 139 213 146 213 154H230V184H194V162Z" fill="#B43E18"/>
+  <rect x="260" y="130" width="224" height="12" rx="5" fill="#1C1916"/>
+  <rect x="260" y="154" width="186" height="12" rx="5" fill="#1C1916"/>
+  <rect x="144" y="216" width="340" height="9" rx="4.5" fill="#7A7268" fill-opacity="0.58"/>
+  <rect x="144" y="236" width="312" height="9" rx="4.5" fill="#7A7268" fill-opacity="0.58"/>
+  <rect x="144" y="256" width="272" height="9" rx="4.5" fill="#7A7268" fill-opacity="0.58"/>
+  <!-- Daftar Pustaka Bernomor -->
+  <line x1="144" y1="296" x2="484" y2="296" stroke="#1C1916" stroke-opacity="0.16" stroke-width="1.5"/>
+  <rect x="144" y="316" width="46" height="16" rx="4" fill="#DCE8E1"/>
+  <rect x="204" y="320" width="246" height="8" rx="4" fill="#1C1916" fill-opacity="0.72"/>
+  <rect x="144" y="346" width="46" height="16" rx="4" fill="#F2DDD4"/>
+  <rect x="204" y="350" width="208" height="8" rx="4" fill="#1C1916" fill-opacity="0.72"/>
+  <rect x="144" y="376" width="46" height="16" rx="4" fill="#F3E8D0"/>
+  <rect x="204" y="380" width="226" height="8" rx="4" fill="#1C1916" fill-opacity="0.72"/>
+  <!-- Medali Hak Cipta © -->
+  <circle cx="608" cy="174" r="76" fill="#1C1916"/>
+  <circle cx="608" cy="174" r="56" stroke="#F6F3EC" stroke-width="5"/>
+  <path d="M628 154C617 144 599 145 590 156C581 167 581 182 590 192C599 203 617 204 628 194" stroke="#EE8259" stroke-width="10" stroke-linecap="round"/>
+  <!-- Ujung Pena Akademik -->
+  <path d="M556 390L586 306L666 276L636 358L556 390Z" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="556" y1="390" x2="612" y2="334" stroke="#B43E18" stroke-width="3"/>
+  <circle cx="612" cy="334" r="7" fill="#B43E18"/>
+</svg>

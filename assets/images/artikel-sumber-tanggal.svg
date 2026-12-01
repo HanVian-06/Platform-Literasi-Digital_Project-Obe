@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <pattern id="a2-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1C1916" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#F2EEE6"/>
+  <rect width="800" height="500" fill="url(#a2-dots)"/>
+  <circle cx="176" cy="134" r="92" fill="#DCE8E1" fill-opacity="0.8"/>
+  <!-- Tab Pembanding Lateral Reading di Belakang -->
+  <rect x="242" y="64" width="406" height="264" rx="16" fill="#E8E1D5" stroke="#1C1916" stroke-opacity="0.3" stroke-width="2"/>
+  <line x1="242" y1="104" x2="648" y2="104" stroke="#1C1916" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="268" y="79" width="88" height="12" rx="6" fill="#FCFBF8"/>
+  <rect x="370" y="79" width="88" height="12" rx="6" fill="#1C1916" fill-opacity="0.16"/>
+  <!-- Kliping Berita & Bukti Visual Utama -->
+  <rect x="96" y="102" width="424" height="328" rx="16" fill="#FCFBF8" stroke="#1C1916" stroke-width="2.4"/>
+  <line x1="96" y1="150" x2="520" y2="150" stroke="#1C1916" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Domain & Tanggal Publikasi -->
+  <rect x="122" y="118" width="144" height="20" rx="10" fill="#EFEAE0"/>
+  <circle cx="136" cy="128" r="4.5" fill="#1F6F47"/>
+  <rect x="148" y="125" width="98" height="6" rx="3" fill="#1C1916"/>
+  <rect x="384" y="118" width="110" height="20" rx="10" fill="#F2DDD4"/>
+  <rect x="400" y="125" width="78" height="6" rx="3" fill="#B43E18"/>
+  <!-- Bukti Foto + Reverse Image Viewfinder -->
+  <rect x="122" y="172" width="372" height="152" rx="10" fill="#EAE3D6" stroke="#1C1916" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path d="M142 304L218 232L286 280L356 218L474 304H142Z" fill="#CFC6B7"/>
+  <circle cx="212" cy="210" r="16" fill="#FCFBF8"/>
+  <!-- Viewfinder Sudut Pencarian Gambar Terbalik -->
+  <path d="M210 202V188H226M390 188H406V202M210 294V308H226M390 308H406V294" stroke="#B43E18" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="308" cy="248" r="24" stroke="#B43E18" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Garis Berita Bawah -->
+  <rect x="122" y="344" width="256" height="11" rx="5" fill="#1C1916"/>
+  <rect x="122" y="368" width="358" height="7.5" rx="3.75" fill="#7A7268" fill-opacity="0.58"/>
+  <rect x="122" y="388" width="290" height="7.5" rx="3.75" fill="#7A7268" fill-opacity="0.58"/>
+  <!-- Kartu Kalender & Sumber Terverifikasi Kanan -->
+  <rect x="498" y="138" width="206" height="118" rx="14" fill="#1C1916"/>
+  <rect x="522" y="162" width="66" height="8" rx="4" fill="#EE8259"/>
+  <rect x="522" y="184" width="154" height="11" rx="5" fill="#F6F3EC"/>
+  <rect x="522" y="208" width="112" height="9" rx="4.5" fill="#52B788"/>
+  <!-- Lensa Cek Fakta -->
+  <circle cx="584" cy="332" r="68" fill="#FCFBF8" stroke="#1C1916" stroke-width="3.2"/>
+  <circle cx="584" cy="332" r="52" fill="#DCE8E1" stroke="#1F6F47" stroke-width="2.2"/>
+  <path d="M562 332.5L576 346.5L608 313.5" stroke="#1F6F47" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="634" y1="382" x2="684" y2="432" stroke="#1C1916" stroke-width="12" stroke-linecap="round"/>
+  <line x1="634" y1="382" x2="684" y2="432" stroke="#B43E18" stroke-width="4" stroke-linecap="round"/>
+</svg>

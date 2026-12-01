@@ -1253,7 +1253,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "a",
-      "explanation": "Dokumentasi bukti yang rapi (screenshot, tautan profil, dan waktu kejadian) sangat krusial sebelum memblokir pelaku karena pelaku sering menghapus komentarnya saat mulai dilaporkan."
+      "explanation": "Dokumentasi bukti yang rapi (tangkapan layar, tautan profil, dan waktu kejadian) sangat penting sebelum memblokir pelaku karena pelaku sering menghapus komentarnya saat mulai dilaporkan."
     },
     {
       "id": "q-art07-4",

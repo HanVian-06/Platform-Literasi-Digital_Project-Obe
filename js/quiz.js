@@ -14,6 +14,8 @@
   var CLIENT_ID_STORAGE_KEY = 'pldm_client_id_v1';
   var DEVICE_USER_STORAGE_KEY = 'pldm_device_user_v1';
   var THEME_STORAGE_KEY = 'pldm_theme_v1';
+  var PALETTE_STORAGE_KEY = 'pldm_palette_v1';
+  var VALID_PALETTES = ['terracotta', 'sage', 'cobalt', 'plum', 'monochrome'];
   var LANGUAGE_STORAGE_KEY = 'pldm_language_v1';
   var LOCAL_LEADERBOARDS_UPDATED_EVENT = 'pldm:local-leaderboards-updated';
 
@@ -785,6 +787,28 @@
     }
   }
 
+  function loadPalette(storage) {
+    var st = storage !== undefined ? storage : getDefaultStorage();
+    if (!st) return 'terracotta';
+    try {
+      var saved = st.getItem(PALETTE_STORAGE_KEY);
+      return VALID_PALETTES.indexOf(saved) !== -1 ? saved : 'terracotta';
+    } catch (e) {
+      return 'terracotta';
+    }
+  }
+
+  function savePalette(palette, storage) {
+    var st = storage !== undefined ? storage : getDefaultStorage();
+    if (!st) return;
+    try {
+      var valid = VALID_PALETTES.indexOf(palette) !== -1 ? palette : 'terracotta';
+      st.setItem(PALETTE_STORAGE_KEY, valid);
+    } catch (e) {
+      /* Abaikan */
+    }
+  }
+
   function loadLanguage(storage) {
     var st = storage !== undefined ? storage : getDefaultStorage();
     if (!st) return 'id';
@@ -840,6 +864,9 @@
     logoutDeviceUser: logoutDeviceUser,
     loadTheme: loadTheme,
     saveTheme: saveTheme,
+    loadPalette: loadPalette,
+    savePalette: savePalette,
+    VALID_PALETTES: VALID_PALETTES,
     loadLanguage: loadLanguage,
     saveLanguage: saveLanguage,
   };

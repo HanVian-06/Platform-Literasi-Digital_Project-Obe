@@ -16,283 +16,291 @@ export const UI_TRANSLATIONS = {
     },
     menu: {
       panelAriaLabel: 'Menu profil dan pengaturan tampilan',
-      registeredUserLabel: 'Nama User',
-      switchUserAria: 'Ganti nama / Keluar',
+      registeredUserLabel: 'Pengguna',
+      switchUserAria: 'Ganti nama atau keluar',
       appearanceLabel: 'Tampilan',
-      lightMode: 'Mode Terang',
-      darkMode: 'Mode Gelap',
+      lightMode: 'Terang',
+      darkMode: 'Gelap',
       toggleThemeAria: 'Ubah mode gelap atau terang',
+      paletteLabel: 'Palet Warna',
+      palettes: {
+        terracotta: 'Terracotta',
+        sage: 'Forest Sage',
+        cobalt: 'Editorial Cobalt',
+        plum: 'Deep Plum',
+        monochrome: 'Monochrome',
+      },
       languageLabel: 'Bahasa',
       langId: 'Indonesia',
       langEn: 'English',
       adminSectionLabel: 'Akses Admin',
-      adminLoginBtn: 'Login Admin (Google)',
-      adminLogoutBtn: 'Logout Admin',
+      adminLoginBtn: 'Masuk Admin (Google)',
+      adminLogoutBtn: 'Keluar Admin',
       adminLoggingIn: 'Memproses...',
-      adminActiveBadge: 'Admin Aktif',
+      adminActiveBadge: 'Aktif',
       adminErrorNotConfigured:
-        'Firebase belum dikonfigurasi. Tambahkan konfigurasi Firebase pada file js/firebase.js.',
+        'Konfigurasi Firebase belum diisi. Lengkapi pengaturan di file js/firebase.js terlebih dahulu.',
       adminErrorNotAuthorized:
         'Akun Google ini tidak terdaftar sebagai Admin.',
-      adminErrorPopupClosed: 'Jendela login ditutup sebelum selesai.',
-      adminErrorNetwork: 'Gagal terhubung ke layanan login. Coba lagi.',
+      adminErrorPopupClosed: 'Jendela masuk ditutup sebelum verifikasi selesai.',
+      adminErrorNetwork: 'Koneksi ke layanan autentikasi gagal. Coba beberapa saat lagi.',
     },
     onboarding: {
-      heading: 'Selamat Datang di Platform Literasi Digital',
+      heading: 'Belajar Cermat di Ruang Digital',
       description:
-        'Masukkan nama Anda untuk memulai. Nama ini tersimpan otomatis di perangkat ini dan akan digunakan pada papan skor kuis.',
-      nameLabel: 'Nama User',
-      namePlaceholder: 'Masukkan nama anda',
-      submitButton: 'Masuk ke Platform',
-      errorEmpty: 'Silakan masukkan nama Anda terlebih dahulu.',
+        'Tulis namamu untuk memulai. Data tersimpan otomatis di perangkat ini dan tercatat di papan peringkat saat menyelesaikan kuis.',
+      nameLabel: 'Nama Lengkap atau Panggilan',
+      namePlaceholder: 'Contoh: Raka Pratama',
+      submitButton: 'Mulai Belajar',
+      errorEmpty: 'Masukkan namamu terlebih dahulu.',
       errorTooShort: 'Nama minimal terdiri dari 2 karakter.',
       deviceNote:
-        'Nama dapat diganti kapan saja melalui menu pojok kanan atas, dan skor leaderboard milikmu akan otomatis menyesuaikan dengan nama baru.',
+        'Nama dapat diubah kapan saja melalui menu di pojok kanan atas.',
       languageLabel: 'Bahasa',
     },
     home: {
-      heroTitle: 'Cerdas Memilah Informasi, Beretika di Ruang Digital',
+      heroTitle: 'Cermat Memilah Informasi, Santun di Ruang Digital',
       heroDescription:
-        'Ruang belajar ringkas bagi mahasiswa untuk mengenali ciri hoaks, memahami etika digital berlandaskan nilai Pancasila, dan menguji ketelitian melalui kuis interaktif.',
-      aboutEyebrow: 'Tentang Platform Ini',
-      aboutHeading: 'Mengapa Literasi Digital Penting untuk Kita Semua?',
+        'Panduan belajar ringkas untuk mahasiswa dalam memverifikasi kabar, menerapkan etika Pancasila di internet, dan menguji pemahaman lewat kuis berperingkat.',
+      aboutEyebrow: 'Tentang Platform',
+      aboutHeading: 'Kenapa Literasi Digital Perlu Kita Biasakan?',
       aboutParagraphs: [
-        'Platform Literasi Digital Mahasiswa dirancang sebagai ruang belajar mandiri yang ringkas, terpercaya, dan nyaman diakses di berbagai perangkat untuk membantu mahasiswa maupun masyarakat umum menghadapi derasnya arus informasi di era media sosial dan kecerdasan buatan (AI). Di tengah maraknya kabar hoaks, penipuan siber seperti phishing, kebocoran data pribadi, hingga perundungan daring, kemampuan menyaring informasi secara kritis menjadi keterampilan penting dalam kehidupan sehari-hari.',
-        'Seluruh materi di dalam web ini disusun secara sistematis berdasarkan rujukan resmi dan sumber terpercaya. Kamu dapat mempelajari 10 artikel panduan anti-hoaks serta keamanan digital, menelusuri 10 kamus istilah penting lengkap beserta jenis modus dan contoh kasus nyatanya, hingga mendalami penerapan lima sila Pancasila beserta hak dan kewajiban warga negara di ruang digital.',
-        'Selain membaca materi, kamu juga bisa langsung melatih ketelitian melalui kuis interaktif dengan pilihan 10, 15, atau 20 soal acak dari bank 90 soal, dilengkapi pembahasan lengkap serta 3 papan skor (leaderboard) Top 10 yang dihitung dari jumlah jawaban benar terbanyak dan waktu pengerjaan tercepat. Web ini mendukung mode terang dan gelap, pilihan bahasa Indonesia maupun Inggris, serta stabil di HP, tablet, laptop, hingga PC.',
+        'Setiap hari kita menerima puluhan pesan berantai, potongan video viral, hingga tautan mencurigakan di grup kelas dan media sosial. Tanpa kebiasaan memeriksa sumber, siapa pun—termasuk mahasiswa—bisa mudah terkecoh hoaks, jebakan phishing, kebocoran data pribadi, atau ikut terseret perundungan daring.',
+        'Materi di platform ini disusun ringkas dari rujukan resmi supaya mudah dibaca lewat HP maupun laptop. Kamu bisa membaca 10 artikel panduan anti-hoaks dan keamanan akun, mencari 10 istilah digital lengkap beserta ragam modus dan kasus nyatanya, serta melihat contoh penerapan lima sila Pancasila beserta hak dan kewajiban warga negara di internet.',
+        'Setelah membaca materinya, kamu bisa langsung menguji pemahamanmu lewat kuis acak 10, 15, atau 20 soal dari bank 90 soal. Setiap selesai mengerjakan, tersedia pembahasan lengkap sekaligus 3 papan skor Top 10 yang diurutkan dari jumlah jawaban benar terbanyak dan waktu tercepat.',
       ],
-      featuresEyebrow: 'Empat Fitur Utama',
-      featuresHeading: 'Empat Fitur Utama Literasi Digital',
-      card1Title: 'Artikel Anti-Hoaks',
+      featuresEyebrow: 'Ruang Materi',
+      featuresHeading: 'Pilih Topik yang Ingin Dipelajari',
+      card1Title: 'Artikel Panduan',
       card1Description:
-        'Pelajari 4 pilar literasi digital, teknik cek fakta profesional, perlindungan data UU PDP, keamanan 2FA, hingga etika sitasi dari sumber terpercaya.',
+        'Kurikulum 4 pilar, verifikasi fakta, pelindungan data UU PDP, keamanan akun 2FA, hingga etika sitasi akademik.',
       card1Action: function (count) {
         return 'Buka ' + count + ' Artikel';
       },
-      card2Title: 'Kamus Istilah Digital',
+      card2Title: 'Kamus Istilah',
       card2Description:
-        'Jelajahi daftar istilah penting seputar keamanan dan literasi digital seperti Phishing, Deepfake, Doxing, hingga 2FA lengkap dengan kolom pencarian.',
+        'Referensi cepat untuk istilah seperti Phishing, Deepfake, Doxing, hingga Echo Chamber lengkap dengan cara mencegahnya.',
       card2Action: function (count) {
-        return 'Buka ' + count + ' Istilah';
+        return 'Telusuri ' + count + ' Istilah';
       },
-      card3Title: 'Etika Digital & Pancasila',
+      card3Title: 'Etika Pancasila',
       card3Description:
-        'Pahami bagaimana lima nilai Pancasila serta hak dan kewajiban warga negara diterapkan dalam aktivitas internet sehari-hari.',
+        'Penerapan lima sila Pancasila beserta batas hak dan kewajiban warga negara saat berinteraksi di ruang daring.',
       card3Action: 'Pelajari Etika',
-      card4Title: 'Kuis Literasi Digital',
+      card4Title: 'Uji Pemahaman',
       card4Description:
-        'Pilih tantangan 10, 15, atau 20 soal acak dari artikel, kamus istilah, dan Etika Pancasila, lalu adu akurasi dan kecepatanmu di 3 papan skor.',
+        'Latihan soal acak dengan tiga pilihan durasi, pembahasan langsung tiap nomor, dan peringkat berdasarkan ketepatan serta kecepatan.',
       card4Action: 'Mulai Kuis',
     },
     articles: {
-      eyebrow: 'Artikel & Kamus',
-      headingArticles: 'Sepuluh Panduan Praktis Literasi Digital',
+      eyebrow: 'Pustaka',
+      headingArticles: 'Panduan Literasi Digital',
       subtitleArticles:
-        'Kumpulan 10 bacaan terpercaya dari rujukan resmi seputar 4 pilar literasi digital, cek fakta, phishing, UU PDP, deepfake AI, keamanan 2FA, hingga hak cipta.',
-      headingGlossary: 'Kamus Literasi Digital',
+        'Sepuluh bacaan terkurasi dari lembaga rujukan mengenai verifikasi informasi, keamanan akun, privasi data, dan hak cipta.',
+      headingGlossary: 'Kamus Istilah',
       subtitleGlossary:
-        'Pelajari istilah penting di dunia digital beserta contoh kasus nyata dan cara menyikapinya dengan bahasa yang mudah dipahami.',
+        'Rangkuman istilah keamanan dan media daring beserta pola serangan, kasus di lapangan, serta langkah antisipasinya.',
       tabArticles: 'Artikel',
       tabGlossary: 'Kamus',
       readMinutes: function (mins) {
         return mins + ' mnt';
       },
-      readArticleBtn: 'Baca Artikel',
-      searchPlaceholder: 'Cari istilah (misalnya: phishing, doxing, deepfake)...',
-      searchAriaLabel: 'Cari istilah literasi digital',
+      readArticleBtn: 'Baca',
+      searchPlaceholder: 'Cari istilah, mis. phishing, doxing, atau deepfake',
+      searchAriaLabel: 'Cari istilah',
       termCount: function (filtered, total) {
-        return filtered + ' dari ' + total + ' istilah';
+        return filtered + ' dari ' + total + ' entri';
       },
-      noTermTitle: 'Istilah tidak ditemukan',
-      noTermDesc: 'Coba kata kunci lain seperti phishing, doxing, atau echo chamber.',
-      resetSearch: 'Reset Pencarian',
-      exploreTermBtn: 'Pelajari',
+      noTermTitle: 'Tidak ada hasil yang cocok',
+      noTermDesc: 'Gunakan kata kunci lain seperti phishing, doxing, atau echo chamber.',
+      resetSearch: 'Atur Ulang',
+      exploreTermBtn: 'Buka',
       termMetaSummary: function (variantsCount, sourcesCount) {
-        return variantsCount + ' jenis · ' + sourcesCount + ' sumber';
+        return variantsCount + ' ragam · ' + sourcesCount + ' rujukan';
       },
     },
     articleDetail: {
-      backToList: 'Kembali ke Daftar Artikel',
+      backToList: 'Daftar Artikel',
       articleBadgePrefix: 'Artikel',
       readTime: function (mins) {
         return mins + ' menit baca';
       },
-      sourcesTitle: 'Sumber & Tautan Referensi Resmi',
+      sourcesTitle: 'Rujukan Resmi',
       sourcesSubtitle:
-        'Buka tautan berikut untuk membaca rujukan asli dari lembaga resmi terkait.',
-      relatedEyebrow: 'Bacaan Terkait',
-      relatedHeading: 'Baca Artikel Lainnya',
-      readArticleBtn: 'Baca Artikel',
+        'Tautan berikut mengarah langsung ke dokumen dan halaman lembaga terkait.',
+      relatedEyebrow: 'Selanjutnya',
+      relatedHeading: 'Artikel Terkait',
+      readArticleBtn: 'Baca',
     },
     glossaryDetail: {
-      backToGlossary: 'Kembali ke Kamus Istilah',
+      backToGlossary: 'Kamus Istilah',
       termBadgePrefix: 'Istilah',
       readTime: function (mins) {
         return mins + ' menit baca';
       },
-      overviewHeading: 'Penjelasan Lengkap',
-      preventionHeading: 'Cara Mencegah & Menyikapinya',
-      sourcesTitle: 'Sumber & Tautan Referensi Terpercaya',
+      overviewHeading: 'Ulasan Utama',
+      preventionHeading: 'Langkah Pencegahan',
+      sourcesTitle: 'Rujukan Pendukung',
       sourcesSubtitle:
-        'Buka tautan berikut untuk mempelajari dokumen dan rujukan asli dari lembaga terpercaya.',
-      relatedEyebrow: 'Istilah Terkait',
-      relatedHeading: 'Pelajari Istilah Lainnya',
-      exploreTermBtn: 'Pelajari Istilah',
+        'Telusuri dokumen asli dari lembaga rujukan melalui tautan di bawah ini.',
+      relatedEyebrow: 'Selanjutnya',
+      relatedHeading: 'Istilah Terkait',
+      exploreTermBtn: 'Lihat',
     },
     ethics: {
-      eyebrow: 'Etika & Pancasila',
-      heading: 'Etika Digital Berlandaskan Pancasila',
+      eyebrow: 'Pedoman Etika',
+      heading: 'Etika Ruang Digital',
       subtitle:
-        'Lima nilai Pancasila menjadi kompas perilaku mahasiswa agar ruang digital tetap jujur, empatik, dan mempersatukan.',
-      pancasilaEyebrow: 'Lima Nilai Dasar di Ruang Digital',
-      pancasilaHeading: 'Keterkaitan Pancasila dengan Etika Digital',
+        'Nilai luhur Pancasila sebagai pegangan praktis dalam berbicara, menyaring informasi, dan menghargai sesama di internet.',
+      pancasilaEyebrow: 'Lima Sila',
+      pancasilaHeading: 'Implementasi di Lingkungan Kampus',
       pancasilaSubtitle:
-        'Pilih salah satu sila di bawah untuk melihat penerapan nilainya dalam kehidupan digital mahasiswa sehari-hari.',
+        'Pilih sila di samping untuk membaca maknanya beserta contoh sikap yang relevan dalam keseharian mahasiswa.',
       silaOfFive: function (num) {
-        return 'Sila ke-' + num + ' dari 5';
+        return 'Sila ' + num + ' dari 5';
       },
       selectPrincipleAria: 'Pilih Sila Pancasila',
-      civicEyebrow: 'Keseimbangan Peran Warga Negara',
-      civicHeading: 'Hak dan Kewajiban Warga Negara di Ruang Digital',
+      civicEyebrow: 'Warga Digital',
+      civicHeading: 'Hak dan Kewajiban',
       civicSubtitle:
-        'Kebebasan mengakses informasi dan berpendapat di dunia maya selalu berjalan beriringan dengan tanggung jawab terhadap sesama warga negara.',
-      rightsTitle: 'Hak Warga Negara di Ruang Digital',
-      rightsSubtitle: 'Apa yang berhak diterima setiap pengguna internet.',
-      dutiesTitle: 'Kewajiban Warga Negara di Ruang Digital',
-      dutiesSubtitle: 'Tanggung jawab bersama agar internet tetap sehat.',
+        'Kebebasan mengakses informasi dan menyampaikan pendapat selalu berjalan beriringan dengan tanggung jawab bersama.',
+      rightsTitle: 'Hak Warga Digital',
+      rightsSubtitle: 'Jaminan dasar yang layak diterima setiap pengguna internet.',
+      dutiesTitle: 'Kewajiban Warga Digital',
+      dutiesSubtitle: 'Tanggung jawab bersama untuk menjaga ekosistem daring tetap aman.',
     },
     quiz: {
       eyebrow: function (mode) {
-        return 'Kuis Interaktif · ' + mode + ' Soal Acak';
+        return 'Evaluasi · ' + mode + ' Soal Acak';
       },
-      heading: 'Kuis Literasi Digital',
+      heading: 'Uji Pemahaman',
       subtitle:
-        'Pilih mode 10, 15, atau 20 soal dari bank 90 soal. Peringkat papan skor ditentukan dari jumlah jawaban benar terbanyak dan waktu pengerjaan tercepat.',
-      modeSelectLabel: 'Pilih Jumlah Soal',
+        'Pilih paket 10, 15, atau 20 pertanyaan dari bank 90 soal. Peringkat dihitung dari jumlah jawaban benar terbanyak, lalu durasi tercepat.',
+      modeSelectLabel: 'Pilih Paket Soal',
       modeOptionLabel: function (mode) {
         return mode + ' Soal';
       },
       modeOptionDesc: function (mode) {
-        if (mode === 10) return 'Cepat & ringkas';
-        if (mode === 15) return 'Tantangan menengah';
-        return 'Tantangan penuh';
+        if (mode === 10) return 'Sesi singkat';
+        if (mode === 15) return 'Sesi standar';
+        return 'Sesi penuh';
       },
-      statQuestions: 'Soal / Sesi',
-      statBank: 'Bank Soal',
-      statBestScore: 'Skor Tertinggi',
-      readyCardEyebrow: 'Siap Menguji Pemahaman?',
-      readyCardTitle: 'Atur Sesi Kuis',
-      activePlayerLabel: 'Nama User',
+      statQuestions: 'Jumlah Soal',
+      statBank: 'Bank Pertanyaan',
+      statBestScore: 'Rekor Terbaik',
+      readyCardEyebrow: 'Pengaturan Sesi',
+      readyCardTitle: 'Siap Memulai',
+      activePlayerLabel: 'Peserta',
       lockedPlayerNote:
-        'Papan skor diperbarui otomatis jika jawaban benarmu lebih banyak atau waktumu lebih cepat pada skor yang sama. Nama user dapat diganti lewat menu pojok kanan atas.',
+        'Peringkat diperbarui otomatis saat skormu lebih tinggi atau waktumu lebih singkat. Nama peserta dapat diubah melalui menu kanan atas.',
       startButton: function (mode) {
-        return 'Mulai Kuis ' + mode + ' Soal';
+        return 'Mulai (' + mode + ' Soal)';
       },
-      leaderboardsEyebrow: 'Papan Skor Real-Time · Top 10',
-      leaderboardsHeading: 'Peringkat 3 Mode Kuis',
+      leaderboardsEyebrow: 'Papan Peringkat',
+      leaderboardsHeading: 'Sepuluh Besar Tiap Mode',
       leaderboardsSubtitle:
-        'Urutan ditentukan dari jumlah jawaban benar tertinggi, lalu waktu tercepat jika skor seri.',
-      adminActiveNotice: 'Mode Admin aktif — kamu dapat mereset papan skor.',
+        'Diurutkan berdasarkan ketepatan jawaban tertinggi dan waktu penyelesaian tersingkat.',
+      adminActiveNotice: 'Mode Admin aktif — kendali reset papan peringkat tersedia',
       questionCounter: function (current, total) {
-        return 'Soal ' + current + ' dari ' + total;
+        return 'Nomor ' + current + ' dari ' + total;
       },
       typeTrueFalse: 'Benar / Salah',
       typeMultipleChoice: 'Pilihan Ganda',
-      savingScore: 'Menyimpan skor ke papan peringkat...',
-      autoAdvanceHint: 'Pilih jawaban untuk otomatis lanjut ke soal berikutnya.',
-      resultEyebrow: 'Hasil Akhir Kuis',
+      savingScore: 'Menyimpan hasil ke papan peringkat...',
+      autoAdvanceHint: 'Pilih satu jawaban untuk lanjut otomatis ke nomor berikutnya.',
+      resultEyebrow: 'Ringkasan Hasil',
       correctLabel: 'Benar',
       wrongLabel: 'Salah',
       allLabel: 'Semua',
-      newBestBadge: 'Rekor Baru!',
-      recordCreatedNote: 'Skor pertamamu berhasil dicatat ke Papan Skor.',
+      newBestBadge: 'Rekor Baru',
+      recordCreatedNote: 'Skor pertamamu telah tercatat di papan peringkat.',
       recordImprovedNote: function (prev, prevTime) {
         return (
-          'Rekor barumu mengalahkan catatan sebelumnya (' +
+          'Hasil ini melampaui catatan sebelumnya (' +
           prev +
           ' benar · ' +
           prevTime +
-          ') dan berhasil diperbarui di Papan Skor.'
+          ') dan langsung diperbarui.'
         );
       },
       recordNotImprovedNote: function (best, total, bestTime) {
         return (
-          'Rekor terbaikmu sebelumnya (' +
+          'Rekor sebelumnya (' +
           best +
           '/' +
           total +
           ' benar · ' +
           bestTime +
-          ') masih lebih unggul, sehingga Papan Skor mempertahankan catatan terbaikmu.'
+          ') masih lebih unggul, sehingga catatan terbaikmu tetap dipertahankan.'
         );
       },
-      finalScoreLabel: 'Skor Akhir Kamu',
-      bestScoreLabel: 'Top Skor Mode Ini',
-      rankTimeLabel: 'Peringkat & Waktu',
-      noRecordYet: 'Belum ada rekor tercatat',
+      finalScoreLabel: 'Skor Sesi',
+      bestScoreLabel: 'Rekor Mode Ini',
+      rankTimeLabel: 'Peringkat & Durasi',
+      noRecordYet: 'Belum tercatat',
       playAgainBtn: function (mode) {
-        return 'Main Lagi (' + mode + ' Soal Baru)';
+        return 'Ulangi (' + mode + ' Soal Baru)';
       },
-      backToLobbyBtn: 'Lihat 3 Papan Skor & Ganti Mode',
+      backToLobbyBtn: 'Lihat Papan Peringkat',
       reviewHeading: 'Pembahasan Jawaban',
       reviewAllHeading: function (total) {
-        return 'Pembahasan Seluruh Soal (' + total + ')';
+        return 'Semua Nomor (' + total + ')';
       },
       reviewSubtitle:
-        'Tinjau kembali hasil benar/salah beserta penjelasan lengkap untuk setiap soal yang baru saja kamu kerjakan.',
-      reviewEmptyWrong: 'Hebat! Tidak ada jawaban yang salah pada sesi kuis ini.',
+        'Tinjau ulang setiap jawaban beserta penjelasan ringkas untuk memperkuat pemahaman.',
+      reviewEmptyWrong: 'Seluruh pertanyaan pada sesi ini berhasil dijawab tepat.',
       reviewEmptyCorrect:
-        'Belum ada jawaban benar pada sesi ini. Pelajari pembahasan di tab Semua.',
-      questionPrefix: 'Soal',
+        'Belum ada jawaban tepat pada sesi ini. Periksa penjelasannya di tab Semua.',
+      questionPrefix: 'Nomor',
       badgeCorrect: 'Benar',
       badgeWrong: 'Salah',
-      yourAnswerLabel: 'Jawaban kamu:',
-      correctAnswerLabel: 'Jawaban benar:',
+      yourAnswerLabel: 'Jawabanmu:',
+      correctAnswerLabel: 'Kunci jawaban:',
     },
     leaderboard: {
-      title: 'Papan Skor',
+      title: 'Papan Peringkat',
       titleForMode: function (mode) {
-        return 'Leaderboard ' + mode + ' Soal';
+        return 'Mode ' + mode + ' Soal';
       },
-      subtitle: 'Top 10 skor benar tertinggi & waktu tercepat',
+      subtitle: 'Top 10 berdasarkan skor tertinggi dan waktu tercepat',
       topTenTag: 'Top 10',
-      cloudLabel: 'Sinkron Online',
-      localLabel: 'Mode Lokal',
-      loadingLabel: 'Memuat papan skor...',
-      emptyTitle: 'Belum ada peserta',
+      cloudLabel: 'Sinkron',
+      localLabel: 'Lokal',
+      loadingLabel: 'Memuat data peringkat...',
+      emptyTitle: 'Belum ada catatan',
       emptyDescMode: function (mode) {
-        return 'Selesaikan kuis ' + mode + ' soal untuk menjadi peringkat #1!';
+        return 'Selesaikan mode ' + mode + ' soal untuk menempati posisi pertama.';
       },
-      youBadge: 'Kamu',
+      youBadge: 'Anda',
       rankLabel: 'Peringkat',
       correctWord: 'benar',
       resetBtn: 'Reset',
       resettingBtn: 'Mereset...',
-      confirmResetLabel: 'Hapus semua skor?',
-      confirmYes: 'Ya, Reset',
+      confirmResetLabel: 'Hapus seluruh skor?',
+      confirmYes: 'Ya, Hapus',
       confirmCancel: 'Batal',
     },
     offline: {
       bannerText:
-        'Anda sedang offline. Artikel, Etika, dan Kuis tetap dapat diakses dari cache lokal.',
+        'Koneksi terputus. Seluruh artikel, materi etika, dan kuis tetap dapat diakses secara lokal.',
     },
     pwa: {
-      installBtn: 'Install App',
-      installBtnAria: 'Install aplikasi ke perangkat Anda',
-      modalTitle: 'Install Literasi Digital',
+      installBtn: 'Pasang',
+      installBtnAria: 'Pasang aplikasi ke perangkat',
+      modalTitle: 'Pasang di Layar Utama',
       modalSubtitle:
-        'Pasang aplikasi ini ke layar utama agar dapat dibuka seperti aplikasi asli dan tetap dapat diakses secara offline.',
-      closeAria: 'Tutup panduan instalasi',
+        'Simpan pintasan agar platform terbuka seperti aplikasi mandiri dan tetap siap digunakan saat offline.',
+      closeAria: 'Tutup panduan',
       iosSteps: [
-        'Ketuk ikon Bagikan (Share) di bilah bawah browser Safari.',
+        'Ketuk tombol Bagikan (Share) pada bilah bawah Safari.',
         'Gulir ke bawah lalu pilih "Tambahkan ke Layar Utama" (Add to Home Screen).',
-        'Ketuk Tambah di pojok kanan atas untuk menyimpan aplikasi.',
+        'Ketuk Tambah di pojok kanan atas untuk menyimpan.',
       ],
       gotItBtn: 'Mengerti',
     },
     footer: {
       brand: 'Platform Literasi Digital',
-      subtitle: 'Gelaran OBE • Prodi Informatika',
+      subtitle: 'Gelar Karya OBE • Prodi Informatika',
     },
   },
 
@@ -312,252 +320,260 @@ export const UI_TRANSLATIONS = {
     },
     menu: {
       panelAriaLabel: 'Profile and display settings menu',
-      registeredUserLabel: 'User Name',
-      switchUserAria: 'Change name / Log out',
+      registeredUserLabel: 'Participant',
+      switchUserAria: 'Change name or sign out',
       appearanceLabel: 'Appearance',
-      lightMode: 'Light Mode',
-      darkMode: 'Dark Mode',
-      toggleThemeAria: 'Toggle dark or light mode',
+      lightMode: 'Light',
+      darkMode: 'Dark',
+      toggleThemeAria: 'Switch between dark and light mode',
+      paletteLabel: 'Color Palette',
+      palettes: {
+        terracotta: 'Terracotta',
+        sage: 'Forest Sage',
+        cobalt: 'Editorial Cobalt',
+        plum: 'Deep Plum',
+        monochrome: 'Monochrome',
+      },
       languageLabel: 'Language',
       langId: 'Indonesia',
       langEn: 'English',
       adminSectionLabel: 'Admin Access',
-      adminLoginBtn: 'Admin Login (Google)',
-      adminLogoutBtn: 'Admin Logout',
+      adminLoginBtn: 'Admin Sign In (Google)',
+      adminLogoutBtn: 'Sign Out Admin',
       adminLoggingIn: 'Signing in...',
-      adminActiveBadge: 'Admin Active',
+      adminActiveBadge: 'Active',
       adminErrorNotConfigured:
-        'Firebase is not configured yet. Add your Firebase config inside js/firebase.js.',
+        'Firebase is not configured yet. Add your project credentials in js/firebase.js first.',
       adminErrorNotAuthorized:
-        'This Google account is not authorized as an Admin.',
-      adminErrorPopupClosed: 'Login window was closed before finishing.',
-      adminErrorNetwork: 'Unable to reach authentication service. Try again.',
+        'This Google account is not authorized as Admin.',
+      adminErrorPopupClosed: 'The sign-in window closed before verification completed.',
+      adminErrorNetwork: 'Unable to reach authentication service. Please try again.',
     },
     onboarding: {
-      heading: 'Welcome to the Digital Literacy Platform',
+      heading: 'Read Critically, Navigate Safely Online',
       description:
-        'Enter your name to get started. Your name is saved automatically on this device and will be used on the quiz leaderboard.',
-      nameLabel: 'User Name',
-      namePlaceholder: 'Enter your name',
-      submitButton: 'Enter Platform',
+        'Enter your name to begin. It is saved on this device and shown on the standings board once you finish a quiz.',
+      nameLabel: 'Full Name or Nickname',
+      namePlaceholder: 'e.g. Raka Pratama',
+      submitButton: 'Begin',
       errorEmpty: 'Please enter your name first.',
-      errorTooShort: 'Name must be at least 2 characters long.',
+      errorTooShort: 'Name must be at least 2 characters.',
       deviceNote:
-        'You can change your name anytime from the top-right menu, and your leaderboard entries will update automatically.',
+        'You can update your name anytime from the top-right menu.',
       languageLabel: 'Language',
     },
     home: {
-      heroTitle: 'Think Critically Online, Act Ethically in Digital Spaces',
+      heroTitle: 'Read Critically, Act Responsibly Online',
       heroDescription:
-        'A concise learning space for university students to spot hoaxes, apply Pancasila-based digital ethics, and test their verification skills through an interactive quiz.',
+        'A concise study publication for university students to verify claims, practice Pancasila digital ethics, and test understanding through timed quizzes.',
       aboutEyebrow: 'About This Platform',
-      aboutHeading: 'Why Digital Literacy Matters for Everyone',
+      aboutHeading: 'Why Everyday Digital Literacy Matters',
       aboutParagraphs: [
-        'The Student Digital Literacy Platform is designed as a concise, trustworthy, and device-friendly self-learning hub to help university students and everyday internet users navigate today’s fast-moving world of social media and artificial intelligence. With hoaxes, phishing scams, personal data leaks, and online harassment on the rise, the ability to verify information critically has become an essential everyday life skill.',
-        'All learning content on this platform is curated systematically from official guidelines and credible references. You can read 10 practical guides on anti-hoax verification and digital security, explore 10 essential glossary terms complete with attack variants and real-world case examples, and learn how the five principles of Pancasila alongside digital citizen rights and duties apply online.',
-        'Beyond reading, you can challenge yourself with an interactive quiz in 10, 15, or 20 randomized question modes from a 90-question bank, complete with detailed answer explanations and 3 dedicated Top 10 leaderboards ranked by highest accuracy and fastest completion time. The platform supports light and dark themes, Indonesian and English switching, and smooth responsiveness across phones, tablets, laptops, and desktops.',
+        'Every day our class chats and feeds fill up with forwarded rumors, out-of-context clips, and sketchy links. Without a habit of double-checking sources, anyone—students included—can fall for hoaxes, phishing traps, data leaks, or pile-on online harassment.',
+        'Everything here is kept concise and backed by official references so it is easy to read on a phone or laptop. You can go through 10 practical guides on fact-checking and account safety, look up 10 key digital terms with real cases, and see how Pancasila’s five principles and citizen rights apply online.',
+        'Whenever you are ready to test yourself, take a randomized 10-, 15-, or 20-question quiz pulled from a 90-question bank. Each run finishes with clear answer explanations and 3 Top 10 leaderboards ranked by accuracy first and completion time second.',
       ],
-      featuresEyebrow: 'Four Core Features',
-      featuresHeading: 'Four Core Pillars of Learning',
-      card1Title: 'Anti-Hoax Articles',
+      featuresEyebrow: 'Curriculum',
+      featuresHeading: 'Choose a Topic to Explore',
+      card1Title: 'Study Guides',
       card1Description:
-        'Explore the 4 pillars of digital literacy, fact-checking techniques, data privacy law, 2FA account security, and academic citation ethics from verified sources.',
+        'The 4 literacy pillars, fact-checking methods, UU PDP data protection, 2FA account safety, and academic citation ethics.',
       card1Action: function (count) {
-        return 'Read ' + count + ' Articles';
+        return 'Read ' + count + ' Guides';
       },
       card2Title: 'Digital Glossary',
       card2Description:
-        'Browse essential cybersecurity and digital literacy terms such as Phishing, Deepfake, Doxing, and 2FA with instant search.',
+        'Fast lookup for terms like Phishing, Deepfake, Doxing, and Echo Chamber with real cases and safeguards.',
       card2Action: function (count) {
         return 'Browse ' + count + ' Terms';
       },
-      card3Title: 'Digital Ethics & Pancasila',
+      card3Title: 'Pancasila Ethics',
       card3Description:
-        'Learn how the five principles of Pancasila along with digital citizen rights and duties guide everyday online behavior.',
+        'Applying Indonesia’s five foundational principles alongside digital rights and responsibilities on campus.',
       card3Action: 'Explore Ethics',
-      card4Title: 'Digital Literacy Quiz',
+      card4Title: 'Knowledge Quiz',
       card4Description:
-        'Pick 10, 15, or 20 randomized questions from articles, glossary terms, and Pancasila ethics, then compete on accuracy and speed across 3 leaderboards.',
-      card4Action: 'Start Quiz',
+        'Timed practice across three session lengths with instant answer breakdowns and ranked standings.',
+      card4Action: 'Take Quiz',
     },
     articles: {
-      eyebrow: 'Articles & Glossary',
-      headingArticles: 'Ten Practical Digital Literacy Guides',
+      eyebrow: 'Library',
+      headingArticles: 'Digital Literacy Guides',
       subtitleArticles:
-        'Ten trusted guides backed by official sources covering the 4 pillars, fact-checking, phishing, data privacy law, AI deepfakes, 2FA security, and copyright.',
-      headingGlossary: 'Digital Literacy Glossary',
+        'Ten source-backed reads on verification habits, account security, personal data protection, and copyright.',
+      headingGlossary: 'Digital Glossary',
       subtitleGlossary:
-        'Learn key terms in digital literacy and cybersecurity with real-world examples and practical prevention tips.',
+        'Concise entries on online threats and media habits with attack patterns, real incidents, and safeguards.',
       tabArticles: 'Articles',
       tabGlossary: 'Glossary',
       readMinutes: function (mins) {
         return mins + ' min';
       },
-      readArticleBtn: 'Read Article',
-      searchPlaceholder: 'Search terms (e.g., phishing, doxing, deepfake)...',
-      searchAriaLabel: 'Search digital literacy terms',
+      readArticleBtn: 'Read',
+      searchPlaceholder: 'Search terms, e.g. phishing, doxing, deepfake',
+      searchAriaLabel: 'Search glossary terms',
       termCount: function (filtered, total) {
-        return filtered + ' of ' + total + ' terms';
+        return filtered + ' of ' + total + ' entries';
       },
-      noTermTitle: 'No matching terms found',
+      noTermTitle: 'No matching entries',
       noTermDesc: 'Try another keyword such as phishing, doxing, or echo chamber.',
-      resetSearch: 'Reset Search',
-      exploreTermBtn: 'Explore',
+      resetSearch: 'Reset',
+      exploreTermBtn: 'Open',
       termMetaSummary: function (variantsCount, sourcesCount) {
         return variantsCount + ' types · ' + sourcesCount + ' sources';
       },
     },
     articleDetail: {
-      backToList: 'Back to Articles',
+      backToList: 'All Articles',
       articleBadgePrefix: 'Article',
       readTime: function (mins) {
         return mins + ' min read';
       },
-      sourcesTitle: 'Official Sources & Reference Links',
+      sourcesTitle: 'Official References',
       sourcesSubtitle:
-        'Open the links below to read original references from the respective official institutions.',
-      relatedEyebrow: 'Related Reading',
-      relatedHeading: 'Read More Articles',
-      readArticleBtn: 'Read Article',
+        'Follow these links to consult primary publications from each institution.',
+      relatedEyebrow: 'Continue Reading',
+      relatedHeading: 'Related Articles',
+      readArticleBtn: 'Read',
     },
     glossaryDetail: {
-      backToGlossary: 'Back to Digital Glossary',
-      termBadgePrefix: 'Term',
+      backToGlossary: 'Glossary Index',
+      termBadgePrefix: 'Entry',
       readTime: function (mins) {
         return mins + ' min read';
       },
-      overviewHeading: 'Detailed Overview',
-      preventionHeading: 'How to Prevent & Respond',
-      sourcesTitle: 'Trusted Sources & Reference Links',
+      overviewHeading: 'Overview',
+      preventionHeading: 'Prevention Steps',
+      sourcesTitle: 'Supporting References',
       sourcesSubtitle:
-        'Open the links below to explore official documentation and guidance from trusted institutions.',
-      relatedEyebrow: 'Related Terms',
-      relatedHeading: 'Explore More Terms',
-      exploreTermBtn: 'Explore Term',
+        'Consult the original institutional guidance through the links below.',
+      relatedEyebrow: 'Continue Reading',
+      relatedHeading: 'Related Terms',
+      exploreTermBtn: 'View',
     },
     ethics: {
-      eyebrow: 'Ethics & Pancasila',
-      heading: 'Digital Ethics Grounded in Pancasila',
+      eyebrow: 'Ethics Guide',
+      heading: 'Digital Civic Ethics',
       subtitle:
-        'The five principles of Pancasila serve as a moral compass for students to keep digital spaces honest, empathetic, and unifying.',
-      pancasilaEyebrow: 'Five Core Values in Digital Spaces',
-      pancasilaHeading: 'Connecting Pancasila to Digital Ethics',
+        'Pancasila’s five principles translated into everyday standards for speech, verification, and mutual respect online.',
+      pancasilaEyebrow: 'Five Principles',
+      pancasilaHeading: 'Campus Practice',
       pancasilaSubtitle:
-        'Choose a principle below to see how its values guide everyday student life online.',
+        'Select any principle to review its digital value and concrete application in university life.',
       silaOfFive: function (num) {
         return 'Principle ' + num + ' of 5';
       },
       selectPrincipleAria: 'Select a Pancasila Principle',
-      civicEyebrow: 'Balancing Digital Citizenship',
-      civicHeading: 'Citizen Rights and Duties in Digital Spaces',
+      civicEyebrow: 'Citizenship',
+      civicHeading: 'Rights and Duties',
       civicSubtitle:
-        'Freedom to access information and express ideas online always goes hand in hand with responsibility toward fellow citizens.',
-      rightsTitle: 'Citizen Rights in Digital Spaces',
-      rightsSubtitle: 'What every internet user is entitled to experience.',
-      dutiesTitle: 'Citizen Duties in Digital Spaces',
-      dutiesSubtitle: 'Shared responsibilities to keep the internet healthy.',
+        'Online freedom to learn and speak always carries a shared responsibility toward other users.',
+      rightsTitle: 'Digital Rights',
+      rightsSubtitle: 'Core protections every internet user can rightfully expect.',
+      dutiesTitle: 'Digital Duties',
+      dutiesSubtitle: 'Shared responsibilities that keep online communities safe and civil.',
     },
     quiz: {
       eyebrow: function (mode) {
-        return 'Interactive Quiz · ' + mode + ' Random Questions';
+        return 'Assessment · ' + mode + ' Random Questions';
       },
-      heading: 'Digital Literacy Quiz',
+      heading: 'Knowledge Quiz',
       subtitle:
-        'Choose 10, 15, or 20 questions from a 90-question bank. Leaderboard rankings prioritize highest correct answers, with fastest completion time breaking ties.',
-      modeSelectLabel: 'Choose Question Count',
+        'Choose 10, 15, or 20 questions from a 90-item bank. Standings rank highest accuracy first, with fastest completion breaking ties.',
+      modeSelectLabel: 'Session Length',
       modeOptionLabel: function (mode) {
         return mode + ' Questions';
       },
       modeOptionDesc: function (mode) {
-        if (mode === 10) return 'Quick warm-up';
-        if (mode === 15) return 'Standard challenge';
-        return 'Full challenge';
+        if (mode === 10) return 'Quick run';
+        if (mode === 15) return 'Standard run';
+        return 'Full run';
       },
-      statQuestions: 'Questions / Run',
+      statQuestions: 'Questions',
       statBank: 'Question Bank',
-      statBestScore: 'Top Score',
-      readyCardEyebrow: 'Ready to Test Your Skills?',
-      readyCardTitle: 'Configure Quiz Session',
-      activePlayerLabel: 'User Name',
+      statBestScore: 'Personal Best',
+      readyCardEyebrow: 'Session Setup',
+      readyCardTitle: 'Ready to Begin',
+      activePlayerLabel: 'Participant',
       lockedPlayerNote:
-        'Your leaderboard record updates automatically when you score higher or finish faster on the same score. You can change your user name anytime from the top-right menu.',
+        'Standings update automatically whenever you beat your score or finish faster on a tie. Change your name anytime from the top-right menu.',
       startButton: function (mode) {
-        return 'Start ' + mode + '-Question Quiz';
+        return 'Start (' + mode + ' Questions)';
       },
-      leaderboardsEyebrow: 'Real-Time Leaderboards · Top 10',
-      leaderboardsHeading: 'Standings Across All 3 Quiz Modes',
+      leaderboardsEyebrow: 'Standings',
+      leaderboardsHeading: 'Top 10 Across All Modes',
       leaderboardsSubtitle:
-        'Ranked by highest correct answers first, then fastest completion time on ties.',
-      adminActiveNotice: 'Admin mode active — leaderboard reset controls unlocked.',
+        'Ranked by highest accuracy first and shortest completion duration second.',
+      adminActiveNotice: 'Admin mode active — standings reset controls enabled',
       questionCounter: function (current, total) {
-        return 'Question ' + current + ' of ' + total;
+        return 'Item ' + current + ' of ' + total;
       },
       typeTrueFalse: 'True / False',
       typeMultipleChoice: 'Multiple Choice',
-      savingScore: 'Saving your score to the leaderboard...',
-      autoAdvanceHint: 'Select an option to advance automatically to the next question.',
-      resultEyebrow: 'Final Quiz Results',
+      savingScore: 'Recording score to standings...',
+      autoAdvanceHint: 'Select an option to advance automatically.',
+      resultEyebrow: 'Session Summary',
       correctLabel: 'Correct',
       wrongLabel: 'Incorrect',
       allLabel: 'All',
-      newBestBadge: 'New Record!',
-      recordCreatedNote: 'Your first score has been recorded on the Leaderboard.',
+      newBestBadge: 'New Best',
+      recordCreatedNote: 'Your initial score has been posted to the standings.',
       recordImprovedNote: function (prev, prevTime) {
         return (
-          'Your new run beat your previous record (' +
+          'This run surpassed your previous best (' +
           prev +
           ' correct · ' +
           prevTime +
-          ') and updated the Leaderboard.'
+          ') and updated the board.'
         );
       },
       recordNotImprovedNote: function (best, total, bestTime) {
         return (
-          'Your previous record (' +
+          'Your earlier record (' +
           best +
           '/' +
           total +
           ' correct · ' +
           bestTime +
-          ') remains stronger, so the Leaderboard keeps your best run.'
+          ') remains higher and stays on the board.'
         );
       },
-      finalScoreLabel: 'Your Final Score',
-      bestScoreLabel: 'Mode Top Score',
-      rankTimeLabel: 'Rank & Time',
-      noRecordYet: 'No record yet',
+      finalScoreLabel: 'Session Score',
+      bestScoreLabel: 'Mode Best',
+      rankTimeLabel: 'Rank & Duration',
+      noRecordYet: 'Not recorded',
       playAgainBtn: function (mode) {
-        return 'Play Again (' + mode + ' New Questions)';
+        return 'Retry (' + mode + ' New Items)';
       },
-      backToLobbyBtn: 'View All 3 Leaderboards & Modes',
-      reviewHeading: 'Answer Explanations',
+      backToLobbyBtn: 'View Standings',
+      reviewHeading: 'Answer Breakdown',
       reviewAllHeading: function (total) {
-        return 'All Question Explanations (' + total + ')';
+        return 'All Items (' + total + ')';
       },
       reviewSubtitle:
-        'Review which answers were right or wrong along with the full explanation for each question.',
-      reviewEmptyWrong: 'Awesome! You had zero incorrect answers in this run.',
+        'Review each response with concise rationale to reinforce key concepts.',
+      reviewEmptyWrong: 'Every item in this session was answered accurately.',
       reviewEmptyCorrect:
-        'No correct answers in this run yet. Review all explanations under All.',
-      questionPrefix: 'Question',
+        'No accurate answers recorded in this session. Inspect explanations under All.',
+      questionPrefix: 'Item',
       badgeCorrect: 'Correct',
       badgeWrong: 'Incorrect',
-      yourAnswerLabel: 'Your answer:',
+      yourAnswerLabel: 'Your response:',
       correctAnswerLabel: 'Correct answer:',
     },
     leaderboard: {
-      title: 'Leaderboard',
+      title: 'Standings',
       titleForMode: function (mode) {
-        return mode + '-Question Leaderboard';
+        return mode + '-Question Mode';
       },
-      subtitle: 'Top 10 by highest accuracy & fastest time',
+      subtitle: 'Top 10 by highest accuracy and shortest duration',
       topTenTag: 'Top 10',
-      cloudLabel: 'Live Sync',
-      localLabel: 'Local Mode',
-      loadingLabel: 'Loading leaderboard...',
-      emptyTitle: 'No players yet',
+      cloudLabel: 'Live',
+      localLabel: 'Local',
+      loadingLabel: 'Loading standings...',
+      emptyTitle: 'No entries yet',
       emptyDescMode: function (mode) {
-        return 'Finish a ' + mode + '-question quiz to claim the #1 spot!';
+        return 'Complete the ' + mode + '-question mode to claim rank #1.';
       },
       youBadge: 'You',
       rankLabel: 'Rank',
@@ -565,26 +581,26 @@ export const UI_TRANSLATIONS = {
       resetBtn: 'Reset',
       resettingBtn: 'Resetting...',
       confirmResetLabel: 'Clear all scores?',
-      confirmYes: 'Yes, Reset',
+      confirmYes: 'Yes, Clear',
       confirmCancel: 'Cancel',
     },
     offline: {
       bannerText:
-        'You are offline. Articles, Ethics, and Quiz remain available from local cache.',
+        'Connection lost. All articles, ethics guides, and quiz items remain accessible locally.',
     },
     pwa: {
-      installBtn: 'Install App',
-      installBtnAria: 'Install app to your device',
-      modalTitle: 'Install Digital Literacy',
+      installBtn: 'Install',
+      installBtnAria: 'Install app to device',
+      modalTitle: 'Add to Home Screen',
       modalSubtitle:
-        'Add this app to your home screen to launch it like a native app and keep accessing it offline.',
-      closeAria: 'Close installation guide',
+        'Save a shortcut so the platform launches like a standalone app and works offline.',
+      closeAria: 'Close guide',
       iosSteps: [
-        'Tap the Share icon at the bottom bar of Safari.',
+        'Tap the Share button in Safari’s bottom bar.',
         'Scroll down and choose "Add to Home Screen".',
-        'Tap Add in the top-right corner to save the app.',
+        'Tap Add in the top-right corner to finish.',
       ],
-      gotItBtn: 'Got It',
+      gotItBtn: 'Done',
     },
     footer: {
       brand: 'Digital Literacy Platform',
