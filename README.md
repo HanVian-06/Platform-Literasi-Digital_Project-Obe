@@ -3,7 +3,8 @@
 > **Gelar Karya OBE – Program Studi Informatika**  
 > Fakultas Teknik dan Ilmu Komputer (FTIK) · Universitas Pancasakti Tegal · 2026
 
-🔗 **Demo Website (Vercel):** https://platform-literasi-digital.vercel.app
+🔗 **Demo Website (Vercel):** https://platform-literasi-digital.vercel.app  
+📦 **Repositori GitHub:** https://github.com/HanVian-06/Platform-Literasi-Digital_Project-Obe
 
 ---
 
@@ -11,9 +12,9 @@
 
 **Platform Literasi Digital Mahasiswa** adalah aplikasi web edukasi statis berbasis **HTML5, CSS3, Vanilla JavaScript (ES Modules), dan Firebase Modular SDK via CDN** yang dirancang selaras dengan **CPMK Semester 1** sebagai ruang belajar mandiri bagi mahasiswa dan masyarakat umum. Platform ini membantu pembaca memeriksa kebenaran informasi, memahami keamanan akun dan privasi data, menerapkan etika Pancasila di internet, serta menguji ketelitian melalui kuis acak berperingkat lintas perangkat.
 
-Seluruh kode dibangun **100% menggunakan teknologi web dasar murni** tanpa framework, tanpa TypeScript, tanpa bundler Vite, dan tanpa Tailwind CLI sehingga struktur berkas (`index.html`, `css/style.css`, `js/app.js`, `js/quiz.js`, `js/firebase.js`, dan `js/data/`) ringan, transparan, dan mudah dipelajari maupun dipresentasikan.
+Seluruh kode dibangun **100% menggunakan teknologi web dasar murni** tanpa framework, tanpa TypeScript, tanpa bundler Vite, dan tanpa Tailwind CLI sehingga struktur berkas (`index.html`, `css/style.css`, `js/app.js`, `js/quiz.js`, `js/firebase.js`, `js/data/`, serta `firestore.rules`) ringan, transparan, dan mudah dipelajari maupun dipresentasikan.
 
-Tampilan antarmuka mengusung konsep **Publikasi Digital Editorial Minimalis** dengan **Mode Terang sebagai tampilan bawaan** saat pertama kali dibuka, dukungan **Mode Gelap**, **5 pilihan palet warna minimalis** pada menu pojok kanan atas, **14 ilustrasi vektor SVG editorial kustom** (~45 KB total), animasi transisi berbasis GPU 60fps (`transform` & `opacity`), dwi-bahasa (**Indonesia & English**), dukungan **Progressive Web App (PWA)**, serta **fallback lokal otomatis (`localStorage`)** saat offline.
+Tampilan antarmuka mengusung konsep **Publikasi Digital Editorial Minimalis** dengan **Mode Terang sebagai tampilan bawaan** saat pertama kali dibuka, dukungan **Mode Gelap**, **5 pilihan palet warna minimalis** pada menu pojok kanan atas, **14 ilustrasi vektor SVG editorial kustom** (~46 KB total), animasi transisi berbasis GPU 60fps (`transform` & `opacity`), dwi-bahasa (**Indonesia & English**), dukungan **Progressive Web App (PWA)**, aturan keamanan database siap pakai (`firestore.rules`), serta **fallback lokal otomatis (`localStorage`)** saat offline.
 
 ---
 
@@ -22,7 +23,7 @@ Tampilan antarmuka mengusung konsep **Publikasi Digital Editorial Minimalis** de
 - **HTML5 Semantik (`index.html`)**: Struktur semantik bersih dengan satu landmark `<main>`, tautan lompat aksesibilitas (`skip-link`), atribut ARIA lengkap, `viewport-fit=cover`, dan metadata PWA.
 - **CSS3 Murni (`css/style.css`)**: Sistem token variabel CSS (*custom properties*) untuk **5 palet warna × Mode Terang & Gelap**, tipografi editorial tiga peran (`Newsreader`, `Instrument Sans`, `IBM Plex Mono`), CSS Grid & Flexbox fluida lintas perangkat (HP, tablet, laptop, PC layar lebar), serta koreografi animasi ringan yang menghormati `prefers-reduced-motion`.
 - **Vanilla JavaScript & ES Modules (`js/app.js`, `js/quiz.js`, `js/data/*.js`)**: Manipulasi DOM murni, pengacakan **Fisher-Yates**, pencarian instan kamus istilah, `IntersectionObserver` scroll-reveal, bilah progres baca (`requestAnimationFrame`), serta persistensi `localStorage`.
-- **Firebase Modular SDK via CDN (`js/firebase.js`)**: Integrasi langsung **Cloud Firestore** (`leaderboard_20`, `leaderboard_15`, `leaderboard_10` dengan `limit(10)`) dan **Firebase Authentication (Google Sign-In)** melalui CDN resmi `https://www.gstatic.com/firebasejs/11.4.0/` tanpa tahap *build*.
+- **Firebase Modular SDK via CDN & Security Rules (`js/firebase.js`, `firestore.rules`)**: Integrasi langsung **Cloud Firestore** (`leaderboard_20`, `leaderboard_15`, `leaderboard_10` dengan `limit(10)`) dan **Firebase Authentication (Google Sign-In)** melalui CDN resmi `https://www.gstatic.com/firebasejs/11.4.0/` tanpa tahap *build*, dilengkapi aturan keamanan ketat di `firestore.rules`.
 
 ---
 
@@ -45,7 +46,7 @@ Pengunjung dapat memilih palet warna secara langsung kapan saja (tersimpan otoma
 | 5 | **Monochrome** | `monochrome` | Bone arsitektural (`#f5f5f4`) / Carbon (`#111111`) + aksen *Graphite* (`#262626` / `#e5e5e5`) |
 
 ### 3. Aset Ilustrasi SVG Kustom & Ikon PWA Seragam
-- **14 Ilustrasi Vektor SVG Kustom (`assets/images/*.svg`)**: Seluruh ilustrasi memakai rasio presisi `16:10` (`viewBox="0 0 800 500"`) dengan total ukuran sangat ringan (~45 KB untuk seluruh 14 berkas) — terdiri atas ilustrasi Hero adaptif tema (`hero-literasi-light.svg` & `hero-literasi-dark.svg`), ilustrasi Etika Pancasila adaptif tema (`etika-pancasila-light.svg` & `etika-pancasila-dark.svg`), dan 10 ilustrasi kontekstual khusus tiap artikel.
+- **14 Ilustrasi Vektor SVG Kustom (`assets/images/*.svg`)**: Seluruh ilustrasi memakai rasio presisi `16:10` (`viewBox="0 0 800 500"`) dengan total ukuran sangat ringan (~46 KB untuk seluruh 14 berkas) — terdiri atas ilustrasi Hero adaptif tema (`hero-literasi-light.svg` & `hero-literasi-dark.svg`), ilustrasi Etika Pancasila adaptif tema (`etika-pancasila-light.svg` & `etika-pancasila-dark.svg`), dan 10 ilustrasi kontekstual khusus tiap artikel.
 - **Set Ikon Aplikasi Terpadu**: `icon.svg`, `apple-touch-icon.png` (`180×180`), `pwa-192x192.png`, `pwa-512x512.png`, dan `pwa-maskable-512x512.png` seluruhnya selaras dengan marka buku editorial terbuka & lencana verifikasi.
 
 ---
@@ -53,14 +54,14 @@ Pengunjung dapat memilih palet warna secara langsung kapan saja (tersimpan otoma
 ## Fitur Utama
 
 1. **Halaman Pembuka (*Editorial Folio*) & Ganti Nama Tersinkronisasi (`clientId`)**
-   - Halaman input nama berbingkai dua panel di desktop dan ringkas satu layar di ponsel; pengunjung langsung mulai tanpa registrasi akun dan memperoleh `clientId` perangkat di `localStorage`.
+   - Halaman input nama bertajuk *"Belajar Cermat di Ruang Digital"* berbingkai dua panel di desktop dan ringkas satu layar di ponsel; pengunjung langsung mulai tanpa registrasi akun dan memperoleh `clientId` perangkat di `localStorage`.
    - Nama dapat diubah kapan saja lewat tombol ikon di samping **Pengguna** pada menu pojok kanan atas (`☰`); seluruh rekor skor milik `clientId` tersebut di ketiga papan peringkat otomatis ikut menyesuaikan.
 2. **Beranda Editorial Responsif Lintas Perangkat**
    - **Hero Berdampingan di Semua Layar:** Judul *"Cermat Memilah Informasi, Santun di Ruang Digital"* tampil berdampingan dengan ilustrasi editorial kustom baik di HP Android/iOS, tablet, maupun laptop/PC.
    - **4 Pilar Materi Minimalis:** Kartu bergaris tipis yang tersusun 1 kolom di HP, simetris `2×2` di tablet, dan grid asimetris `12 kolom` (`7/5` + `5/7`) di laptop/PC.
    - **Esai Tentang Platform:** Penjelasan latar belakang literasi digital tersusun langsung di bawah judul *"Kenapa Literasi Digital Perlu Kita Biasakan?"* dalam lebar bacaan optimal (`66ch`).
 3. **10 Artikel Panduan & 10 Kamus Istilah + Pencarian Instan (`js/data/artikel.js`, `js/data/istilah.js`)**
-   - Tab switcher halus (`Artikel | Kamus`) dengan indikator geser dan tata letak majalah: **Artikel #01 tampil sebagai Cover Story horizontal penuh** di desktop diikuti grid `3×3` simetris (`#02–#10`), `2×5` di tablet, dan `1 kolom` di HP.
+   - Tab switcher halus (`Artikel | Kamus`) dengan indikator geser dan tata letak majalah bersih: **Artikel #01 tampil sebagai Cover Story horizontal penuh** di desktop diikuti grid `3×3` simetris (`#02–#10`), `2×5` di tablet, dan `1 kolom` di HP.
    - Halaman baca detail dilengkapi **bilah progres baca tipis** di bagian bawah header, daftar periksa praktis, serta tautan rujukan resmi aktif (Kemkomdigi/LiterasiDigital.id, BSSN, MAFINDO/TurnBackHoax.id, Google Fact Check Explorer, JDIH UU PDP No. 27/2022, DJKI UU Hak Cipta No. 28/2014, Permendikbudristek No. 39/2021, UNICEF Indonesia, SAFEnet, CISA, Creative Commons, United Nations) dalam ID & EN.
    - Tab **Kamus** menyediakan 10 entri istilah penting (*Phishing, Doxing, Echo Chamber, Clickbait, Deepfake, Cyberbullying, Jejak Digital, 2FA, Misinformasi vs Disinformasi, Social Engineering*) lengkap dengan pencarian *real-time*, ragam modus, kasus di lapangan, dan langkah pencegahan.
 4. **Etika Ruang Digital & Pancasila (`js/data/etika.js`)**
@@ -69,7 +70,7 @@ Pengunjung dapat memilih palet warna secara langsung kapan saja (tersimpan otoma
    - Bank **90 soal** (40 soal artikel, 30 soal kamus, 20 soal etika Pancasila) dalam ID & EN dengan 3 pilihan paket: **10 Soal**, **15 Soal**, dan **20 Soal**.
    - **3 Papan Peringkat Top 10** tampil dalam 1 kolom di HP, simetris `2+1` di tablet, dan **3 kolom sejajar** (`Mode 20 Soal`, `Mode 15 Soal`, `Mode 10 Soal`) di layar lebar (`>= 1120px`).
    - **Sistem Peringkat Akurasi + Kecepatan:** Diurutkan dari skor benar tertinggi, lalu durasi tercepat (`rankScore = score * 100000 - durationSeconds`, durasi divalidasi `1–7200` detik selaras `firestore.rules`, dan bila seri identik, peraih lebih awal tetap unggul).
-   - **3 Pengaman Database:** Pembatasan `limit(10)` per koleksi, validasi ketat `firestore.rules` (publik hanya membaca/menulis skor valid & mengubah nama milik `clientId` sendiri; hanya Admin yang boleh menghapus), serta pengunci anti-spam per sesi (`isSubmittingScore`) dan fallback otomatis `localStorage`.
+   - **3 Pengaman Database:** Pembatasan `limit(10)` per koleksi, validasi ketat `firestore.rules` (publik hanya membaca/menulis skor valid dengan `clientId == entryId` & mengubah nama milik sendiri; hanya Admin terverifikasi yang boleh menghapus), serta pengunci anti-spam per sesi (`isSubmittingScore`) dan fallback otomatis `localStorage`.
 6. **Pintu Masuk Khusus Admin (`#admin`) & Menu Publik Bersih**
    - Menu pojok kanan atas (`☰`) untuk pengunjung umum hanya menampilkan **Pengguna (+ ikon ganti nama)**, **Tampilan (Terang/Gelap)**, **Palet Warna (5 pilihan)**, dan **Bahasa (ID/EN)**.
    - Login Admin diakses khusus melalui hash URL `#admin` (mis. `https://platform-literasi-digital.vercel.app/#admin`), memunculkan modal **Akses Admin** dengan Google Sign-In. Hanya akun Admin terverifikasi (`firebaseConfig.adminEmail` atau koleksi `admins/{uid}`) yang dapat mengaktifkan tombol **Reset** di ketiga papan peringkat dan melihat status **Admin Aktif + Keluar Admin** di menu.
@@ -80,33 +81,29 @@ Pengunjung dapat memilih palet warna secara langsung kapan saja (tersimpan otoma
 
 ## Cara Menjalankan Proyek Secara Lokal
 
-Karena proyek ini adalah **website statis murni (HTML5 + CSS3 + Vanilla JS ES Modules)**, tidak diperlukan langkah *build* atau *bundler*. Jalankan server HTTP lokal agar browser mengizinkan pemuatan ES Modules (`type="module"`):
+Karena proyek ini adalah **website statis murni (HTML5 + CSS3 + Vanilla JS ES Modules)**, tidak diperlukan langkah *install*, *build*, atau *bundler*. Cukup jalankan server HTTP lokal agar browser mengizinkan pemuatan ES Modules (`type="module"`):
 
-### Opsi 1 — Node.js (Bawaan Proyek)
+### Opsi 1 — VS Code Live Server (Paling Praktis)
+- Buka folder proyek di Visual Studio Code, lalu klik kanan `index.html` → **Open with Live Server**.
+
+### Opsi 2 — Python 3
 ```bash
-# Jalankan server lokal di http://localhost:3000 (juga bisa diakses dari HP di jaringan Wi-Fi yang sama)
-npm run dev
+# Jalankan server lokal pada port 3000 (bisa diakses di http://localhost:3000)
+python -m http.server 3000
+# atau di macOS / Linux:
+python3 -m http.server 3000
 ```
 
-### Opsi 2 — VS Code Live Server / Python
-- **VS Code Live Server**: Klik kanan `index.html` → **Open with Live Server**.
-- **Python 3**:
-  ```bash
-  python3 -m http.server 3000
-  ```
-
-### Pemeriksaan Sintaks & Unit Test Otomatis
+### Opsi 3 — Node.js (`npx`, tanpa perlu `package.json`)
 ```bash
-# Periksa sintaks seluruh file JavaScript
-npm run lint
-
-# Jalankan 9 unit test (mesin kuis, peringkat, pencarian kamus, kelengkapan data & validitas domain)
-npm test
+npx serve -l 3000
 ```
+
+> **Catatan:** Membuka `index.html` langsung lewat protokol `file://` akan diblokir oleh kebijakan CORS browser untuk berkas ES Modules. Gunakan salah satu server HTTP di atas, dan untuk membuka dari HP di jaringan Wi-Fi yang sama cukup akses `http://<IP-Lokal-Laptop>:3000`.
 
 ---
 
-## Cara Setup Firebase & Deploy (Vercel / GitHub Pages)
+## Cara Setup Firebase, Keamanan `firestore.rules`, & Deploy
 
 Agar **3 Papan Peringkat Real-Time lintas perangkat** dan **Login/Logout Admin** aktif secara online:
 
@@ -114,14 +111,32 @@ Agar **3 Papan Peringkat Real-Time lintas perangkat** dan **Login/Logout Admin**
 1. Buka [Firebase Console](https://console.firebase.google.com/) → **Create a project**.
 2. Aktifkan **Firestore Database**:
    - **Build → Firestore Database → Create database → Production mode** (pilih region terdekat, mis. `asia-southeast2`).
-   - Buka tab **Rules**, salin seluruh isi `firestore.rules` dari repositori ini, sesuaikan email admin di `isAdmin()` bila perlu, lalu klik **Publish**.
-3. Aktifkan **Authentication (Google Sign-In)**:
-   - **Build → Authentication → Get started → Sign-in method → Google → Enable → Save**.
-   - Setelah deploy, tambahkan domain website pada **Authentication → Settings → Authorized domains**.
-4. Salin konfigurasi Web App dari **Project Settings → Your apps → Web (`</>`)**.
+3. Terapkan **Firestore Security Rules** dari berkas [`firestore.rules`](./firestore.rules):
+   - Buka tab **Firestore Database → Rules**.
+   - Salin seluruh isi `firestore.rules` dari repositori ini ke editor Rules.
+   - Sesuaikan email admin pada fungsi `isAdmin()` (`request.auth.token.email == '...'`) agar sama dengan akun Google Admin Anda (atau buat dokumen `admins/{uid}` dengan field `{ role: "admin" }`).
+   - Klik **Publish**.
 
-### 2. Isi Konfigurasi di `js/firebase.js`
-Buka `js/firebase.js` lalu isi objek `firebaseConfig` di bagian atas berkas:
+### 2. Ringkasan Proteksi & Skema Koleksi (`firestore.rules`)
+
+Berkas [`firestore.rules`](./firestore.rules) melindungi tiga koleksi papan skor (`leaderboard_10`, `leaderboard_15`, `leaderboard_20`) dan koleksi `admins/{uid}` dengan aturan berikut:
+
+| Operasi | Hak Akses & Validasi di `firestore.rules` |
+| :--- | :--- |
+| **`read`** (`leaderboard_*`) | Terbuka untuk publik (membaca daftar peringkat Top 10 tanpa login). |
+| **`create`** (`leaderboard_*`) | Wajib ID dokumen valid (`^[a-zA-Z0-9_-]+$`, panjang 2–64), **`clientId == entryId`** (mencegah spam dokumen acak), memuat **tepat 9 field**, `mode == totalQuestions`, `score` `0..mode`, `percentage` `0..100`, `time` `1..7200` detik, dan rumus **`rankScore == score * 100000 - time`**. |
+| **`update`** (`leaderboard_*`) | Diizinkan hanya pada 2 kondisi ketat: **(a) Ganti nama** — hanya field `name` yang berubah sementara `clientId`, `score`, `time`, `rankScore`, dll. tidak berubah; atau **(b) Rekor lebih baik** — `clientId` & `mode` tetap sama serta `rankScore` meningkat. |
+| **`delete`** (`leaderboard_*`) | **Khusus Admin** yang login Google dengan email terverifikasi (cocok dengan email di `isAdmin()` atau memiliki dokumen `admins/{uid}` dengan `role == 'admin'`). |
+| **`admins/{uid}`** | Hanya dapat dibaca oleh pemilik `uid` sendiri (`allow write: if false`; dikelola manual lewat Firebase Console). |
+| **Path Lain (`/{document=**}`)** | Ditolak secara default (`allow read, write: if false`). |
+
+**Skema 9 Field Wajib pada Dokumen `leaderboard_{10,15,20}/{clientId}`:**
+`clientId` (`string`), `name` (`string`, 2–40 karakter), `score` (`int`), `totalQuestions` (`int`), `percentage` (`int`), `time` (`int`, 1–7200 detik), `rankScore` (`int`), `mode` (`int`: `10` | `15` | `20`), dan `createdAt` (`string` ISO-8601).
+
+### 3. Aktifkan Authentication (Google Sign-In) & Isi `js/firebase.js`
+1. Di Firebase Console, buka **Build → Authentication → Get started → Sign-in method → Google → Enable → Save**.
+2. Setelah deploy, tambahkan domain website pada **Authentication → Settings → Authorized domains**.
+3. Salin konfigurasi Web App dari **Project Settings → Your apps → Web (`</>`)**, lalu isi objek `firebaseConfig` di bagian atas `js/firebase.js`:
 ```javascript
 var firebaseConfig = {
   apiKey: 'AIzaSy...',
@@ -135,7 +150,7 @@ var firebaseConfig = {
 ```
 *(Bila dibiarkan kosong, aplikasi tetap berjalan lancar penuh dalam Mode Lokal `localStorage`.)*
 
-### 3. Deploy ke Vercel atau GitHub Pages
+### 4. Deploy ke Vercel atau GitHub Pages
 - **Vercel**: Impor repositori GitHub di [vercel.com](https://vercel.com) → **Framework Preset: Other**, kosongkan *Build Command*, isi *Output Directory* `.` → **Deploy**.
 - **GitHub Pages**: **Settings → Pages → Build and deployment → Deploy from a branch (`main` / `/ (root)`)** → **Save**.
 
@@ -144,7 +159,7 @@ var firebaseConfig = {
 ## Struktur Folder Proyek
 
 ```text
-platform-literasi-digital-obe/
+Platform-Literasi-Digital_Project-Obe/
 ├── index.html                        # Kerangka HTML5 semantik (Onboarding, Header, Popover 5 Palet, Modal, Footer)
 ├── css/
 │   └── style.css                     # CSS3 murni (5 palet × Terang/Gelap, grid fluida, & animasi GPU 60fps)
@@ -160,10 +175,12 @@ platform-literasi-digital-obe/
 │       └── terjemahan.js             # Kamus label antarmuka dwi-bahasa (ID & EN)
 ├── assets/
 │   └── images/                       # 14 ilustrasi vektor SVG editorial kustom (Hero, Etika, 10 Artikel)
-├── tests/
-│   └── quiz.test.mjs                 # 9 unit test otomatis logika kuis, kamus, & integritas data
+│       ├── hero-literasi-light.svg   # Ilustrasi Hero Mode Terang
+│       ├── hero-literasi-dark.svg    # Ilustrasi Hero Mode Gelap
+│       ├── etika-pancasila-light.svg # Ilustrasi Etika Pancasila Mode Terang
+│       ├── etika-pancasila-dark.svg  # Ilustrasi Etika Pancasila Mode Gelap
+│       └── artikel-*.svg             # 10 ilustrasi kontekstual khusus tiap artikel
 ├── firestore.rules                   # Aturan keamanan Firestore (Publik Read/Write Valid, Admin-Only Delete)
-├── firebase-blueprint.json           # Skema dokumentasi koleksi Firestore (leaderboard_10/15/20 & admins)
 ├── manifest.json                     # Web App Manifest PWA (theme_color & daftar ikon SVG/PNG)
 ├── sw.js                             # Pembersih otomatis cache Service Worker lama
 ├── icon.svg                          # Ikon vektor utama aplikasi
@@ -218,7 +235,7 @@ flowchart TD
     Q -- Sudah --> R[Kunci Anti-Spam & Evaluasi Skor + Durasi]
     R --> K[Hitung rankScore = score × 100000 - durationSeconds]
     K --> L{Skor Lebih Tinggi ATAU<br/>Skor Sama Lebih Cepat?}
-    L -- Ya --> L1[Simpan ke Firestore Top 10 + Cache localStorage]
+    L -- Ya --> L1[Simpan ke Firestore Top 10 via firestore.rules<br/>+ Cache localStorage]
     L -- Tidak --> L2[Pertahankan Rekor Terbaik Sebelumnya]
     L1 --> Z[Ringkasan Skor, Peringkat, & Pembahasan Lengkap]
     L2 --> Z
@@ -250,7 +267,7 @@ flowchart TD
 | :-: | :--- | :--- |
 | 1 | **Pendidikan Literasi** | Penyajian 10 artikel literasi digital (4 pilar, cek fakta lateral, UU PDP, 2FA, deepfake, sitasi) serta 10 kamus istilah bersumber lembaga resmi aktif. |
 | 2 | **Pendidikan Pancasila & PKn** | Halaman **Etika Ruang Digital** yang menjabarkan implementasi Sila 1–5 di lingkungan kampus, 3 Hak & 3 Kewajiban warga digital, serta 20 soal kuis etika Pancasila. |
-| 3 | **Pengantar Informatika** | Penerapan arsitektur web statis murni (HTML5, CSS3, ES Modules, PWA, NoSQL Cloud Firestore, Google OAuth), keamanan siber, dan literasi AI (*deepfake*). |
+| 3 | **Pengantar Informatika** | Penerapan arsitektur web statis murni (HTML5, CSS3, ES Modules, PWA, NoSQL Cloud Firestore, Google OAuth, serta Firestore Security Rules), keamanan siber, dan literasi AI (*deepfake*). |
 | 4 | **Pengenalan Pemrograman** | Penerapan dasar JavaScript murni: variabel, fungsi modular, objek/array di `js/data/`, manipulasi DOM (`getElementById`, *event delegation*), dan penyimpanan `localStorage`. |
 | 5 | **Algoritma & Dasar Pemrograman** | Implementasi pengacakan **Fisher-Yates**, antrian anti-pengulangan soal, skor peringkat komposit (`computeRankScore`), pencarian teks kamus, dan pengurutan stabil papan peringkat. |
 
@@ -268,7 +285,7 @@ flowchart TD
    Melalui **Firebase Modular SDK via CDN resmi Google** (`https://www.gstatic.com/firebasejs/11.4.0/...`) di dalam `js/firebase.js`, sehingga Firestore dan Google Sign-In langsung berjalan di browser.
 
 4. **Mengapa seluruh ilustrasi dibuat dalam format SVG kustom?**  
-   Seluruh 14 ilustrasi SVG memiliki total ukuran hanya ~45 KB (jauh lebih ringan dibanding gambar raster ber-MB), selalu tajam di layar Retina/4K, bebas terpotong berkat rasio presisi `16:10`, dan adaptif terhadap Mode Terang maupun Mode Gelap.
+   Seluruh 14 ilustrasi SVG memiliki total ukuran hanya ~46 KB (jauh lebih ringan dibanding gambar raster ber-MB), selalu tajam di layar Retina/4K, bebas terpotong berkat rasio presisi `16:10`, dan adaptif terhadap Mode Terang maupun Mode Gelap.
 
 5. **Bagaimana cara kerja fitur 5 palet warna minimalis dan Mode Terang/Gelap?**  
    Seluruh warna dikendalikan lewat variabel CSS pada `html[data-palette="..."]` dan `html.dark`. Pengunjung memulai di **Mode Terang** secara bawaan, lalu dapat beralih tema atau memilih salah satu dari 5 palet (*Terracotta, Forest Sage, Editorial Cobalt, Deep Plum, Monochrome*) melalui menu pojok kanan atas (`☰`); pilihan tersimpan di `localStorage` dan dimuat sebelum render pertama agar tidak berkedip.
@@ -280,7 +297,7 @@ flowchart TD
    Fungsi `renameLeaderboardEntriesByClientId` dan `renameAcrossCloud` memperbarui nama pada seluruh entri milik `clientId` perangkat tersebut di ketiga papan peringkat tanpa memengaruhi peserta lain.
 
 8. **Bagaimana cara menjaga database agar hemat kuota dan aman saat ramai diakses?**  
-   Diterapkan 3 lapis pengaman: query `limit(10)` di tiap koleksi papan peringkat, validasi ketat pada `firestore.rules` (menolak manipulasi `rankScore` & membatasi `delete` khusus Admin), serta pengunci anti-spam per sesi (`isSubmittingScore`).
+   Diterapkan 3 lapis pengaman: query `limit(10)` di tiap koleksi papan peringkat, validasi ketat pada `firestore.rules` (wajib `clientId == entryId`, tepat 9 field, menolak manipulasi `rankScore`, serta membatasi `delete` khusus Admin), dan pengunci anti-spam per sesi (`isSubmittingScore`).
 
 9. **Bagaimana cara mencegah hasil seri memperebutkan peringkat #1?**  
    Peringkat memakai rumus `rankScore = score * 100000 - durationSeconds`, sehingga peserta dengan jumlah benar sama yang menyelesaikannya lebih cepat otomatis berada di atas (dan bila skor + durasi identik, peraih lebih awal tetap di atas).
@@ -292,7 +309,7 @@ flowchart TD
     Hanya Admin terverifikasi yang masuk melalui URL hash khusus `#admin` (mis. `https://platform-literasi-digital.vercel.app/#admin`) dengan akun Google terdaftar. Menu publik tetap bersih tanpa tombol login admin; bagian **Admin Aktif + Keluar Admin** baru muncul setelah login sukses.
 
 12. **Dari mana sumber materi artikel dan kamus istilah diambil?**  
-    Seluruh materi disusun dari rujukan resmi aktif (Kemkomdigi/LiterasiDigital.id, BSSN, MAFINDO/TurnBackHoax.id, Google Fact Check Explorer, Liputan6 Cek Fakta, ANTARA Anti-Hoaks, JDIH UU PDP No. 27/2022, DJKI UU Hak Cipta No. 28/2014, Permendikbudristek No. 39/2021, UNICEF Indonesia, SAFEnet, CISA, Creative Commons, dan United Nations) dengan tautan aktif yang diuji otomatis lewat `npm test`.
+    Seluruh materi disusun dari rujukan resmi aktif yang terverifikasi (Kemkomdigi/LiterasiDigital.id, BSSN, MAFINDO/TurnBackHoax.id, Google Fact Check Explorer, Liputan6 Cek Fakta, ANTARA Anti-Hoaks, JDIH UU PDP No. 27/2022, DJKI UU Hak Cipta No. 28/2014, Permendikbudristek No. 39/2021, UNICEF Indonesia, SAFEnet, CISA, Creative Commons, dan United Nations).
 
 13. **Bagaimana algoritma pengacakan soal mencegah soal yang sama terus muncul?**  
     `shuffleItems` mengacak bank **90 soal** memakai **Fisher-Yates**, kemudian `selectRandomQuestions` menyaring ID soal sesi sebelumnya dari `localStorage` dan ikut mengacak urutan opsi A/B/C/D.
