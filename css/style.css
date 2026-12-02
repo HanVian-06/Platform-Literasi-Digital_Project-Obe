@@ -2273,6 +2273,14 @@ html.dark .illustrated-img-auto {
   color: var(--text-placeholder);
 }
 
+.search-input::-webkit-search-decoration,
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-results-button,
+.search-input::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .search-input:focus {
   outline: none;
   border-color: var(--accent);

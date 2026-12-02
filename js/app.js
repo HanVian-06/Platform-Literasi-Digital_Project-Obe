@@ -1026,13 +1026,15 @@ import { QUIZ_DATA } from './data/kuis.js';
   /* --------------------------------------------------------------------------
      2. Render Halaman Artikel & Kamus Istilah (ArticlesView)
      -------------------------------------------------------------------------- */
-  function renderGlossaryCardsSectionHtml() {
+  function renderGlossaryCardsSectionHtml(skipReveal) {
     var t = getT();
     var allTerms = getGlossary();
     var filteredTerms = Quiz.filterGlossaryTerms(
       allTerms,
       state.glossarySearchQuery
     );
+    var shouldSkipReveal =
+      Boolean(skipReveal) || state.glossarySearchQuery.trim().length > 0;
 
     if (filteredTerms.length === 0) {
       return (
@@ -1061,7 +1063,9 @@ import { QUIZ_DATA } from './data/kuis.js';
           t.articles.exploreTermBtn + ': ' + item.term;
 
         return (
-          '<article class="glossary-card" data-reveal>' +
+          '<article class="glossary-card"' +
+          (shouldSkipReveal ? '' : ' data-reveal') +
+          '>' +
           '<div class="min-w-0">' +
           '<div class="card-meta-row">' +
           '<span class="card-meta-category">' +
@@ -3682,7 +3686,8 @@ import { QUIZ_DATA } from './data/kuis.js';
         }
         var region = document.getElementById('glossary-results-region');
         if (region) {
-          region.innerHTML = renderGlossaryCardsSectionHtml();
+          region.innerHTML = renderGlossaryCardsSectionHtml(true);
+          initScrollReveal();
         }
         var wrap = document.getElementById('glossary-search-wrap');
         var existingClear = document.getElementById('glossary-clear-btn');
