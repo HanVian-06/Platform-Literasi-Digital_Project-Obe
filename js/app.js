@@ -1,5 +1,5 @@
 /* ============================================================================
-   Modul Utama Aplikasi Platform Literasi Digital Mahasiswa (Pure Vanilla JS)
+   Modul Utama Aplikasi NETRA — Nalar Etis & Literasi Ruang Maya (Pure Vanilla JS)
    Mengelola routing, tampilan Beranda, Artikel, Kamus, Etika, Kuis, & Preferensi.
    ============================================================================ */
 import { UI_TRANSLATIONS } from './data/terjemahan.js';
@@ -776,8 +776,8 @@ import { QUIZ_DATA } from './data/kuis.js';
     }
     if (modalSub) {
       modalSub.textContent = isEn
-        ? 'Sign in with a registered Admin Google account to manage and reset the quiz leaderboards.'
-        : 'Masuk dengan akun Google Admin terdaftar untuk mengelola dan mereset papan skor kuis.';
+        ? 'Sign in with a registered Admin Google account to manage and reset the NETRA quiz leaderboards.'
+        : 'Masuk dengan akun Google Admin terdaftar untuk mengelola dan mereset papan skor NETRA.';
     }
     if (modalXBtn) {
       modalXBtn.setAttribute(
@@ -993,19 +993,6 @@ import { QUIZ_DATA } from './data/kuis.js';
       '</p>' +
       '</div>' +
       '</section>' +
-      '<section aria-labelledby="pilar-heading" class="pillars-section" data-reveal>' +
-      '<div class="section-intro">' +
-      '<p class="eyebrow-text">' +
-      escapeHtml(t.home.featuresEyebrow) +
-      '</p>' +
-      '<h2 id="pilar-heading" class="section-heading">' +
-      escapeHtml(t.home.featuresHeading) +
-      '</h2>' +
-      '</div>' +
-      '<div class="pillars-grid">' +
-      pillarsHtml +
-      '</div>' +
-      '</section>' +
       '<section aria-labelledby="about-heading" class="about-editorial" data-reveal>' +
       '<header class="about-editorial-header">' +
       '<p class="eyebrow-text">' +
@@ -1017,6 +1004,19 @@ import { QUIZ_DATA } from './data/kuis.js';
       '</header>' +
       '<div class="about-paragraphs">' +
       paragraphsHtml +
+      '</div>' +
+      '</section>' +
+      '<section aria-labelledby="pilar-heading" class="pillars-section" data-reveal>' +
+      '<div class="section-intro">' +
+      '<p class="eyebrow-text">' +
+      escapeHtml(t.home.featuresEyebrow) +
+      '</p>' +
+      '<h2 id="pilar-heading" class="section-heading">' +
+      escapeHtml(t.home.featuresHeading) +
+      '</h2>' +
+      '</div>' +
+      '<div class="pillars-grid">' +
+      pillarsHtml +
       '</div>' +
       '</section>' +
       '</div>'

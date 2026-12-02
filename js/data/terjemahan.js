@@ -1,9 +1,9 @@
 /* Kamus Terjemahan Antarmuka (Bahasa Indonesia & Bahasa Inggris — ES Module) */
 export const UI_TRANSLATIONS = {
   id: {
-    appTitle: 'Platform Literasi Digital Mahasiswa',
-    brandShort: 'Literasi Digital',
-    brandAriaLabel: 'Literasi Digital — Kembali ke Beranda',
+    appTitle: 'NETRA — Nalar Etis & Literasi Ruang Maya',
+    brandShort: 'NETRA',
+    brandAriaLabel: 'NETRA — Kembali ke Beranda',
     nav: {
       home: 'Beranda',
       articles: 'Artikel',
@@ -33,7 +33,7 @@ export const UI_TRANSLATIONS = {
       languageLabel: 'Bahasa',
       langId: 'Indonesia',
       langEn: 'English',
-      adminSectionLabel: 'Akses Admin',
+      adminSectionLabel: 'Akses Admin NETRA',
       adminLoginBtn: 'Masuk Admin (Google)',
       adminLogoutBtn: 'Keluar Admin',
       adminLoggingIn: 'Memproses...',
@@ -46,12 +46,11 @@ export const UI_TRANSLATIONS = {
       adminErrorNetwork: 'Koneksi ke layanan autentikasi gagal. Coba beberapa saat lagi.',
     },
     onboarding: {
-      heading: 'Belajar Cermat di Ruang Digital',
-      description:
-        'Tulis namamu untuk memulai. Data tersimpan otomatis di perangkat ini dan tercatat di papan peringkat saat menyelesaikan kuis.',
+      heading: 'Melihat Jernih di Ruang Digital',
+      description: '',
       nameLabel: 'Nama Lengkap atau Panggilan',
       namePlaceholder: 'Contoh: Raka Pratama',
-      submitButton: 'Mulai Belajar',
+      submitButton: 'Masuk ke NETRA',
       errorEmpty: 'Masukkan namamu terlebih dahulu.',
       errorTooShort: 'Nama minimal terdiri dari 2 karakter.',
       deviceNote:
@@ -59,15 +58,15 @@ export const UI_TRANSLATIONS = {
       languageLabel: 'Bahasa',
     },
     home: {
-      heroTitle: 'Cermat Memilah Informasi, Santun di Ruang Digital',
+      heroTitle: 'Melihat Jernih di Ruang Digital',
       heroDescription:
-        'Panduan belajar ringkas untuk mahasiswa dalam memverifikasi kabar, menerapkan etika Pancasila di internet, dan menguji pemahaman lewat kuis berperingkat.',
-      aboutEyebrow: 'Tentang Platform',
-      aboutHeading: 'Kenapa Literasi Digital Perlu Kita Biasakan?',
+        'Nalar Etis & Literasi Ruang Maya — ruang belajar ringkas bagi mahasiswa dan masyarakat untuk memeriksa kebenaran kabar, menjaga keamanan akun, mempraktikkan etika Pancasila, serta menguji ketelitian lewat kuis berperingkat.',
+      aboutEyebrow: 'Tentang NETRA',
+      aboutHeading: 'Kejernihan Pandang di Tengah Riuh Internet',
       aboutParagraphs: [
-        'Setiap hari kita menerima puluhan pesan berantai, potongan video viral, hingga tautan mencurigakan di grup kelas dan media sosial. Tanpa kebiasaan memeriksa sumber, siapa pun—termasuk mahasiswa—bisa mudah terkecoh hoaks, jebakan phishing, kebocoran data pribadi, atau ikut terseret perundungan daring.',
-        'Materi di platform ini disusun ringkas dari rujukan resmi supaya mudah dibaca lewat HP maupun laptop. Kamu bisa membaca 10 artikel panduan anti-hoaks dan keamanan akun, mencari 10 istilah digital lengkap beserta ragam modus dan kasus nyatanya, serta melihat contoh penerapan lima sila Pancasila beserta hak dan kewajiban warga negara di internet.',
-        'Setelah membaca materinya, kamu bisa langsung menguji pemahamanmu lewat kuis acak 10, 15, atau 20 soal dari bank 90 soal. Setiap selesai mengerjakan, tersedia pembahasan lengkap sekaligus 3 papan skor Top 10 yang diurutkan dari jumlah jawaban benar terbanyak dan waktu tercepat.',
+        '"Netra" berarti mata atau kejernihan pandang, sekaligus merujuk pada "Net" sebagai ruang internet. Setiap hari kita menerima puluhan pesan berantai, potongan video viral, hingga tautan mencurigakan di grup kelas dan media sosial. Tanpa kebiasaan memeriksa sumber, siapa pun—baik mahasiswa maupun masyarakat umum—mudah terkecoh hoaks, jebakan phishing, kebocoran data pribadi, atau ikut terseret perundungan daring.',
+        'NETRA (Nalar Etis & Literasi Ruang Maya) hadir sebagai ruang belajar mandiri yang ringkas dan bersumber dari rujukan resmi supaya nyaman dibaca lewat HP maupun laptop. Di sini kamu bisa membaca 10 artikel panduan anti-hoaks dan keamanan akun, menelusuri 10 kamus istilah digital lengkap dengan ragam modus dan kasus nyatanya, serta mempelajari penerapan lima sila Pancasila beserta hak dan kewajiban warga negara di internet.',
+        'Setelah memahami materinya, kamu dapat langsung melatih ketelitian lewat kuis acak 10, 15, atau 20 soal dari bank 90 soal yang dilengkapi pembahasan tiap nomor serta 3 papan skor Top 10 berdasarkan ketepatan dan kecepatan. NETRA dibangun sebagai karya Gelar Karya OBE Program Studi Informatika, FTIK Universitas Pancasakti Tegal (2026).',
       ],
       featuresEyebrow: 'Ruang Materi',
       featuresHeading: 'Pilih Topik yang Ingin Dipelajari',
@@ -286,10 +285,10 @@ export const UI_TRANSLATIONS = {
     },
     pwa: {
       installBtn: 'Pasang',
-      installBtnAria: 'Pasang aplikasi ke perangkat',
-      modalTitle: 'Pasang di Layar Utama',
+      installBtnAria: 'Pasang NETRA ke perangkat',
+      modalTitle: 'Pasang NETRA',
       modalSubtitle:
-        'Simpan pintasan agar platform terbuka seperti aplikasi mandiri dan tetap siap digunakan saat offline.',
+        'Tambahkan NETRA ke layar utama supaya bisa dibuka langsung seperti aplikasi dan tetap siap dipakai saat offline.',
       closeAria: 'Tutup panduan',
       iosSteps: [
         'Ketuk tombol Bagikan (Share) pada bilah bawah Safari.',
@@ -299,15 +298,15 @@ export const UI_TRANSLATIONS = {
       gotItBtn: 'Mengerti',
     },
     footer: {
-      brand: 'Platform Literasi Digital',
-      subtitle: 'Gelar Karya OBE • Prodi Informatika',
+      brand: 'NETRA',
+      subtitle: 'Nalar Etis & Literasi Ruang Maya',
     },
   },
 
   en: {
-    appTitle: 'Student Digital Literacy Platform',
-    brandShort: 'Digital Literacy',
-    brandAriaLabel: 'Digital Literacy — Back to Home',
+    appTitle: 'NETRA — Ethical Reasoning & Digital Literacy',
+    brandShort: 'NETRA',
+    brandAriaLabel: 'NETRA — Back to Home',
     nav: {
       home: 'Home',
       articles: 'Articles',
@@ -337,7 +336,7 @@ export const UI_TRANSLATIONS = {
       languageLabel: 'Language',
       langId: 'Indonesia',
       langEn: 'English',
-      adminSectionLabel: 'Admin Access',
+      adminSectionLabel: 'NETRA Admin Access',
       adminLoginBtn: 'Admin Sign In (Google)',
       adminLogoutBtn: 'Sign Out Admin',
       adminLoggingIn: 'Signing in...',
@@ -350,12 +349,11 @@ export const UI_TRANSLATIONS = {
       adminErrorNetwork: 'Unable to reach authentication service. Please try again.',
     },
     onboarding: {
-      heading: 'Read Critically, Navigate Safely Online',
-      description:
-        'Enter your name to begin. It is saved on this device and shown on the standings board once you finish a quiz.',
+      heading: 'See Clearly in the Digital Space',
+      description: '',
       nameLabel: 'Full Name or Nickname',
       namePlaceholder: 'e.g. Raka Pratama',
-      submitButton: 'Begin',
+      submitButton: 'Enter NETRA',
       errorEmpty: 'Please enter your name first.',
       errorTooShort: 'Name must be at least 2 characters.',
       deviceNote:
@@ -363,15 +361,15 @@ export const UI_TRANSLATIONS = {
       languageLabel: 'Language',
     },
     home: {
-      heroTitle: 'Read Critically, Act Responsibly Online',
+      heroTitle: 'See Clearly in the Digital Space',
       heroDescription:
-        'A concise study publication for university students to verify claims, practice Pancasila digital ethics, and test understanding through timed quizzes.',
-      aboutEyebrow: 'About This Platform',
-      aboutHeading: 'Why Everyday Digital Literacy Matters',
+        'Ethical Reasoning & Digital Literacy — a concise study space for students and the public to verify claims, safeguard accounts, practice Pancasila digital ethics, and sharpen judgment through ranked quizzes.',
+      aboutEyebrow: 'About NETRA',
+      aboutHeading: 'Clear Sight in a Noisy Online World',
       aboutParagraphs: [
-        'Every day our class chats and feeds fill up with forwarded rumors, out-of-context clips, and sketchy links. Without a habit of double-checking sources, anyone—students included—can fall for hoaxes, phishing traps, data leaks, or pile-on online harassment.',
-        'Everything here is kept concise and backed by official references so it is easy to read on a phone or laptop. You can go through 10 practical guides on fact-checking and account safety, look up 10 key digital terms with real cases, and see how Pancasila’s five principles and citizen rights apply online.',
-        'Whenever you are ready to test yourself, take a randomized 10-, 15-, or 20-question quiz pulled from a 90-question bank. Each run finishes with clear answer explanations and 3 Top 10 leaderboards ranked by accuracy first and completion time second.',
+        '"Netra" means the eye or clarity of sight, while echoing "Net" for the connected web. Every day our chats and feeds fill up with forwarded rumors, out-of-context clips, and suspicious links. Without a steady habit of checking sources, anyone—students and the wider public alike—can fall for hoaxes, phishing traps, data leaks, or online harassment.',
+        'NETRA (Ethical Reasoning & Digital Literacy) is built as a self-paced, source-backed learning space that reads cleanly on both phones and laptops. Inside, you can read 10 practical guides on fact-checking and account security, search 10 digital glossary entries with real attack patterns and cases, and explore how Pancasila’s five principles and civic rights apply online.',
+        'Whenever you want to put your reading to the test, try a randomized 10-, 15-, or 20-question quiz drawn from a 90-question bank, complete with per-item explanations and 3 Top 10 standings ranked by accuracy and speed. NETRA was created for the 2026 OBE Showcase of the Informatics Study Program, FTIK Universitas Pancasakti Tegal.',
       ],
       featuresEyebrow: 'Curriculum',
       featuresHeading: 'Choose a Topic to Explore',
@@ -590,10 +588,10 @@ export const UI_TRANSLATIONS = {
     },
     pwa: {
       installBtn: 'Install',
-      installBtnAria: 'Install app to device',
-      modalTitle: 'Add to Home Screen',
+      installBtnAria: 'Install NETRA to device',
+      modalTitle: 'Install NETRA',
       modalSubtitle:
-        'Save a shortcut so the platform launches like a standalone app and works offline.',
+        'Save a shortcut so NETRA opens like a standalone app and stays ready even offline.',
       closeAria: 'Close guide',
       iosSteps: [
         'Tap the Share button in Safari’s bottom bar.',
@@ -603,8 +601,8 @@ export const UI_TRANSLATIONS = {
       gotItBtn: 'Done',
     },
     footer: {
-      brand: 'Digital Literacy Platform',
-      subtitle: 'OBE Showcase • Informatics Program',
+      brand: 'NETRA',
+      subtitle: 'Ethical Reasoning & Digital Literacy',
     },
   },
 };

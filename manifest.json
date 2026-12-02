@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Platform Literasi Digital Mahasiswa",
-  "short_name": "LitDigital",
-  "description": "Platform belajar literasi digital mahasiswa — Gelar Karya OBE Informatika FTIK UPS Tegal 2026: 10 artikel rujukan resmi, 10 kamus istilah digital, etika Pancasila, dan kuis berperingkat.",
+  "name": "NETRA — Nalar Etis & Literasi Ruang Maya",
+  "short_name": "NETRA",
+  "description": "NETRA (Nalar Etis & Literasi Ruang Maya) — Ruang belajar literasi digital untuk melihat informasi secara jernih: 10 artikel rujukan resmi, 10 kamus istilah, etika Pancasila, dan kuis berperingkat.",
   "lang": "id",
   "start_url": "./",
   "scope": "./",
