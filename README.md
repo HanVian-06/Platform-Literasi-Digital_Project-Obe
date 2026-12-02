@@ -1,4 +1,4 @@
-# Platform Literasi Digital Mahasiswa
+# NETRA
 
 > **Gelar Karya OBE – Program Studi Informatika**  
 > Fakultas Teknik dan Ilmu Komputer (FTIK) · Universitas Pancasakti Tegal · 2026
