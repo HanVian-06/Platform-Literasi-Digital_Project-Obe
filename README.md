@@ -3,7 +3,7 @@
 > **Melihat Jernih di Ruang Digital** *(Ethical Reasoning & Digital Literacy)*  
 > Gelar Karya OBE – Program Studi Informatika · Fakultas Teknik dan Ilmu Komputer (FTIK) · Universitas Pancasakti Tegal · 2026
 
-🔗 **Demo Website (Vercel):** https://platform-literasi-digital.vercel.app  
+🔗 **Demo Website (Vercel):** https://netra-digital.vercel.app  
 📦 **Repositori GitHub:** https://github.com/HanVian-06/Platform-Literasi-Digital_Project-Obe
 
 ---
