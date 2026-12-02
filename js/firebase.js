@@ -9,13 +9,13 @@
    Jika dibiarkan kosong, aplikasi otomatis berjalan pada Mode Lokal (localStorage).
    ---------------------------------------------------------------------------- */
 var firebaseConfig = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  storageBucket: '',
-  messagingSenderId: '',
-  appId: '',
-  adminEmail: '', // Email Google Admin (boleh lebih dari satu, pisahkan dengan koma)
+  apiKey: 'AIzaSyDC5_ebbdD-Hh317N-FQ5AlBFswUAG_6fg',
+  authDomain: 'platform-literasi-digital-obe.firebaseapp.com',
+  projectId: 'platform-literasi-digital-obe',
+  storageBucket: 'platform-literasi-digital-obe.firebasestorage.app',
+  messagingSenderId: '211614593156',
+  appId: '1:211614593156:web:d9b54e70942001303752d1',
+  adminEmail: 'danni.clasher038@gmail.com', // Email Google Admin (boleh lebih dari satu, pisahkan dengan koma)
 };
 
 (function (root) {
