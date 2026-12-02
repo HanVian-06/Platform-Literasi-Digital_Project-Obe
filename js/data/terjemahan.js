@@ -300,6 +300,7 @@ export const UI_TRANSLATIONS = {
     footer: {
       brand: 'NETRA',
       subtitle: 'Nalar Etis & Literasi Ruang Maya',
+      copyright: '© 2026 Informatika 1A · FTIK Universitas Pancasakti Tegal',
     },
   },
 
@@ -603,6 +604,7 @@ export const UI_TRANSLATIONS = {
     footer: {
       brand: 'NETRA',
       subtitle: 'Ethical Reasoning & Digital Literacy',
+      copyright: '© 2026 Informatics 1A · FTIK Universitas Pancasakti Tegal',
     },
   },
 };

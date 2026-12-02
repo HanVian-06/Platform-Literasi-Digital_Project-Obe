@@ -529,6 +529,7 @@ import { QUIZ_DATA } from './data/kuis.js';
       navQuiz: t.nav.quiz,
       footerBrand: t.footer.brand,
       footerSubtitle: t.footer.subtitle,
+      footerCopyright: t.footer.copyright,
     };
 
     Object.keys(mapping).forEach(function (key) {
