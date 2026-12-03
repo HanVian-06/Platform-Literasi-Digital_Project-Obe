@@ -1,7 +1,7 @@
 # NETRA — Nalar Etis & Literasi Ruang Maya
 
 > **Melihat Jernih di Ruang Digital** *(Ethical Reasoning & Digital Literacy)*  
-> Gelar Karya OBE – Program Studi Informatika · Fakultas Teknik dan Ilmu Komputer (FTIK) · Universitas Pancasakti Tegal · 2026
+> Gelar Karya OBE – **Informatika 1A** · Program Studi Informatika · Fakultas Teknik dan Ilmu Komputer (FTIK) · Universitas Pancasakti Tegal · 2026
 
 🔗 **Demo Website (Vercel):** https://netra-digital.vercel.app  
 📦 **Repositori GitHub:** https://github.com/HanVian-06/Platform-Literasi-Digital_Project-Obe
@@ -54,8 +54,8 @@ Pengunjung dapat memilih palet warna secara langsung kapan saja (tersimpan otoma
 ## Fitur Utama NETRA
 
 1. **Halaman Pembuka (*Editorial Folio*) & Ganti Nama Tersinkronisasi (`clientId`)**
-   - Halaman pembuka bersih bertajuk *"Melihat Jernih di Ruang Digital"* berbingkai dua panel di desktop dan ringkas satu layar di ponsel; pengunjung langsung masuk ke NETRA tanpa registrasi akun dan memperoleh `clientId` perangkat di `localStorage`.
-   - Nama dapat diubah kapan saja lewat tombol ikon di samping **Pengguna** pada menu pojok kanan atas (`☰`); seluruh rekor skor milik `clientId` tersebut di ketiga papan peringkat otomatis ikut menyesuaikan.
+   - Halaman pembuka bersih bertajuk *"Melihat Jernih di Ruang Digital"* berbingkai dua panel di desktop dan ringkas satu layar di ponsel; pengunjung langsung masuk ke NETRA tanpa registrasi akun dan memperoleh `clientId` perangkat di `localStorage`, dilengkapi footer kolofon terpusat dwi-bahasa (`© 2026 Informatika 1A · FTIK Universitas Pancasakti Tegal` / `© 2026 Informatics 1A · FTIK Universitas Pancasakti Tegal`).
+   - Nama dapat diubah kapan saja lewat tombol ikon **Ganti Nama / Keluar** di samping **Nama User** pada menu pojok kanan atas (`☰`); seluruh rekor skor milik `clientId` tersebut di ketiga papan peringkat otomatis ikut menyesuaikan.
 2. **Beranda Editorial Responsif Lintas Perangkat**
    - **Hero Berdampingan di Semua Layar:** Judul *"Melihat Jernih di Ruang Digital"* tampil berdampingan dengan ilustrasi editorial kustom baik di HP Android/iOS, tablet, maupun laptop/PC.
    - **Tentang NETRA (di Atas Ruang Materi):** Esai ringkas mengenai filosofi nama *Netra*, tujuan hadirnya ruang belajar ini, dan gambaran cakupan empat pilar utamanya tersusun langsung setelah Hero dalam lebar bacaan optimal (`66ch`).
@@ -63,7 +63,7 @@ Pengunjung dapat memilih palet warna secara langsung kapan saja (tersimpan otoma
 3. **10 Artikel Panduan & 10 Kamus Istilah + Pencarian Instan (`js/data/artikel.js`, `js/data/istilah.js`)**
    - Tab switcher halus (`Artikel | Kamus`) dengan indikator geser dan tata letak majalah bersih: **Artikel #01 tampil sebagai Cover Story horizontal penuh** di desktop diikuti grid `3×3` simetris (`#02–#10`), `2×5` di tablet, dan `1 kolom` di HP.
    - Halaman baca detail dilengkapi **bilah progres baca tipis** di bagian bawah header, daftar periksa praktis, serta tautan rujukan resmi aktif (Kemkomdigi/LiterasiDigital.id, BSSN, MAFINDO/TurnBackHoax.id, Google Fact Check Explorer, JDIH UU PDP No. 27/2022, DJKI UU Hak Cipta No. 28/2014, Permendikbudristek No. 39/2021, UNICEF Indonesia, SAFEnet, CISA, Creative Commons, United Nations) dalam ID & EN.
-   - Tab **Kamus** menyediakan 10 entri istilah penting (*Phishing, Doxing, Echo Chamber, Clickbait, Deepfake, Cyberbullying, Jejak Digital, 2FA, Misinformasi vs Disinformasi, Social Engineering*) lengkap dengan pencarian *real-time*, ragam modus, kasus di lapangan, dan langkah pencegahan.
+   - Tab **Kamus** menyediakan 10 entri istilah penting (*Phishing, Doxing, Echo Chamber, Clickbait, Deepfake, Cyberbullying, Jejak Digital, 2FA, Misinformasi vs Disinformasi, Social Engineering*) lengkap dengan pencarian *real-time* yang langsung tampil responsif di desktop maupun HP (tanpa jeda *scroll-reveal* dan tombol hapus `×` tunggal yang bersih), ragam modus, kasus di lapangan, dan langkah pencegahan.
 4. **Etika Ruang Digital & Pancasila (`js/data/etika.js`)**
    - Eksplorasi 5 Sila Pancasila menggunakan **Split-Index Vertikal** pada tablet lanskap & desktop (`>= 860px`) serta tab horizontal geser pada layar HP, disertai kartu berdampingan **3 Hak & 3 Kewajiban Warga Digital** (ID & EN).
 5. **Kuis Uji Pemahaman 3 Mode & 3 Papan Peringkat Real-Time (`js/data/kuis.js`)**
@@ -72,8 +72,8 @@ Pengunjung dapat memilih palet warna secara langsung kapan saja (tersimpan otoma
    - **Sistem Peringkat Akurasi + Kecepatan:** Diurutkan dari skor benar tertinggi, lalu durasi tercepat (`rankScore = score * 100000 - durationSeconds`, durasi divalidasi `1–7200` detik selaras `firestore.rules`, dan bila seri identik, peraih lebih awal tetap unggul).
    - **3 Pengaman Database:** Pembatasan `limit(10)` per koleksi, validasi ketat `firestore.rules` (publik hanya membaca/menulis skor valid dengan `clientId == entryId` & mengubah nama milik sendiri; hanya Admin terverifikasi yang boleh menghapus), serta pengunci anti-spam per sesi (`isSubmittingScore`) dan fallback otomatis `localStorage`.
 6. **Pintu Masuk Khusus Admin (`#admin`) & Menu Publik Bersih**
-   - Menu pojok kanan atas (`☰`) untuk pengunjung umum hanya menampilkan **Pengguna (+ ikon ganti nama)**, **Tampilan (Terang/Gelap)**, **Palet Warna (5 pilihan)**, dan **Bahasa (ID/EN)**.
-   - Login Admin diakses khusus melalui hash URL `#admin` (mis. `https://platform-literasi-digital.vercel.app/#admin`), memunculkan modal **Akses Admin NETRA** dengan Google Sign-In. Hanya akun Admin terverifikasi (`firebaseConfig.adminEmail` atau koleksi `admins/{uid}`) yang dapat mengaktifkan tombol **Reset** di ketiga papan peringkat dan melihat status **Admin Aktif + Keluar Admin** di menu.
+   - Menu pojok kanan atas (`☰`) untuk pengunjung umum hanya menampilkan **Nama User (+ tombol ikon ganti nama/keluar)**, **Tampilan (Mode Terang/Gelap)**, **Palet Warna (5 ikon titik warna solid minimalis)**, dan **Bahasa (Indonesia/English)**.
+   - Login Admin diakses khusus melalui hash URL `#admin` (mis. `https://netra-digital.vercel.app/#admin`), memunculkan modal **Akses Admin NETRA** dengan Google Sign-In. Hanya akun Admin terverifikasi (`firebaseConfig.adminEmail` atau koleksi `admins/{uid}`) yang dapat mengaktifkan tombol **Reset** di ketiga papan peringkat dan melihat status **Admin Aktif + Keluar Admin** di menu.
 7. **Animasi Halus 60fps & Dukungan PWA Offline**
    - Seluruh animasi (stagger Hero, *scroll-reveal* `IntersectionObserver`, *cascade* opsi kuis, indikator tab, pop-in menu & modal, serta bilah progres baca) hanya menganimasikan properti GPU (`transform` & `opacity`) dan otomatis disederhanakan pada perangkat dengan `prefers-reduced-motion`.
 
@@ -306,7 +306,7 @@ flowchart TD
     Agar pengunjung dapat memilih durasi sesuai waktu luang—sesi singkat (10), standar (15), atau penuh (20)—dengan standar peringkat yang adil di masing-masing mode.
 
 11. **Siapa yang bisa mereset papan peringkat dan bagaimana aksesnya?**  
-    Hanya Admin terverifikasi yang masuk melalui URL hash khusus `#admin` (mis. `https://platform-literasi-digital.vercel.app/#admin`) dengan akun Google terdaftar. Menu publik tetap bersih tanpa tombol login admin; bagian **Admin Aktif + Keluar Admin** baru muncul setelah login sukses.
+    Hanya Admin terverifikasi yang masuk melalui URL hash khusus `#admin` (mis. `https://netra-digital.vercel.app/#admin`) dengan akun Google terdaftar. Menu publik tetap bersih tanpa tombol login admin; bagian **Admin Aktif + Keluar Admin** baru muncul setelah login sukses.
 
 12. **Dari mana sumber materi artikel dan kamus istilah NETRA diambil?**  
     Seluruh materi disusun dari rujukan resmi aktif yang terverifikasi (Kemkomdigi/LiterasiDigital.id, BSSN, MAFINDO/TurnBackHoax.id, Google Fact Check Explorer, Liputan6 Cek Fakta, ANTARA Anti-Hoaks, JDIH UU PDP No. 27/2022, DJKI UU Hak Cipta No. 28/2014, Permendikbudristek No. 39/2021, UNICEF Indonesia, SAFEnet, CISA, Creative Commons, dan United Nations).
