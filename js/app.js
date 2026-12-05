@@ -243,8 +243,7 @@ import { QUIZ_DATA } from './data/kuis.js';
         alt: '',
       },
       ethicsImage: (e.ethicsImage && (e.ethicsImage[lang] || e.ethicsImage.id)) || {
-        src: 'assets/images/etika-pancasila-light.svg',
-        darkSrc: 'assets/images/etika-pancasila-dark.svg',
+        src: 'assets/images/garuda-pancasila.webp',
         alt: '',
       },
       principles: (e.principles && (e.principles[lang] || e.principles.id)) || [],

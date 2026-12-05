@@ -14,14 +14,12 @@ export const ETHICS_DATA = {
   },
   "ethicsImage": {
     "id": {
-      "src": "assets/images/etika-pancasila-light.svg",
-      "darkSrc": "assets/images/etika-pancasila-dark.svg",
-      "alt": "Ilustrasi editorial lima simpul nilai Pancasila yang terhubung mengelilingi buku terbuka dan perisai digital"
+      "src": "assets/images/garuda-pancasila.webp",
+      "alt": "Lambang Negara Indonesia Garuda Pancasila dengan perisai lima sila dan pita Bhinneka Tunggal Ika"
     },
     "en": {
-      "src": "assets/images/etika-pancasila-light.svg",
-      "darkSrc": "assets/images/etika-pancasila-dark.svg",
-      "alt": "Editorial illustration of five connected Pancasila nodes surrounding an open book and a digital shield"
+      "src": "assets/images/garuda-pancasila.webp",
+      "alt": "National emblem of Indonesia, Garuda Pancasila, featuring the five-principle shield and Bhinneka Tunggal Ika banner"
     }
   },
   "principles": {
