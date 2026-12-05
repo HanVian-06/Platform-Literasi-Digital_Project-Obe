@@ -414,6 +414,82 @@ html.dark[data-palette="monochrome"] {
 }
 
 /* ----------------------------------------------------------------------------
+   2C. Token Ilustrasi SVG Adaptif (Mengikuti Mode Terang/Gelap & 5 Palet Warna)
+   ---------------------------------------------------------------------------- */
+:root {
+  --ill-canvas: var(--bg-subtle);
+  --ill-surface: var(--bg-card);
+  --ill-surface-alt: var(--bg-muted);
+  --ill-ink: var(--text-heading);
+  --ill-stroke: var(--text-heading);
+  --ill-ink-muted: var(--text-muted);
+  --ill-panel-dark: var(--btn-ink-bg);
+  --ill-panel-dark-inner: #2a2520;
+  --ill-panel-dark-stroke: rgba(250, 246, 240, 0.14);
+  --ill-on-dark: var(--btn-ink-text);
+  --ill-accent: var(--accent);
+  --ill-accent-bright: #ee8259;
+  --ill-accent-soft: var(--accent-soft);
+  --ill-on-accent: var(--btn-accent-text);
+  --ill-positive: var(--positive);
+  --ill-positive-soft: var(--positive-bg);
+  --ill-on-positive: #fdfbf7;
+  --ill-warning: var(--warning);
+  --ill-warning-soft: var(--warning-bg);
+  --ill-danger: var(--negative);
+  --ill-danger-soft: var(--negative-bg);
+}
+
+html.dark {
+  --ill-canvas: var(--bg-page);
+  --ill-surface: var(--bg-card);
+  --ill-surface-alt: var(--bg-subtle);
+  --ill-stroke: rgba(240, 234, 224, 0.34);
+  --ill-panel-dark: var(--bg-muted);
+  --ill-panel-dark-inner: var(--bg-page);
+  --ill-panel-dark-stroke: var(--border-strong);
+  --ill-on-dark: var(--text-heading);
+  --ill-accent-bright: var(--text-accent);
+  --ill-on-positive: var(--bg-page);
+}
+
+html:not(.dark)[data-palette="sage"] {
+  --ill-panel-dark-inner: #202c24;
+  --ill-accent-bright: #52b788;
+}
+
+html.dark[data-palette="sage"] {
+  --ill-stroke: rgba(233, 239, 233, 0.32);
+}
+
+html:not(.dark)[data-palette="cobalt"] {
+  --ill-panel-dark-inner: #1e2433;
+  --ill-accent-bright: #7aa0ff;
+}
+
+html.dark[data-palette="cobalt"] {
+  --ill-stroke: rgba(236, 239, 245, 0.32);
+}
+
+html:not(.dark)[data-palette="plum"] {
+  --ill-panel-dark-inner: #2a202c;
+  --ill-accent-bright: #dc8ec9;
+}
+
+html.dark[data-palette="plum"] {
+  --ill-stroke: rgba(241, 234, 242, 0.32);
+}
+
+html:not(.dark)[data-palette="monochrome"] {
+  --ill-panel-dark-inner: #262626;
+  --ill-accent-bright: #d4d4d4;
+}
+
+html.dark[data-palette="monochrome"] {
+  --ill-stroke: rgba(240, 240, 240, 0.32);
+}
+
+/* ----------------------------------------------------------------------------
    3. Reset Dasar, Tipografi Global, & Utilitas
    ---------------------------------------------------------------------------- */
 *,
@@ -843,6 +919,7 @@ html.has-saved-user #screen-onboarding {
   max-height: 12.5rem;
   overflow: hidden;
   border-radius: 0.75rem 0.75rem 0 0;
+  background-color: var(--ill-canvas);
 }
 
 .onboarding-entry-pane {
@@ -1713,19 +1790,31 @@ html.dark [data-palette-btn="monochrome"].is-active .palette-swatch-dot::after {
   background-color: var(--bg-subtle);
 }
 
+.illustrated-frame.is-adaptive-svg {
+  background-color: var(--ill-canvas);
+}
+
 .illustrated-frame.is-hero-frame {
   aspect-ratio: 16 / 10;
   border-radius: 1rem;
   border: 1px solid var(--border-main);
-  background-color: var(--bg-subtle);
+  background-color: var(--ill-canvas);
   box-shadow: var(--shadow-sm);
 }
 
-.illustrated-img {
+.illustrated-img,
+.illustrated-svg {
   width: 100%;
   height: 100%;
   display: block;
+}
+
+.illustrated-img {
   object-fit: cover;
+}
+
+.illustrated-svg {
+  transition: transform 480ms var(--ease-smooth);
 }
 
 .illustrated-img-light {

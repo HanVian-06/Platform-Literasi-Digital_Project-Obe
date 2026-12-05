@@ -29,7 +29,7 @@ export const ARTICLES_DATA = {
           "url": "https://literasidigital.id"
         },
         {
-          "title": "Modul Cakap Bermedia Digital — Kurikulum 4 Pilar Literasi Digital",
+          "title": "Modul Cakap Bermedia Digital: Kurikulum 4 Pilar Literasi Digital",
           "publisher": "Kementerian Komunikasi dan Digital (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-cakap-bermedia-digital"
         },
@@ -49,7 +49,7 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-sumber-tanggal.svg",
       "imageAlt": "Ilustrasi minimalis halaman dokumen, kalender, dan kompas pengecekan konteks",
       "paragraphs": [
-        "Di tengah derasnya arus unggahan media sosial, membaca judul atau melihat potongan tangkapan layar saja sangat rawan menimbulkan salah paham. Para pemeriksa fakta profesional—seperti MAFINDO dan kanal cek fakta media arus utama terverifikasi IFCN—menekankan bahwa verifikasi harus menyentuh isi berita secara utuh, sumber rujukan, dan konteks waktu.",
+        "Di tengah derasnya arus unggahan media sosial, membaca judul atau melihat potongan tangkapan layar saja sangat rawan menimbulkan salah paham. Para pemeriksa fakta profesional, seperti MAFINDO dan kanal cek fakta media arus utama terverifikasi IFCN, menekankan bahwa verifikasi harus menyentuh isi berita secara utuh, sumber rujukan, dan konteks waktu.",
         "Salah satu jenis hoaks paling umum adalah konteks yang keliru (false context): foto atau video kejadian bertahun-tahun lalu diunggah ulang seolah baru saja terjadi hari ini. Untuk mengeceknya, mahasiswa dapat menggunakan fitur pencarian gambar terbalik (reverse image search) seperti Google Lens atau Yandex Images guna menemukan kapan dan di mana foto tersebut pertama kali terbit.",
         "Selain memeriksa tanggal publikasi, selalu cek halaman \"Tentang Kami\" atau \"Susunan Redaksi\" pada situs berita yang baru pertama kali kita jumpai. Media pers yang kredibel memiliki alamat redaksi jelas, penanggung jawab yang dapat dihubungi, serta terverifikasi oleh Dewan Pers.",
         "Langkah terakhir yang paling ampuh adalah teknik baca menyamping (lateral reading): buka tab baru di peramban, ketik kata kunci klaim ditambah kata \"cek fakta\" atau \"hoaks\", lalu bandingkan pemberitaannya di minimal dua media arus utama atau portal klarifikasi resmi."
@@ -63,17 +63,17 @@ export const ARTICLES_DATA = {
       ],
       "sources": [
         {
-          "title": "TurnBackHoax.id — Arsip Pemeriksaan Fakta & Klarifikasi Publik",
+          "title": "TurnBackHoax.id: Arsip Pemeriksaan Fakta & Klarifikasi Publik",
           "publisher": "MAFINDO (Masyarakat Antifitnah Indonesia)",
           "url": "https://turnbackhoax.id"
         },
         {
-          "title": "Google Fact Check Explorer — Mesin Pencari Cek Fakta Global & Indonesia",
+          "title": "Google Fact Check Explorer: Mesin Pencari Cek Fakta Global & Indonesia",
           "publisher": "Google Fact Check Tools",
           "url": "https://toolbox.google.com/factcheck/explorer"
         },
         {
-          "title": "Kanal Cek Fakta Terverifikasi IFCN — Liputan6 Cek Fakta",
+          "title": "Kanal Cek Fakta Terverifikasi IFCN: Liputan6 Cek Fakta",
           "publisher": "Liputan6.com",
           "url": "https://www.liputan6.com/cek-fakta"
         }
@@ -89,7 +89,7 @@ export const ARTICLES_DATA = {
       "imageAlt": "Ilustrasi minimalis corong penyaring yang menyaring ikon berbagi dan perisai",
       "paragraphs": [
         "Pernahkah linimasa media sosialmu terasa dipenuhi pendapat yang seragam seolah semua orang setuju dengan pandanganmu? Fenomena ini berkaitan erat dengan dua konsep literasi media penting, yaitu filter bubble (gelembung filter) dan echo chamber (ruang gema).",
-        "Filter bubble terjadi secara otomatis karena algoritma platform—seperti mesin pencari, TikTok, Instagram, atau YouTube—menyaring dan merekomendasikan konten berdasarkan riwayat klik, durasi tonton, dan suka (like) pengguna. Akibatnya, konten dengan sudut pandang berbeda jarang muncul di layar.",
+        "Filter bubble terjadi secara otomatis karena algoritma platform (seperti mesin pencari, TikTok, Instagram, atau YouTube) menyaring dan merekomendasikan konten berdasarkan riwayat klik, durasi tonton, dan suka (like) pengguna. Akibatnya, konten dengan sudut pandang berbeda jarang muncul di layar.",
         "Sementara itu, echo chamber terbentuk ketika pengguna secara sosial berkumpul hanya dengan akun atau komunitas yang sependapat, sehingga keyakinan awal terus diperkuat berulang kali dan informasi koreksi sulit menembus. Kedua kondisi ini membuat seseorang lebih mudah terpicu bias konfirmasi (confirmation bias) dan menelan mentah-mentah hoaks yang sesuai seleranya.",
         "Sebagai insan akademis, mahasiswa dapat keluar dari ruang gema dengan sengaja mengikuti sumber informasi beragam yang terverifikasi, rutin membersihkan riwayat pencarian atau mencoba mode penyamaran saat riset, serta tetap menerapkan tiga saringan sebelum berbagi: Benar, Bermanfaat, dan Aman."
       ],
@@ -102,17 +102,17 @@ export const ARTICLES_DATA = {
       ],
       "sources": [
         {
-          "title": "Modul Etis Bermedia Digital — Kritis & Bijak di Media Sosial",
+          "title": "Modul Etis Bermedia Digital: Kritis & Bijak di Media Sosial",
           "publisher": "Kementerian Komunikasi dan Digital (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-etis-bermedia-digital"
         },
         {
-          "title": "Modul Budaya Bermedia Digital — Wawasan Kebangsaan & Objektivitas",
+          "title": "Modul Budaya Bermedia Digital: Wawasan Kebangsaan & Objektivitas",
           "publisher": "Kementerian Komunikasi dan Digital (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-budaya-bermedia-digital"
         },
         {
-          "title": "Countering Disinformation — Panduan Literasi Informasi Global",
+          "title": "Countering Disinformation: Panduan Literasi Informasi Global",
           "publisher": "Perserikatan Bangsa-Bangsa (United Nations)",
           "url": "https://www.un.org/en/countering-disinformation"
         }
@@ -127,16 +127,16 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-phishing-keamanan.svg",
       "imageAlt": "Ilustrasi minimalis ponsel dengan perisai gembok yang menangkis kail pancing surat mencurigakan",
       "paragraphs": [
-        "Badan Siber dan Sandi Negara (BSSN) mencatat bahwa phishing merupakan salah satu metode serangan siber paling sering menargetkan pengguna individu maupun instansi. Dalam serangan phishing, pelaku menyamar sebagai pihak terpercaya—seperti admin kampus, bank, kurir paket, atau lembaga pemerintah—untuk mencuri kata sandi, PIN, nomor kartu, maupun kode OTP.",
+        "Badan Siber dan Sandi Negara (BSSN) mencatat bahwa phishing merupakan salah satu metode serangan siber paling sering menargetkan pengguna individu maupun instansi. Dalam serangan phishing, pelaku menyamar sebagai pihak terpercaya, seperti admin kampus, bank, kurir paket, atau lembaga pemerintah, untuk mencuri kata sandi, PIN, nomor kartu, maupun kode OTP.",
         "Selain melalui email palsu dan situs tiruan dengan alamat domain mirip (typosquatting), modus phishing di Indonesia juga marak memanfaatkan pengiriman file aplikasi berbahaya berekstensi .apk lewat aplikasi pesan. File tersebut sering disamarkan sebagai \"Undangan Pernikahan\", \"Resi Paket\", atau \"Surat Tilang\", yang bila dipasang akan menyadap SMS termasuk kode OTP perbankan.",
         "Serangan phishing hampir selalu dibarengi rekayasa sosial (social engineering), yakni teknik manipulasi psikologis yang memicu rasa panik, takut akun diblokir, atau tergiur hadiah mendadak agar korban bertindak tergesa-gesa tanpa berpikir panjang.",
-        "Aturan emas keamanan siber menurut Modul Aman Bermedia Digital adalah tidak pernah menyerahkan kata sandi, PIN, ataupun kode OTP kepada siapa pun—termasuk pihak yang mengaku petugas resmi. Jika menerima pesan mencurigakan, tutup pesan tersebut dan hubungi saluran resmi instansi secara mandiri."
+        "Aturan emas keamanan siber menurut Modul Aman Bermedia Digital adalah tidak pernah menyerahkan kata sandi, PIN, ataupun kode OTP kepada siapa pun, termasuk pihak yang mengaku petugas resmi. Jika menerima pesan mencurigakan, tutup pesan tersebut dan hubungi saluran resmi instansi secara mandiri."
       ],
       "checklistTitle": "Langkah Pertahanan Menghadapi Phishing",
       "checklist": [
         "Periksa ejaan alamat situs (URL) secara teliti sebelum mengetikkan email atau kata sandi.",
         "Jangan pernah mengunduh dan memasang file berekstensi .apk yang dikirim dari nomor tak dikenal.",
-        "Rahasiakan kata sandi, PIN, dan kode OTP—pihak resmi tidak pernah memintanya.",
+        "Rahasiakan kata sandi, PIN, dan kode OTP karena pihak resmi tidak pernah memintanya.",
         "Tenangkan diri saat menerima pesan bernada ancaman atau hadiah dadakan, lalu cek ke kanal resmi."
       ],
       "sources": [
@@ -195,8 +195,8 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-cyberbullying-kampus.svg",
       "imageAlt": "Ilustrasi editorial komunitas mahasiswa yang terlindungi perisai dari komentar kasar",
       "paragraphs": [
-        "Menurut UNICEF Indonesia, cyberbullying adalah perundungan yang dilakukan menggunakan teknologi digital—baik melalui media sosial, aplikasi pesan, platform gim, maupun ponsel—secara berulang untuk menakuti, membuat marah, atau mempermalukan pihak yang menjadi sasaran.",
-        "Bentuk kekerasan digital yang kerap ditemui di lingkungan mahasiswa mencakup komentar penghinaan fisik (body shaming), penyebaran rumor lewat akun anonim, pengucilan di grup akademik, hingga doxing—yaitu membocorkan data pribadi seseorang (seperti nomor ponsel atau alamat rumah) tanpa izin demi mengintimidasi korban.",
+        "Menurut UNICEF Indonesia, cyberbullying adalah perundungan yang dilakukan menggunakan teknologi digital (baik melalui media sosial, aplikasi pesan, platform gim, maupun ponsel) secara berulang untuk menakuti, membuat marah, atau mempermalukan pihak yang menjadi sasaran.",
+        "Bentuk kekerasan digital yang kerap ditemui di lingkungan mahasiswa mencakup komentar penghinaan fisik (body shaming), penyebaran rumor lewat akun anonim, pengucilan di grup akademik, hingga doxing, yaitu membocorkan data pribadi seseorang (seperti nomor ponsel atau alamat rumah) tanpa izin demi mengintimidasi korban.",
         "Lembaga pembela hak digital SAFEnet juga menyoroti meningkatnya kasus Kekerasan Berbasis Gender Online (KBGO), termasuk ancaman penyebaran konten intim non-konsensual. Dampak psikologisnya sangat serius karena jejak digital serangan dapat diakses selama 24 jam dan cepat menyebar luas jika warganet ikut membagikan ulang.",
         "Memutus rantai perundungan membutuhkan keberanian bersama: jangan membalas provokasi pelaku dengan makian, dokumentasikan semua bukti berupa tangkapan layar lengkap dengan tautan akun dan waktu kejadian, gunakan fitur blokir serta lapor pada platform, lalu dampingi korban untuk mencari bantuan konselor kampus atau layanan pendampingan resmi."
       ],
@@ -268,7 +268,7 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-password-2fa.svg",
       "imageAlt": "Ilustrasi minimalis gembok digital terhubung ke ponsel berlogo perisai dan kunci autentikasi dua faktor",
       "paragraphs": [
-        "Banyak kasus pengambilalihan akun mahasiswa bermula dari kebiasaan memakai kata sandi yang terlalu mudah ditebak—seperti tanggal lahir, NIM, atau kata \"123456\"—serta menggunakan satu kata sandi yang sama di berbagai situs. Jika satu situs mengalami kebocoran data, peretas dapat langsung mencoba kombinasi email dan sandi yang sama ke akun lain (teknik credential stuffing).",
+        "Banyak kasus pengambilalihan akun mahasiswa bermula dari kebiasaan memakai kata sandi yang terlalu mudah ditebak, seperti tanggal lahir, NIM, atau kata \"123456\", serta menggunakan satu kata sandi yang sama di berbagai situs. Jika satu situs mengalami kebocoran data, peretas dapat langsung mencoba kombinasi email dan sandi yang sama ke akun lain (teknik credential stuffing).",
         "BSSN dan Modul Aman Bermedia Digital menyarankan penerapan kata sandi yang panjang, unik di setiap layanan, dan memadukan huruf besar, huruf kecil, angka, serta simbol. Cara yang jauh lebih mudah diingat sekaligus kuat adalah memakai frasa sandi (passphrase), yaitu rangkaian 3–4 kata acak panjang ditambah angka dan simbol, misalnya minimal 12 karakter.",
         "Namun, kata sandi kuat saja belum cukup. Pengguna sangat dianjurkan mengaktifkan Autentikasi Dua Faktor (2FA / Two-Factor Authentication). Dengan 2FA, siapa pun yang hendak masuk ke akun tetap membutuhkan bukti kedua selain kata sandi, seperti kode 6 digit yang berubah setiap 30 detik di aplikasi autentikator.",
         "Bila tersedia pilihan metode 2FA, aplikasi autentikator (seperti Google Authenticator atau Microsoft Authenticator) jauh lebih aman dibanding kode OTP lewat SMS karena terhindar dari risiko pembajakan kartu SIM (SIM swap). Jangan lupa menyimpan kode cadangan (backup codes) di tempat aman jika sewaktu-waktu ponsel hilang."
@@ -287,7 +287,7 @@ export const ARTICLES_DATA = {
           "url": "https://www.bssn.go.id"
         },
         {
-          "title": "Modul Aman Bermedia Digital — Keamanan Akun & 2FA",
+          "title": "Modul Aman Bermedia Digital: Keamanan Akun & 2FA",
           "publisher": "Kementerian Komunikasi dan Digital & Siberkreasi",
           "url": "https://literasidigital.id/buku/modul-aman-bermedia-digital"
         }
@@ -303,9 +303,9 @@ export const ARTICLES_DATA = {
       "imageAlt": "Ilustrasi minimalis kartu berita bertanda seru sensasional dibanding dokumen terverifikasi dengan kaca pembesar",
       "paragraphs": [
         "Dalam panduan literasi media UNESCO, gangguan informasi (information disorder) dibagi menjadi tiga kategori utama berdasarkan kebenaran konten dan ada tidaknya niat merugikan: Misinformasi, Disinformasi, dan Malinformasi.",
-        "Misinformasi adalah informasi yang salah, tetapi disebarkan tanpa niat menipu karena pengirimnya sendiri mengira kabar itu benar—misalnya seseorang meneruskan jadwal ujian yang ternyata sudah berubah. Sebaliknya, Disinformasi adalah informasi palsu yang sengaja dibuat dan disebarkan demi menyesatkan, memancing kebencian, atau meraih keuntungan pribadi.",
+        "Misinformasi adalah informasi yang salah, tetapi disebarkan tanpa niat menipu karena pengirimnya sendiri mengira kabar itu benar, misalnya seseorang meneruskan jadwal ujian yang ternyata sudah berubah. Sebaliknya, Disinformasi adalah informasi palsu yang sengaja dibuat dan disebarkan demi menyesatkan, memancing kebencian, atau meraih keuntungan pribadi.",
         "Sementara itu, Malinformasi adalah informasi yang sebenarnya berbasis fakta, tetapi sengaja disebarluaskan di luar konteks atau tanpa izin untuk menyakiti dan menjatuhkan reputasi seseorang, misalnya membocorkan data privat atau foto masa lalu seseorang secara jahat.",
-        "Selain tiga kategori tersebut, pengguna internet juga kerap terjebak clickbait—judul atau gambar pratinjau yang dibuat sensasional, hiperbolis, atau menggantung (\"Nomor 4 Bikin Kaget!\") demi memancing klik demi trafik iklan. Kebiasaan membaca isi secara utuh dan memilih media terpercaya akan membebaskan kita dari jebakan clickbait maupun gangguan informasi."
+        "Selain tiga kategori tersebut, pengguna internet juga kerap terjebak clickbait, yaitu judul atau gambar pratinjau yang dibuat sensasional, hiperbolis, atau menggantung (\"Nomor 4 Bikin Kaget!\") demi memancing klik dan trafik iklan. Kebiasaan membaca isi secara utuh dan memilih media terpercaya akan membebaskan kita dari jebakan clickbait maupun gangguan informasi."
       ],
       "checklistTitle": "Ringkasan Membedakan Jenis Gangguan Informasi",
       "checklist": [
@@ -316,12 +316,12 @@ export const ARTICLES_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Panduan Gangguan Informasi & Literasi Media",
+          "title": "Countering Disinformation: Panduan Gangguan Informasi & Literasi Media",
           "publisher": "Perserikatan Bangsa-Bangsa (United Nations)",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Google Fact Check Explorer — Pencarian Klarifikasi Hoaks & Disinformasi",
+          "title": "Google Fact Check Explorer: Pencarian Klarifikasi Hoaks & Disinformasi",
           "publisher": "Google Fact Check Tools",
           "url": "https://toolbox.google.com/factcheck/explorer"
         },
@@ -343,7 +343,7 @@ export const ARTICLES_DATA = {
       "paragraphs": [
         "Kemudahan menyalin-tempel (copy-paste) teks, gambar, kode program, maupun makalah dari internet sering membuat sebagian pelajar lupa bahwa hampir semua karya digital dilindungi hukum. Di Indonesia, perlindungan kekayaan intelektual atas karya ilmu pengetahuan, seni, sastra, dan program komputer diatur dalam Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta.",
         "Menurut UU Hak Cipta yang dikelola Direktorat Jenderal Kekayaan Intelektual (DJKI) Kementerian Hukum RI, hak cipta timbul secara otomatis sejak suatu karya diwujudkan dalam bentuk nyata. Hak cipta mencakup dua komponen: Hak Moral (hak pencipta agar namanya tetap dicantumkan dan karyanya tidak diubah sembarangan, yang melekat abadi) serta Hak Ekonomi (hak memperoleh manfaat ekonomi dari karya tersebut).",
-        "Di dunia perkuliahan, mengambil tulisan, gagasan, atau data milik orang lain tanpa menyebutkan sumbernya termasuk tindakan plagiarisme—yang dilarang tegas dalam Permendikbudristek Nomor 39 Tahun 2021 tentang Integritas Akademik dalam Menghasilkan Karya Ilmiah (yang menggantikan Permendiknas No. 17 Tahun 2010). Mengubah beberapa kata tanpa menyebut rujukan asli tetap tergolong pelanggaran integritas akademik.",
+        "Di dunia perkuliahan, mengambil tulisan, gagasan, atau data milik orang lain tanpa menyebutkan sumbernya termasuk tindakan plagiarisme yang dilarang tegas dalam Permendikbudristek Nomor 39 Tahun 2021 tentang Integritas Akademik dalam Menghasilkan Karya Ilmiah (yang menggantikan Permendiknas No. 17 Tahun 2010). Mengubah beberapa kata tanpa menyebut rujukan asli tetap tergolong pelanggaran integritas akademik.",
         "Cara aman dan etis saat menyusun makalah, proyek perangkat lunak, maupun konten digital adalah melakukan parafrase dengan pemahaman sendiri sambil mencantumkan sitasi lengkap (misalnya gaya APA atau IEEE), serta memanfaatkan aset berlisensi terbuka seperti Creative Commons (CC) sambil tetap mematuhi syarat atribusi penciptanya."
       ],
       "checklistTitle": "Praktik Integritas Akademik & Hak Cipta Digital",
@@ -365,7 +365,7 @@ export const ARTICLES_DATA = {
           "url": "https://creativecommons.org/cc-licenses/"
         },
         {
-          "title": "Modul Etis Bermedia Digital — Hak Cipta & Anti-Plagiasi",
+          "title": "Modul Etis Bermedia Digital: Hak Cipta & Anti-Plagiasi",
           "publisher": "Kementerian Komunikasi dan Digital (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-etis-bermedia-digital"
         }
@@ -383,13 +383,13 @@ export const ARTICLES_DATA = {
       "imageAlt": "Minimalist illustration of a smartphone with message bubbles and a verified magnifying glass",
       "paragraphs": [
         "Indonesia’s Ministry of Communication and Digital Affairs (Kemkomdigi), together with the National Digital Literacy Movement (GNLD) Siberkreasi and Japelidi, formulated four core pillars remembered in Indonesia as CABE: Digital Skills (Cakap), Digital Safety (Aman), Digital Culture (Budaya), and Digital Ethics (Etis).",
-        "One of the most common everyday challenges students face is broadcast chain messages in WhatsApp or Telegram groups. Hoax messages typically use panicked or urgent phrasing—such as \"forward immediately to 10 groups before deletion\" or \"verified insider info\"—so readers hit forward before checking the facts.",
+        "One of the most common everyday challenges students face is broadcast chain messages in WhatsApp or Telegram groups. Hoax messages typically use panicked or urgent phrasing, such as \"forward immediately to 10 groups before deletion\" or \"verified insider info\", so readers hit forward before checking the facts.",
         "According to recurring patterns documented by MAFINDO’s TurnBackHoax.id, fabricated chain messages almost always drop the name of a respected institution without a verifiable reference link, omit clear dates, and use excessive exclamation marks or capitalization to trigger emotional reactions.",
         "Practicing \"Filter Before Sharing\" means pausing before forwarding any claim. Whenever you are unsure about the original source, choosing not to pass the message along is already a meaningful step toward keeping campus information spaces healthy."
       ],
       "checklistTitle": "Quick Steps to Handle Chain Messages",
       "checklist": [
-        "Apply the 4 pillars of digital literacy—Skills, Safety, Culture, and Ethics—in every online activity.",
+        "Apply the 4 pillars of digital literacy (Skills, Safety, Culture, and Ethics) in every online activity.",
         "Be skeptical of messages demanding urgent forwarding or provoking intense fear.",
         "Check whether the message clearly states its official issuer, event date, and verifiable source.",
         "When in doubt, pause sharing and verify via TurnBackHoax.id or the institution’s official channel."
@@ -401,7 +401,7 @@ export const ARTICLES_DATA = {
           "url": "https://literasidigital.id"
         },
         {
-          "title": "Digital Skills Module — 4 Pillars of Digital Literacy Curriculum",
+          "title": "Digital Skills Module: 4 Pillars of Digital Literacy Curriculum",
           "publisher": "Ministry of Communication and Digital Affairs (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-cakap-bermedia-digital"
         },
@@ -421,7 +421,7 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-sumber-tanggal.svg",
       "imageAlt": "Minimalist illustration of document pages, a calendar, and a context-checking compass",
       "paragraphs": [
-        "Amid fast-moving social media feeds, relying only on headlines or cropped screenshots easily causes misunderstandings. Professional fact-checkers—such as MAFINDO and IFCN-verified mainstream fact-checking desks—emphasize verifying the full body of an article, its cited sources, and its time context.",
+        "Amid fast-moving social media feeds, relying only on headlines or cropped screenshots easily causes misunderstandings. Professional fact-checkers, such as MAFINDO and IFCN-verified mainstream fact-checking desks, emphasize verifying the full body of an article, its cited sources, and its time context.",
         "One of the most widespread hoax formats is false context: a photo or video from years ago is re-uploaded as if it happened today. Students can verify visual claims using reverse image search tools like Google Lens or Yandex Images to trace when and where an image was first published.",
         "Beyond checking publication dates, always inspect the \"About Us\" or \"Editorial Board\" page on unfamiliar websites. Credible press outlets transparently list their office address, accountable editors, and verification status with the Press Council.",
         "The most powerful final habit is lateral reading: open a new browser tab, search the claim keywords alongside \"fact check\" or \"hoax\", and cross-compare coverage across at least two reputable mainstream outlets or official fact-checking portals."
@@ -435,17 +435,17 @@ export const ARTICLES_DATA = {
       ],
       "sources": [
         {
-          "title": "TurnBackHoax.id — Public Fact-Check & Clarification Archive",
+          "title": "TurnBackHoax.id: Public Fact-Check & Clarification Archive",
           "publisher": "MAFINDO (Indonesian Anti-Slander Society)",
           "url": "https://turnbackhoax.id"
         },
         {
-          "title": "Google Fact Check Explorer — Global & Indonesian Fact-Check Search",
+          "title": "Google Fact Check Explorer: Global & Indonesian Fact-Check Search",
           "publisher": "Google Fact Check Tools",
           "url": "https://toolbox.google.com/factcheck/explorer"
         },
         {
-          "title": "IFCN-Verified Indonesian Fact-Checking Desk — Liputan6 Cek Fakta",
+          "title": "IFCN-Verified Indonesian Fact-Checking Desk: Liputan6 Cek Fakta",
           "publisher": "Liputan6.com",
           "url": "https://www.liputan6.com/cek-fakta"
         }
@@ -461,7 +461,7 @@ export const ARTICLES_DATA = {
       "imageAlt": "Minimalist illustration of a filter funnel screening sharing icons and a protective shield",
       "paragraphs": [
         "Has your social media timeline ever felt filled with identical opinions as if everyone agrees with you? This phenomenon stems from two vital media literacy concepts: filter bubbles and echo chambers.",
-        "A filter bubble forms automatically as platform algorithms—across search engines, TikTok, Instagram, or YouTube—filter and recommend posts based on your click history, watch time, and likes. As a result, differing viewpoints rarely appear on your screen.",
+        "A filter bubble forms automatically as platform algorithms (across search engines, TikTok, Instagram, or YouTube) filter and recommend posts based on your click history, watch time, and likes. As a result, differing viewpoints rarely appear on your screen.",
         "Meanwhile, an echo chamber forms socially when users surround themselves exclusively with like-minded accounts or groups, repeatedly reinforcing initial beliefs and blocking corrective facts. Together, these effects fuel confirmation bias and make people more likely to accept hoaxes that align with their own views.",
         "As academic thinkers, students can step outside echo chambers by intentionally following diverse verified sources, occasionally clearing search history or browsing in private mode during research, and applying three checks before sharing: Is it True, Useful, and Safe?"
       ],
@@ -474,17 +474,17 @@ export const ARTICLES_DATA = {
       ],
       "sources": [
         {
-          "title": "Digital Ethics Module — Critical & Responsible Social Media Use",
+          "title": "Digital Ethics Module: Critical & Responsible Social Media Use",
           "publisher": "Ministry of Communication and Digital Affairs (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-etis-bermedia-digital"
         },
         {
-          "title": "Digital Culture Module — Civic Literacy & Objectivity",
+          "title": "Digital Culture Module: Civic Literacy & Objectivity",
           "publisher": "Ministry of Communication and Digital Affairs (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-budaya-bermedia-digital"
         },
         {
-          "title": "Countering Disinformation — Global Information Literacy Resources",
+          "title": "Countering Disinformation: Global Information Literacy Resources",
           "publisher": "United Nations",
           "url": "https://www.un.org/en/countering-disinformation"
         }
@@ -499,16 +499,16 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-phishing-keamanan.svg",
       "imageAlt": "Minimalist illustration of a smartphone with a padlock shield blocking a phishing hook and suspicious envelope",
       "paragraphs": [
-        "Indonesia’s National Cyber and Crypto Agency (BSSN) notes that phishing remains one of the most frequent cyberattacks targeting individuals and institutions. In a phishing attack, perpetrators impersonate trusted parties—such as campus admins, banks, delivery couriers, or government offices—to steal passwords, PINs, card details, or OTP codes.",
+        "Indonesia’s National Cyber and Crypto Agency (BSSN) notes that phishing remains one of the most frequent cyberattacks targeting individuals and institutions. In a phishing attack, perpetrators impersonate trusted parties, such as campus admins, banks, delivery couriers, or government offices, to steal passwords, PINs, card details, or OTP codes.",
         "Beyond fake emails and look-alike domains (typosquatting), phishing scams in Indonesia heavily exploit malicious Android .apk files sent over messaging apps. Disguised as \"Wedding Invitations\", \"Delivery Receipts\", or \"Traffic Tickets\", installing these files lets malware intercept SMS messages including banking OTP codes.",
-        "Phishing attacks almost always pair with social engineering—psychological manipulation designed to trigger panic, fear of account suspension, or excitement over sudden prizes so victims act hastily without verifying.",
-        "The golden rule in the Digital Safety Module is never to share passwords, PINs, or OTP codes with anyone—even someone claiming to be an official representative. If you receive a suspicious message, close it and contact the organization independently through its official channel."
+        "Phishing attacks almost always pair with social engineering, a form of psychological manipulation designed to trigger panic, fear of account suspension, or excitement over sudden prizes so victims act hastily without verifying.",
+        "The golden rule in the Digital Safety Module is never to share passwords, PINs, or OTP codes with anyone, even someone claiming to be an official representative. If you receive a suspicious message, close it and contact the organization independently through its official channel."
       ],
       "checklistTitle": "Defense Steps Against Phishing Attacks",
       "checklist": [
         "Inspect website URLs letter by letter before typing your email or password.",
         "Never download or install .apk files sent by unknown contacts.",
-        "Keep passwords, PINs, and OTP codes strictly private—official staff never ask for them.",
+        "Keep passwords, PINs, and OTP codes strictly private because official staff never ask for them.",
         "Stay calm when facing urgent threats or sudden prize claims, then verify via official channels."
       ],
       "sources": [
@@ -567,8 +567,8 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-cyberbullying-kampus.svg",
       "imageAlt": "Editorial illustration of a supportive student community shielded from harsh online messages",
       "paragraphs": [
-        "According to UNICEF Indonesia, cyberbullying is repeated bullying carried out through digital technologies—across social media, messaging apps, gaming platforms, or mobile phones—intended to scare, anger, or humiliate the targeted person.",
-        "Forms of digital harm commonly encountered among students include body-shaming comments, spreading rumors via anonymous accounts, social exclusion in academic group chats, and doxing—publishing someone’s private details (such as phone numbers or home addresses) without consent to intimidate them.",
+        "According to UNICEF Indonesia, cyberbullying is repeated bullying carried out through digital technologies (across social media, messaging apps, gaming platforms, or mobile phones) intended to scare, anger, or humiliate the targeted person.",
+        "Forms of digital harm commonly encountered among students include body-shaming comments, spreading rumors via anonymous accounts, social exclusion in academic group chats, and doxing (publishing someone’s private details, such as phone numbers or home addresses, without consent to intimidate them).",
         "Digital rights defender SAFEnet also highlights rising cases of Online Gender-Based Violence (KBGO), including threats to leak non-consensual intimate content. Its psychological impact is severe because online attacks stay accessible 24 hours a day and spread rapidly when bystanders reshare them.",
         "Breaking the cycle of harassment requires collective courage: do not retaliate with insults, preserve all evidence via screenshots showing account URLs and timestamps, use platform block and report tools, and support targets in seeking campus counseling or official advocacy services."
       ],
@@ -601,7 +601,7 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-deepfake-ai.svg",
       "imageAlt": "Minimalist illustration of a smartphone screen displaying a synthetic face mask and audio waveform inspected under a magnifying glass",
       "paragraphs": [
-        "Deepfakes are fabricated videos, photos, or audio recordings created with Artificial Intelligence (deep learning) so they look and sound highly convincing—as if a real person actually spoke or performed those actions.",
+        "Deepfakes are fabricated videos, photos, or audio recordings created with Artificial Intelligence (deep learning) so they look and sound highly convincing, as if a real person actually spoke or performed those actions.",
         "BSSN and TurnBackHoax.id (MAFINDO) warn that deepfakes are increasingly exploited for financial scams and disinformation. Examples include fake videos of public figures appearing to endorse illegal investments or online gambling, as well as AI voice-cloning scams impersonating family members asking for urgent money transfers.",
         "Although AI keeps improving, deepfakes often leave subtle artifacts when inspected calmly: lip movements slightly out of sync with speech, stiff or infrequent blinking, blurred borders around the face and hairline when the head turns, and flat vocal intonation lacking natural breathing pauses.",
         "To guard against AI-driven scams, always perform cross-channel verification. For shocking clips of public figures, check their verified accounts or official press releases. If you receive an urgent call sounding like a relative requesting money, hang up and call back on their known number or ask a personal question only the two of you know."
@@ -640,9 +640,9 @@ export const ARTICLES_DATA = {
       "imageSrc": "assets/images/artikel-password-2fa.svg",
       "imageAlt": "Minimalist illustration of a digital padlock connected to a smartphone showing a shield and two-factor authentication key",
       "paragraphs": [
-        "Many student account takeovers begin with predictable passwords—such as birth dates, student IDs, or \"123456\"—combined with reusing the same password across sites. When one platform suffers a data breach, attackers automatically test those leaked email-password pairs on other services (credential stuffing).",
+        "Many student account takeovers begin with predictable passwords, such as birth dates, student IDs, or \"123456\", combined with reusing the same password across sites. When one platform suffers a data breach, attackers automatically test those leaked email-password pairs on other services (credential stuffing).",
         "BSSN and the Digital Safety Module recommend long, unique passwords for each account combining uppercase letters, lowercase letters, numbers, and symbols. An approach that is both stronger and easier to remember is a passphrase: 3–4 unrelated words combined with numbers and symbols, totaling at least 12 characters.",
-        "Even a strong password alone is no longer enough. Users are strongly advised to enable Two-Factor Authentication (2FA). With 2FA active, logging in requires a second proof of identity beyond the password—such as a 6-digit code refreshing every 30 seconds inside an authenticator app.",
+        "Even a strong password alone is no longer enough. Users are strongly advised to enable Two-Factor Authentication (2FA). With 2FA active, logging in requires a second proof of identity beyond the password, such as a 6-digit code refreshing every 30 seconds inside an authenticator app.",
         "Whenever available, authenticator apps (like Google Authenticator or Microsoft Authenticator) are significantly safer than SMS OTP codes because they resist SIM-swap hijacking and SMS-stealing malware. Remember to store backup recovery codes safely in case your phone is lost."
       ],
       "checklistTitle": "Gold Standard for Digital Account Security",
@@ -659,7 +659,7 @@ export const ARTICLES_DATA = {
           "url": "https://www.bssn.go.id"
         },
         {
-          "title": "Digital Safety Module — Account Security & 2FA",
+          "title": "Digital Safety Module: Account Security & 2FA",
           "publisher": "Ministry of Communication and Digital Affairs & Siberkreasi",
           "url": "https://literasidigital.id/buku/modul-aman-bermedia-digital"
         }
@@ -675,9 +675,9 @@ export const ARTICLES_DATA = {
       "imageAlt": "Minimalist illustration of a sensational news card with exclamation marks compared against a verified document under a magnifying glass",
       "paragraphs": [
         "In UNESCO’s media literacy handbook, information disorder is divided into three main categories based on factual accuracy and intent to cause harm: Misinformation, Disinformation, and Malinformation.",
-        "Misinformation is false information shared without malicious intent because the sender genuinely believes it is true—for example, forwarding an outdated exam schedule. By contrast, Disinformation is false information deliberately fabricated and spread to deceive, stir hatred, or gain unfair advantage.",
-        "Meanwhile, Malinformation is based on real facts but intentionally leaked or shared out of context without permission to harm someone’s reputation—such as maliciously exposing private personal records or past photos.",
-        "Alongside these three categories, internet users routinely encounter clickbait—sensational, exaggerated, or cliffhanger headlines (\"Number 4 Will Shock You!\") crafted solely to drive ad clicks. Reading articles thoroughly and relying on credible newsrooms keeps us free from clickbait and information disorder."
+        "Misinformation is false information shared without malicious intent because the sender genuinely believes it is true, for example forwarding an outdated exam schedule. By contrast, Disinformation is false information deliberately fabricated and spread to deceive, stir hatred, or gain unfair advantage.",
+        "Meanwhile, Malinformation is based on real facts but intentionally leaked or shared out of context without permission to harm someone’s reputation, such as maliciously exposing private personal records or past photos.",
+        "Alongside these three categories, internet users routinely encounter clickbait: sensational, exaggerated, or cliffhanger headlines (\"Number 4 Will Shock You!\") crafted solely to drive ad clicks. Reading articles thoroughly and relying on credible newsrooms keeps us free from clickbait and information disorder."
       ],
       "checklistTitle": "Quick Summary of Information Disorder Types",
       "checklist": [
@@ -688,12 +688,12 @@ export const ARTICLES_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Information Disorder & Media Literacy Guide",
+          "title": "Countering Disinformation: Information Disorder & Media Literacy Guide",
           "publisher": "United Nations",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Google Fact Check Explorer — Disinformation Verification Search",
+          "title": "Google Fact Check Explorer: Disinformation Verification Search",
           "publisher": "Google Fact Check Tools",
           "url": "https://toolbox.google.com/factcheck/explorer"
         },
@@ -715,7 +715,7 @@ export const ARTICLES_DATA = {
       "paragraphs": [
         "Because copying and pasting text, images, source code, or papers from the internet takes seconds, some students forget that nearly all digital creations are legally protected. In Indonesia, intellectual property protection for scientific, artistic, literary works, and computer programs is governed by Law No. 28 of 2014 on Copyright.",
         "Under Copyright Law administered by the Directorate General of Intellectual Property (DJKI), Ministry of Law RI, copyright arises automatically the moment a work is expressed in tangible form. It includes two pillars: Moral Rights (the creator’s permanent right to attribution and integrity of their work) and Economic Rights (the right to derive economic benefit from the work).",
-        "In higher education, using someone else’s writing, ideas, or data without crediting the source constitutes plagiarism—strictly prohibited under Ministerial Regulation (Permendikbudristek) No. 39 of 2021 on Academic Integrity in Producing Scientific Works (replacing Permendiknas No. 17 of 2010). Merely swapping a few synonyms without citing the original source still violates academic integrity.",
+        "In higher education, using someone else’s writing, ideas, or data without crediting the source constitutes plagiarism, which is strictly prohibited under Ministerial Regulation (Permendikbudristek) No. 39 of 2021 on Academic Integrity in Producing Scientific Works (replacing Permendiknas No. 17 of 2010). Merely swapping a few synonyms without citing the original source still violates academic integrity.",
         "The safe and ethical way to prepare papers, software projects, or digital content is to paraphrase genuinely in your own words with full citations (such as APA or IEEE styles), and use open-licensed assets like Creative Commons (CC) while respecting attribution requirements."
       ],
       "checklistTitle": "Academic Integrity & Digital Copyright Practices",
@@ -737,7 +737,7 @@ export const ARTICLES_DATA = {
           "url": "https://creativecommons.org/cc-licenses/"
         },
         {
-          "title": "Digital Ethics Module — Copyright & Anti-Plagiarism",
+          "title": "Digital Ethics Module: Copyright & Anti-Plagiarism",
           "publisher": "Ministry of Communication and Digital Affairs (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-etis-bermedia-digital"
         }

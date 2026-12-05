@@ -48,7 +48,7 @@ export const GLOSSARY_DATA = {
       "preventionTips": [
         "Periksa alamat URL domain secara teliti sebelum mengetikkan email, kata sandi, atau data perbankan.",
         "Jangan pernah mengunduh atau memasang file berekstensi .apk yang dikirim melalui chat dari nomor tak dikenal.",
-        "Rahasiakan kata sandi, PIN, dan kode OTP—pihak resmi bank maupun kampus tidak pernah memintanya.",
+        "Rahasiakan kata sandi, PIN, dan kode OTP karena pihak resmi bank maupun kampus tidak pernah memintanya.",
         "Aktifkan Autentikasi Dua Faktor (2FA) berbasis aplikasi autentikator untuk melindungi akun meski sandi bocor."
       ],
       "sources": [
@@ -125,7 +125,7 @@ export const GLOSSARY_DATA = {
       "category": "Algoritma & Media Sosial",
       "readMinutes": 4,
       "term": "Echo Chamber",
-      "definition": "Lingkungan informasi tertutup—baik di grup pesan maupun media sosial—di mana pendapat yang sama terus dipantulkan berulang kali sehingga sudut pandang atau fakta pembanding nyaris tidak terdengar.",
+      "definition": "Lingkungan informasi tertutup (baik di grup pesan maupun media sosial) di mana pendapat yang sama terus dipantulkan berulang kali sehingga sudut pandang atau fakta pembanding nyaris tidak terdengar.",
       "overview": [
         "Echo chamber (ruang gema) terjadi ketika seseorang hanya mengikuti akun, komunitas, atau kanal berita yang sejalan dengan keyakinannya sendiri. Setiap kali opini yang sama diulang banyak orang di lingkungan itu, keyakinan tersebut terasa seolah kebenaran mutlak.",
         "Fenomena ini sering diperkuat oleh algoritma rekomendasi (filter bubble) dan bias konfirmasi (confirmation bias), sehingga pengguna semakin sulit menerima koreksi fakta dan rentan percaya pada hoaks yang sesuai selera kelompoknya."
@@ -160,12 +160,12 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Panduan Literasi Informasi Global",
+          "title": "Countering Disinformation: Panduan Literasi Informasi Global",
           "publisher": "Perserikatan Bangsa-Bangsa (United Nations)",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Modul Etis Bermedia Digital — Kritis di Ruang Media Sosial",
+          "title": "Modul Etis Bermedia Digital: Kritis di Ruang Media Sosial",
           "publisher": "Kementerian Komunikasi dan Digital (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-etis-bermedia-digital"
         }
@@ -178,7 +178,7 @@ export const GLOSSARY_DATA = {
       "term": "Clickbait",
       "definition": "Judul, gambar pratinjau (thumbnail), atau kalimat pengantar yang sengaja dibuat sensasional, berlebihan, atau menggantung semata-mata untuk memancing klik pengguna demi trafik iklan.",
       "overview": [
-        "Clickbait memanfaatkan \"curiosity gap\" (celah rasa penasaran)—yakni memberikan informasi yang sengaja dipotong tepat sebelum inti cerita agar pembaca terdorong mengeklik tautan.",
+        "Clickbait memanfaatkan \"curiosity gap\" (celah rasa penasaran), yakni memberikan informasi yang sengaja dipotong tepat sebelum inti cerita agar pembaca terdorong mengeklik tautan.",
         "Meskipun tidak semua artikel clickbait berisi kebohongan total, judul yang menyesatkan sangat berbahaya karena banyak pengguna media sosial hanya membaca judul lalu langsung membagikan ulang sehingga memicu salah paham massal."
       ],
       "variantsTitle": "Pola Clickbait",
@@ -211,12 +211,12 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Panduan Literasi Media & Informasi",
+          "title": "Countering Disinformation: Panduan Literasi Media & Informasi",
           "publisher": "Perserikatan Bangsa-Bangsa (United Nations)",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Masyarakat Antifitnah Indonesia — Literasi Judul & Cek Fakta",
+          "title": "Masyarakat Antifitnah Indonesia: Literasi Judul & Cek Fakta",
           "publisher": "MAFINDO",
           "url": "https://mafindo.or.id"
         }
@@ -244,7 +244,7 @@ export const GLOSSARY_DATA = {
         },
         {
           "name": "Voice Cloning (Kloning Suara AI)",
-          "description": "Meniru warna suara dan gaya bicara seseorang—seperti orang tua atau dosen—dari rekaman singkat untuk melakukan penipuan transfer uang darurat lewat telepon."
+          "description": "Meniru warna suara dan gaya bicara seseorang, seperti orang tua atau dosen, dari rekaman singkat untuk melakukan penipuan transfer uang darurat lewat telepon."
         }
       ],
       "sampleExample": "Video singkat wajah seorang tokoh publik yang seolah mempromosikan tautan investasi cepat kaya, padahal gerak bibirnya kurang sinkron dan audionya hasil rekayasa AI.",
@@ -256,7 +256,7 @@ export const GLOSSARY_DATA = {
       ],
       "preventionTips": [
         "Amati tanda visual janggal: gerak bibir kurang selaras, kedipan mata kaku, pencahayaan wajah tidak rata, dan tepian wajah buram saat menoleh.",
-        "Dengarkan intonasi suara—audio AI sering terdengar terlalu datar tanpa jeda napas alami.",
+        "Dengarkan intonasi suara dengan saksama karena audio AI sering terdengar terlalu datar tanpa jeda napas alami.",
         "Verifikasi klaim video mengejutkan dari tokoh publik melalui akun terverifikasi, TurnBackHoax.id, atau Google Fact Check Explorer.",
         "Jika ada telepon kerabat mendesak minta transfer uang, tutup telepon dulu lalu hubungi balik nomor aslinya atau tanyakan hal rahasia keluarga."
       ],
@@ -369,7 +369,7 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Modul Aman Bermedia Digital — Jejak Digital & Privasi",
+          "title": "Modul Aman Bermedia Digital: Jejak Digital & Privasi",
           "publisher": "Kementerian Komunikasi dan Digital & Siberkreasi",
           "url": "https://literasidigital.id/buku/modul-aman-bermedia-digital"
         },
@@ -385,7 +385,7 @@ export const GLOSSARY_DATA = {
       "category": "Keamanan Akun",
       "readMinutes": 4,
       "term": "2FA (Autentikasi Dua Faktor)",
-      "definition": "Lapisan keamanan ganda yang mewajibkan dua jenis bukti identitas berbeda saat masuk ke akun—biasanya gabungan kata sandi (sesuatu yang kamu tahu) dan kode verifikasi dari perangkat milikmu (sesuatu yang kamu miliki).",
+      "definition": "Lapisan keamanan ganda yang mewajibkan dua jenis bukti identitas berbeda saat masuk ke akun, biasanya gabungan kata sandi (sesuatu yang kamu tahu) dan kode verifikasi dari perangkat milikmu (sesuatu yang kamu miliki).",
       "overview": [
         "Mengandalkan kata sandi saja tidak lagi cukup karena kebocoran data situs pihak ketiga atau serangan phishing dapat membuat sandi jatuh ke tangan peretas.",
         "Dengan mengaktifkan 2FA (Two-Factor Authentication), akun tetap terkunci rapat meskipun kata sandi utama sudah diketahui orang lain, sebab penyerang tidak memiliki bukti verifikasi kedua yang hanya ada di perangkat pemilik akun."
@@ -449,7 +449,7 @@ export const GLOSSARY_DATA = {
       "variants": [
         {
           "name": "Misinformasi (Salah, Tanpa Niat Jahat)",
-          "description": "Informasi yang tidak benar, tetapi dibagikan oleh orang yang mengira kabar itu benar—misalnya meneruskan kabar bencana lama atau jadwal ujian yang keliru karena belum mengecek ulang."
+          "description": "Informasi yang tidak benar, tetapi dibagikan oleh orang yang mengira kabar itu benar, misalnya meneruskan kabar bencana lama atau jadwal ujian yang keliru karena belum mengecek ulang."
         },
         {
           "name": "Disinformasi (Palsu, Sengaja Menyesatkan)",
@@ -475,12 +475,12 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Panduan Gangguan Informasi & Literasi Media",
+          "title": "Countering Disinformation: Panduan Gangguan Informasi & Literasi Media",
           "publisher": "Perserikatan Bangsa-Bangsa (United Nations)",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Google Fact Check Explorer — Pencarian Cek Fakta Global & Indonesia",
+          "title": "Google Fact Check Explorer: Pencarian Cek Fakta Global & Indonesia",
           "publisher": "Google Fact Check Tools",
           "url": "https://toolbox.google.com/factcheck/explorer"
         },
@@ -498,14 +498,14 @@ export const GLOSSARY_DATA = {
       "term": "Social Engineering",
       "definition": "Teknik manipulasi psikologis untuk memengaruhi dan memperdaya korban agar secara sukarela membocorkan informasi rahasia, mentransfer uang, atau melakukan tindakan yang membahayakan keamanan sistem.",
       "overview": [
-        "Berbeda dengan peretasan yang menembus celah kode program, social engineering (rekayasa sosial) meretas sisi psikologis manusia—memanfaatkan rasa takut, panik, empati, kepatuhan pada otoritas, hingga ketamakan akan hadiah instan.",
+        "Berbeda dengan peretasan yang menembus celah kode program, social engineering (rekayasa sosial) meretas sisi psikologis manusia dengan memanfaatkan rasa takut, panik, empati, kepatuhan pada otoritas, hingga ketamakan akan hadiah instan.",
         "BSSN menegaskan bahwa sebagian besar insiden penipuan rekening, pembajakan WhatsApp, dan pencurian akun mahasiswa berawal dari taktik rekayasa sosial yang membuat korban tidak sempat berpikir jernih."
       ],
       "variantsTitle": "Teknik Utama Social Engineering",
       "variants": [
         {
           "name": "Pretexting (Skenario Palsu Terencana)",
-          "description": "Pelaku membangun cerita meyakinkan—seperti mengaku petugas akademik, kurir, atau aparat—lalu meminta verifikasi data korban untuk \"menyelesaikan masalah mendesak\"."
+          "description": "Pelaku membangun cerita meyakinkan, seperti mengaku petugas akademik, kurir, atau aparat, lalu meminta verifikasi data korban untuk \"menyelesaikan masalah mendesak\"."
         },
         {
           "name": "Baiting (Umpan Menarik)",
@@ -524,12 +524,12 @@ export const GLOSSARY_DATA = {
       "realCasesTitle": "Skenario di Sekitar Kita",
       "realCases": [
         "Penipu membajak satu akun WhatsApp mahasiswa lalu mengirim pesan ke seluruh kontak dengan nada darurat (\"pinjam uang sebentar, ATM saya terblokir\") memanfaatkan rasa percaya antar teman.",
-        "Panggilan telepon mengaku \"petugas bank pusat\" yang menyebut ada transaksi mencurigakan jutaan rupiah dan meminta korban membacakan kode OTP \"pembatalan transaksi\"—padahal kode itu dipakai menguras saldo.",
+        "Panggilan telepon mengaku \"petugas bank pusat\" yang menyebut ada transaksi mencurigakan jutaan rupiah dan meminta korban membacakan kode OTP \"pembatalan transaksi\", padahal kode itu dipakai menguras saldo.",
         "Situs unduhan software desain/kuliah bajakan gratis (baiting) yang ternyata disisipi pencuri data (infostealer) untuk mengambil seluruh sandi yang tersimpan di browser."
       ],
       "preventionTips": [
         "Kenali pemicu emosi: setiap kali pesan atau telepon memaksamu bertindak terburu-buru, justru berhentilah sejenak.",
-        "Lakukan verifikasi lintas kanal—tutup panggilan mencurigakan lalu hubungi langsung nomor resmi instansi atau telepon balik temanmu.",
+        "Lakukan verifikasi lintas kanal dengan menutup panggilan mencurigakan, lalu hubungi langsung nomor resmi instansi atau telepon balik temanmu.",
         "Jangan pernah membagikan kata sandi, PIN, atau kode OTP kepada siapa pun dengan alasan apa pun.",
         "Hindari mengunduh perangkat lunak bajakan atau mencolokkan flashdisk asing tak dikenal ke laptop."
       ],
@@ -593,14 +593,14 @@ export const GLOSSARY_DATA = {
       "sampleExample": "Someone sends a look-alike campus login link or a malicious \"Official_Invitation.apk\" file on WhatsApp to steal email passwords and intercept SMS OTP codes.",
       "realCasesTitle": "Real-World Phishing Examples",
       "realCases": [
-        "Malicious .apk files disguised as \"Digital Wedding Invitations\" or \"Courier Delivery Photos\" circulated via WhatsApp—repeatedly flagged by BSSN for draining bank accounts via stolen SMS OTPs.",
+        "Malicious .apk files disguised as \"Digital Wedding Invitations\" or \"Courier Delivery Photos\" circulated via WhatsApp, which have been repeatedly flagged by BSSN for draining bank accounts via stolen SMS OTPs.",
         "Broadcast messages linking to fake \"Interbank Transfer Fee Update\" pages tricking customers into typing ATM card numbers, PINs, and OTP codes.",
         "Spoofed campus IT emails threatening to delete a student’s academic account within 24 hours unless they sign in via a look-alike URL."
       ],
       "preventionTips": [
         "Inspect the exact domain URL carefully before typing your email, password, or banking details.",
         "Never download or install .apk files sent through messaging apps by unknown contacts.",
-        "Keep passwords, PINs, and OTP codes strictly secret—legitimate banks and campus offices never ask for them.",
+        "Keep passwords, PINs, and OTP codes strictly secret because legitimate banks and campus offices never ask for them.",
         "Enable authenticator-app Two-Factor Authentication (2FA) so accounts stay protected even if a password leaks."
       ],
       "sources": [
@@ -628,7 +628,7 @@ export const GLOSSARY_DATA = {
       "term": "Doxing",
       "definition": "Searching for, compiling, and publicly releasing someone’s private personal information without consent to intimidate, humiliate, or endanger them.",
       "overview": [
-        "The term doxing originates from \"dropping docs\". On modern social media, perpetrators often stitch together scattered public clues (OSINT)—such as old photos, location tags, or leaked databases—to expose a target’s real-world identity.",
+        "The term doxing originates from \"dropping docs\". On modern social media, perpetrators often stitch together scattered public clues (OSINT), such as old photos, location tags, or leaked databases, to expose a target’s real-world identity.",
         "In Indonesia, unlawfully disclosing another person’s personal data violates Law No. 27 of 2022 on Personal Data Protection (UU PDP) and can trigger physical safety risks as well as severe psychological distress."
       ],
       "variantsTitle": "Common Forms of Doxing",
@@ -677,7 +677,7 @@ export const GLOSSARY_DATA = {
       "category": "Algorithms & Social Media",
       "readMinutes": 4,
       "term": "Echo Chamber",
-      "definition": "A closed information environment—on social media or group chats—where matching opinions are repeated continuously so opposing viewpoints or corrective facts are rarely heard.",
+      "definition": "A closed information environment (on social media or group chats) where matching opinions are repeated continuously so opposing viewpoints or corrective facts are rarely heard.",
       "overview": [
         "An echo chamber forms when users follow only accounts, communities, or outlets that mirror their existing views. When the exact same claim bounces back from everyone around you, it begins to feel like unquestionable fact.",
         "This dynamic is reinforced by algorithmic curation (filter bubbles) and confirmation bias, making it harder to accept factual corrections and easier to fall for hoaxes that flatter group beliefs."
@@ -712,12 +712,12 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Global Information Literacy Resources",
+          "title": "Countering Disinformation: Global Information Literacy Resources",
           "publisher": "United Nations",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Digital Ethics Module — Critical & Responsible Social Media Use",
+          "title": "Digital Ethics Module: Critical & Responsible Social Media Use",
           "publisher": "Ministry of Communication and Digital Affairs (LiterasiDigital.id)",
           "url": "https://literasidigital.id/buku/modul-etis-bermedia-digital"
         }
@@ -730,7 +730,7 @@ export const GLOSSARY_DATA = {
       "term": "Clickbait",
       "definition": "Sensational, exaggerated, or cliffhanger headlines, thumbnails, or teasers crafted solely to bait clicks for ad traffic even when the actual content falls short.",
       "overview": [
-        "Clickbait exploits the \"curiosity gap\"—deliberately withholding the key takeaway right before the punchline so readers feel compelled to click.",
+        "Clickbait exploits the \"curiosity gap\", deliberately withholding the key takeaway right before the punchline so readers feel compelled to click.",
         "Even when a clickbait post is not completely fabricated, misleading headlines cause real harm because many users read only the headline and reshare it immediately, fueling widespread confusion."
       ],
       "variantsTitle": "Common Clickbait Patterns",
@@ -763,12 +763,12 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Media & Information Literacy Guide",
+          "title": "Countering Disinformation: Media & Information Literacy Guide",
           "publisher": "United Nations",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Indonesian Anti-Slander Society — Headline Literacy & Fact-Checking",
+          "title": "Indonesian Anti-Slander Society: Headline Literacy & Fact-Checking",
           "publisher": "MAFINDO",
           "url": "https://mafindo.or.id"
         }
@@ -792,7 +792,7 @@ export const GLOSSARY_DATA = {
         },
         {
           "name": "Lip-Sync Manipulation",
-          "description": "Altering a speaker’s mouth movements in real interview footage to match fabricated audio—such as endorsing illegal investments."
+          "description": "Altering a speaker’s mouth movements in real interview footage to match fabricated audio, such as endorsing illegal investments."
         },
         {
           "name": "AI Voice Cloning",
@@ -890,7 +890,7 @@ export const GLOSSARY_DATA = {
       "category": "Privacy & Reputation",
       "readMinutes": 4,
       "term": "Digital Footprint",
-      "definition": "The trail of data, interactions, and activity left behind whenever someone uses the internet—both intentionally shared and automatically recorded by systems.",
+      "definition": "The trail of data, interactions, and activity left behind whenever someone uses the internet, both intentionally shared and automatically recorded by systems.",
       "overview": [
         "Nearly everything left online can become permanent or extremely hard to erase because content can be copied, indexed by search engines, or screenshotted by others.",
         "For university students, curating a healthy digital footprint protects personal safety and builds a credible professional reputation when applying for scholarships, internships, or jobs."
@@ -903,7 +903,7 @@ export const GLOSSARY_DATA = {
         },
         {
           "name": "Passive Digital Footprint",
-          "description": "Information collected automatically in the background—such as IP addresses, browser cookies, search logs, GPS locations, and watch-time analytics."
+          "description": "Information collected automatically in the background, such as IP addresses, browser cookies, search logs, GPS locations, and watch-time analytics."
         }
       ],
       "sampleExample": "Harsh comments posted on a public forum years earlier still surface in search results when a student applies for an internship or job.",
@@ -921,7 +921,7 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Digital Safety Module — Digital Footprints & Privacy",
+          "title": "Digital Safety Module: Digital Footprints & Privacy",
           "publisher": "Ministry of Communication and Digital Affairs & Siberkreasi",
           "url": "https://literasidigital.id/buku/modul-aman-bermedia-digital"
         },
@@ -937,7 +937,7 @@ export const GLOSSARY_DATA = {
       "category": "Account Security",
       "readMinutes": 4,
       "term": "2FA (Two-Factor Authentication)",
-      "definition": "A dual-layer security check requiring two distinct proofs of identity to sign in—typically your password (something you know) plus a verification code from your device (something you have).",
+      "definition": "A dual-layer security check requiring two distinct proofs of identity to sign in, typically your password (something you know) plus a verification code from your device (something you have).",
       "overview": [
         "Relying on passwords alone is no longer enough because third-party data breaches and phishing attacks frequently expose user passwords.",
         "With Two-Factor Authentication (2FA) enabled, an account remains locked even if someone steals your password, because attackers do not hold the second verification factor on your personal device."
@@ -966,7 +966,7 @@ export const GLOSSARY_DATA = {
       "realCases": [
         "Google and CISA security studies confirm that enabling 2FA blocks the vast majority of automated credential-stuffing account takeovers.",
         "Student WhatsApp and Instagram hijackings frequently succeed because Two-Step Verification PINs were never turned on.",
-        "SIM-swap fraud—where attackers port a victim’s number onto a new SIM card—demonstrates why BSSN recommends authenticator apps over plain SMS OTPs."
+        "SIM-swap fraud (where attackers port a victim’s number onto a new SIM card) demonstrates why BSSN recommends authenticator apps over plain SMS OTPs."
       ],
       "preventionTips": [
         "Turn on 2FA for every critical account: primary email, campus portal, WhatsApp, social media, and banking.",
@@ -1001,7 +1001,7 @@ export const GLOSSARY_DATA = {
       "variants": [
         {
           "name": "Misinformation (False, No Malicious Intent)",
-          "description": "Inaccurate claims shared by someone who genuinely believes them—such as forwarding an outdated exam schedule or old disaster clip without checking first."
+          "description": "Inaccurate claims shared by someone who genuinely believes them, such as forwarding an outdated exam schedule or old disaster clip without checking first."
         },
         {
           "name": "Disinformation (False, Deliberately Misleading)",
@@ -1027,12 +1027,12 @@ export const GLOSSARY_DATA = {
       ],
       "sources": [
         {
-          "title": "Countering Disinformation — Information Disorder & Media Literacy Guide",
+          "title": "Countering Disinformation: Information Disorder & Media Literacy Guide",
           "publisher": "United Nations",
           "url": "https://www.un.org/en/countering-disinformation"
         },
         {
-          "title": "Google Fact Check Explorer — Global & Indonesian Fact-Check Search",
+          "title": "Google Fact Check Explorer: Global & Indonesian Fact-Check Search",
           "publisher": "Google Fact Check Tools",
           "url": "https://toolbox.google.com/factcheck/explorer"
         },
@@ -1050,14 +1050,14 @@ export const GLOSSARY_DATA = {
       "term": "Social Engineering",
       "definition": "Psychological manipulation tactics used to deceive people into willingly revealing confidential information, transferring funds, or taking actions that compromise security.",
       "overview": [
-        "Rather than hacking software vulnerabilities, social engineering hacks human psychology—exploiting fear, urgency, empathy, deference to authority, or excitement over instant rewards.",
+        "Rather than hacking software vulnerabilities, social engineering hacks human psychology by exploiting fear, urgency, empathy, deference to authority, or excitement over instant rewards.",
         "BSSN highlights that most bank fraud cases, WhatsApp account hijackings, and student credential thefts start with social engineering tactics designed to stop victims from thinking calmly."
       ],
       "variantsTitle": "Core Social Engineering Techniques",
       "variants": [
         {
           "name": "Pretexting (Fabricated Scenario)",
-          "description": "Building a believable backstory—such as posing as an academic officer, courier, or law-enforcement agent—to request sensitive data to \"fix an urgent issue\"."
+          "description": "Building a believable backstory, such as posing as an academic officer, courier, or law-enforcement agent, to request sensitive data to \"fix an urgent issue\"."
         },
         {
           "name": "Baiting (Enticing Lure)",
@@ -1076,12 +1076,12 @@ export const GLOSSARY_DATA = {
       "realCasesTitle": "Real-World Social Engineering Scenarios",
       "realCases": [
         "Scammers hijacking one student’s WhatsApp account and messaging all contacts with an urgent plea (\"borrow money briefly, my ATM is blocked\") exploiting peer trust.",
-        "Callers pretending to be \"central bank officers\" claiming fraudulent charges occurred and asking victims to read an OTP code to \"cancel\" the transaction—which actually drains the account.",
+        "Callers pretending to be \"central bank officers\" claiming fraudulent charges occurred and asking victims to read an OTP code to \"cancel\" the transaction, when that code actually drains the account.",
         "Free pirated design/coursework software websites (baiting) bundled with infostealer malware that silently extracts every saved browser password."
       ],
       "preventionTips": [
         "Spot emotional triggers: whenever a call or message pushes you to rush, treat that urgency as a red flag and pause.",
-        "Verify across another channel—hang up and call the organization’s official number or ring your friend back directly.",
+        "Verify across another channel: hang up and call the organization’s official number or ring your friend back directly.",
         "Never share passwords, PINs, or OTP codes with anyone under any pretext.",
         "Avoid downloading pirated software or plugging unknown USB drives into your laptop."
       ],

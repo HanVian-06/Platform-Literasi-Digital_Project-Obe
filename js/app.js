@@ -7,6 +7,7 @@ import { ETHICS_DATA } from './data/etika.js';
 import { ARTICLES_DATA } from './data/artikel.js';
 import { GLOSSARY_DATA } from './data/istilah.js';
 import { QUIZ_DATA } from './data/kuis.js';
+import { INLINE_ILLUSTRATIONS } from './data/ilustrasi.js';
 
 (function () {
   'use strict';
@@ -374,8 +375,29 @@ import { QUIZ_DATA } from './data/kuis.js';
   /* --------------------------------------------------------------------------
      Helper Bingkai Ilustrasi (IllustratedFrame)
      -------------------------------------------------------------------------- */
+  var inlineSvgInstanceCounter = 0;
+
+  function renderInlineIllustrationSvg(rawSrc, altText, extraClass) {
+    var template = INLINE_ILLUSTRATIONS && INLINE_ILLUSTRATIONS[rawSrc];
+    if (!template) return '';
+    inlineSvgInstanceCounter += 1;
+    var prefix = 'ill' + inlineSvgInstanceCounter + '-';
+    var uniqueSvg = template
+      .replace(/\bid="([^"]+)"/g, 'id="' + prefix + '$1"')
+      .replace(/url\(#([^)]+)\)/g, 'url(#' + prefix + '$1)');
+    var cls = 'illustrated-svg' + (extraClass ? ' ' + extraClass : '');
+    var a11yAttr = altText
+      ? ' role="img" aria-label="' + escapeHtml(altText) + '"'
+      : ' aria-hidden="true"';
+    return uniqueSvg.replace(
+      '<svg ',
+      '<svg class="' + escapeHtml(cls) + '"' + a11yAttr + ' '
+    );
+  }
+
   function renderIllustratedFrameHtml(opts) {
-    var src = escapeHtml(opts.src || '');
+    var rawSrc = opts.src || '';
+    var src = escapeHtml(rawSrc);
     var darkSrc = opts.darkSrc ? escapeHtml(opts.darkSrc) : '';
     var alt = escapeHtml(opts.alt || '');
     var frameClass = opts.frameClass || '';
@@ -383,6 +405,19 @@ import { QUIZ_DATA } from './data/kuis.js';
     var loadingAttr = opts.eager
       ? 'loading="eager" fetchpriority="high"'
       : 'loading="lazy"';
+
+    var inlineSvg = renderInlineIllustrationSvg(rawSrc, opts.alt || '', imgClass);
+    if (inlineSvg) {
+      var heroModifier = darkSrc ? 'is-hero-frame ' : '';
+      return (
+        '<div class="illustrated-frame is-adaptive-svg ' +
+        heroModifier +
+        frameClass +
+        '">' +
+        inlineSvg +
+        '</div>'
+      );
+    }
 
     if (darkSrc) {
       return (
@@ -3891,6 +3926,18 @@ import { QUIZ_DATA } from './data/kuis.js';
         }
       }
     );
+
+    var onboardingFrame = document.getElementById('onboarding-visual-frame');
+    if (onboardingFrame) {
+      var onboardingSvg = renderInlineIllustrationSvg(
+        'assets/images/hero-literasi-light.svg',
+        '',
+        'hero-art-img'
+      );
+      if (onboardingSvg) {
+        onboardingFrame.innerHTML = onboardingSvg;
+      }
+    }
 
     bindEvents();
     renderCurrentPage(false);

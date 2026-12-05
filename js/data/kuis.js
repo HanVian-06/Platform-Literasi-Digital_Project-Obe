@@ -1001,7 +1001,7 @@ export const QUIZ_DATA = {
       "sourceId": "istilah-2fa",
       "sourceLabel": "Kamus Istilah · 2FA",
       "topic": "Istilah 2FA",
-      "question": "Lapisan keamanan tambahan yang mewajibkan dua bukti identitas saat masuk ke akun—seperti kata sandi ditambah kode 6 digit dari aplikasi autentikator—disebut...",
+      "question": "Lapisan keamanan tambahan yang mewajibkan dua bukti identitas saat masuk ke akun, seperti kata sandi ditambah kode 6 digit dari aplikasi autentikator, disebut...",
       "options": [
         {
           "id": "a",
@@ -1059,7 +1059,7 @@ export const QUIZ_DATA = {
       "sourceId": "istilah-social-engineering",
       "sourceLabel": "Kamus Istilah · Social Engineering",
       "topic": "Istilah Social Engineering",
-      "question": "Teknik manipulasi psikologis—seperti berpura-pura panik mengaku petugas akademik agar korban segera membocorkan kode verifikasi—dikenal dengan istilah...",
+      "question": "Teknik manipulasi psikologis, seperti berpura-pura panik mengaku petugas akademik agar korban segera membocorkan kode verifikasi, dikenal dengan istilah...",
       "options": [
         {
           "id": "a",
@@ -1332,7 +1332,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "benar",
-      "explanation": "Benar. Menurut klasifikasi UNESCO, malinformasi berbasis fakta nyata yang dipelintir atau dibocorkan dengan niat jahat—misalnya menyebarkan data privat untuk menjatuhkan reputasi seseorang."
+      "explanation": "Benar. Menurut klasifikasi UNESCO, malinformasi berbasis fakta nyata yang dipelintir atau dibocorkan dengan niat jahat, misalnya menyebarkan data privat untuk menjatuhkan reputasi seseorang."
     },
     {
       "id": "q-art10-4",
@@ -1814,7 +1814,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "a",
-      "explanation": "Karena informasinya keliru namun disebarkan tanpa niat jahat atau menipu, kasus tersebut masuk kategori Misinformasi—tetap perlu diluruskan dengan sopan agar tidak membahayakan."
+      "explanation": "Karena informasinya keliru namun disebarkan tanpa niat jahat atau menipu, kasus tersebut masuk kategori Misinformasi. Meski begitu, kabar tersebut tetap perlu diluruskan dengan sopan agar tidak membahayakan."
     },
     {
       "id": "q-term-misinfo-disinfo-3",
@@ -2372,7 +2372,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "a",
-      "explanation": "Setiap pengguna internet berkewajiban menghormati privasi, nama baik, dan kenyamanan orang lain—termasuk meminta izin sebelum mengunggah foto bersama teman."
+      "explanation": "Setiap pengguna internet berkewajiban menghormati privasi, nama baik, dan kenyamanan orang lain, termasuk meminta izin sebelum mengunggah foto bersama teman."
     },
     {
       "id": "q-eth-kewajiban3-1",
@@ -2777,7 +2777,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "a",
-      "explanation": "Active footprints come from content you deliberately post or send, whereas passive footprints are automatically logged by systems and sites—such as IP addresses, cookies, and location logs."
+      "explanation": "Active footprints come from content you deliberately post or send, whereas passive footprints are automatically logged by systems and sites, such as IP addresses, cookies, and location logs."
     },
     {
       "id": "q-art05-3",
@@ -2935,7 +2935,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "a",
-      "explanation": "AI voice cloning can mimic a relative’s voice from brief audio clips. Cross-channel verification—calling their known number or asking a family-only question—is the best defense."
+      "explanation": "AI voice cloning can mimic a relative’s voice from brief audio clips. Cross-channel verification (calling their known number or asking a family-only question) is the best defense."
     },
     {
       "id": "q-art07-3",
@@ -3405,7 +3405,7 @@ export const QUIZ_DATA = {
       "sourceId": "istilah-2fa",
       "sourceLabel": "Glossary · 2FA",
       "topic": "Term: 2FA",
-      "question": "An extra security layer requiring two proofs of identity to sign in—such as a password plus a 6-digit code from an authenticator app—is called...",
+      "question": "An extra security layer requiring two proofs of identity to sign in, such as a password plus a 6-digit code from an authenticator app, is called...",
       "options": [
         {
           "id": "a",
@@ -3463,7 +3463,7 @@ export const QUIZ_DATA = {
       "sourceId": "istilah-social-engineering",
       "sourceLabel": "Glossary · Social Engineering",
       "topic": "Term: Social Engineering",
-      "question": "Psychological manipulation—such as posing as a panicked academic officer so a victim hastily hands over a verification code—is known as...",
+      "question": "Psychological manipulation, such as posing as a panicked academic officer so a victim hastily hands over a verification code, is known as...",
       "options": [
         {
           "id": "a",
@@ -3736,7 +3736,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "benar",
-      "explanation": "True. Under UNESCO’s framework, malinformation weaponizes real facts—such as leaking private records without consent—with malicious intent to harm."
+      "explanation": "True. Under UNESCO’s framework, malinformation weaponizes real facts (such as leaking private records without consent) with malicious intent to harm."
     },
     {
       "id": "q-art10-4",
@@ -3932,7 +3932,7 @@ export const QUIZ_DATA = {
       "sourceId": "istilah-clickbait",
       "sourceLabel": "Glossary · Clickbait",
       "topic": "Curiosity Gap",
-      "question": "What psychological trigger do clickbait headlines exploit when they withhold the punchline (\"Here Is the Real Reason—Number 4 Will Shock You!\")?",
+      "question": "What psychological trigger do clickbait headlines exploit when they withhold the punchline (\"Here Is the Real Reason, Number 4 Will Shock You!\")?",
       "options": [
         {
           "id": "a",
@@ -4218,7 +4218,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "a",
-      "explanation": "Because the claim is false yet shared without malicious intent to deceive, it is classified as Misinformation—and should still be politely corrected."
+      "explanation": "Because the claim is false yet shared without malicious intent to deceive, it is classified as Misinformation, and should still be politely corrected."
     },
     {
       "id": "q-term-misinfo-disinfo-3",
@@ -4776,7 +4776,7 @@ export const QUIZ_DATA = {
         }
       ],
       "correctOptionId": "a",
-      "explanation": "Every internet user has a duty to respect others’ privacy, reputation, and well-being—including asking consent before sharing group photos."
+      "explanation": "Every internet user has a duty to respect others’ privacy, reputation, and well-being, including asking consent before sharing group photos."
     },
     {
       "id": "q-eth-kewajiban3-1",

@@ -1,9 +1,9 @@
 /* Kamus Terjemahan Antarmuka (Bahasa Indonesia & Bahasa Inggris — ES Module) */
 export const UI_TRANSLATIONS = {
   id: {
-    appTitle: 'NETRA — Nalar Etis & Literasi Ruang Maya',
+    appTitle: 'NETRA: Nalar Etis & Literasi Ruang Maya',
     brandShort: 'NETRA',
-    brandAriaLabel: 'NETRA — Kembali ke Beranda',
+    brandAriaLabel: 'NETRA, Kembali ke Beranda',
     nav: {
       home: 'Beranda',
       articles: 'Artikel',
@@ -60,11 +60,11 @@ export const UI_TRANSLATIONS = {
     home: {
       heroTitle: 'Melihat Jernih di Ruang Digital',
       heroDescription:
-        'Nalar Etis & Literasi Ruang Maya — ruang belajar ringkas bagi mahasiswa dan masyarakat untuk memeriksa kebenaran kabar, menjaga keamanan akun, mempraktikkan etika Pancasila, serta menguji ketelitian lewat kuis berperingkat.',
+        'Nalar Etis & Literasi Ruang Maya adalah ruang belajar ringkas bagi mahasiswa dan masyarakat untuk memeriksa kebenaran kabar, menjaga keamanan akun, mempraktikkan etika Pancasila, serta menguji ketelitian lewat kuis berperingkat.',
       aboutEyebrow: 'Tentang NETRA',
       aboutHeading: 'Kejernihan Pandang di Tengah Riuh Internet',
       aboutParagraphs: [
-        '"Netra" berarti mata atau kejernihan pandang, sekaligus merujuk pada "Net" sebagai ruang internet. Setiap hari kita menerima puluhan pesan berantai, potongan video viral, hingga tautan mencurigakan di grup kelas dan media sosial. Tanpa kebiasaan memeriksa sumber, siapa pun—baik mahasiswa maupun masyarakat umum—mudah terkecoh hoaks, jebakan phishing, kebocoran data pribadi, atau ikut terseret perundungan daring.',
+        '"Netra" berarti mata atau kejernihan pandang, sekaligus merujuk pada "Net" sebagai ruang internet. Setiap hari kita menerima puluhan pesan berantai, potongan video viral, hingga tautan mencurigakan di grup kelas dan media sosial. Tanpa kebiasaan memeriksa sumber, siapa pun (baik mahasiswa maupun masyarakat umum) mudah terkecoh hoaks, jebakan phishing, kebocoran data pribadi, atau ikut terseret perundungan daring.',
         'NETRA (Nalar Etis & Literasi Ruang Maya) hadir sebagai ruang belajar mandiri yang ringkas dan bersumber dari rujukan resmi supaya nyaman dibaca lewat HP maupun laptop. Di sini kamu bisa membaca 10 artikel panduan anti-hoaks dan keamanan akun, menelusuri 10 kamus istilah digital lengkap dengan ragam modus dan kasus nyatanya, serta mempelajari penerapan lima sila Pancasila beserta hak dan kewajiban warga negara di internet.',
         'Setelah memahami materinya, kamu dapat langsung melatih ketelitian lewat kuis acak 10, 15, atau 20 soal dari bank 90 soal yang dilengkapi pembahasan tiap nomor serta 3 papan skor Top 10 berdasarkan ketepatan dan kecepatan. NETRA dibangun sebagai karya Gelar Karya OBE Program Studi Informatika, FTIK Universitas Pancasakti Tegal (2026).',
       ],
@@ -199,7 +199,7 @@ export const UI_TRANSLATIONS = {
       leaderboardsHeading: 'Sepuluh Besar Tiap Mode',
       leaderboardsSubtitle:
         'Diurutkan berdasarkan ketepatan jawaban tertinggi dan waktu penyelesaian tersingkat.',
-      adminActiveNotice: 'Mode Admin aktif — kendali reset papan peringkat tersedia',
+      adminActiveNotice: 'Mode Admin aktif. Kendali reset papan peringkat tersedia.',
       questionCounter: function (current, total) {
         return 'Nomor ' + current + ' dari ' + total;
       },
@@ -305,9 +305,9 @@ export const UI_TRANSLATIONS = {
   },
 
   en: {
-    appTitle: 'NETRA — Ethical Reasoning & Digital Literacy',
+    appTitle: 'NETRA: Ethical Reasoning & Digital Literacy',
     brandShort: 'NETRA',
-    brandAriaLabel: 'NETRA — Back to Home',
+    brandAriaLabel: 'NETRA, Back to Home',
     nav: {
       home: 'Home',
       articles: 'Articles',
@@ -364,11 +364,11 @@ export const UI_TRANSLATIONS = {
     home: {
       heroTitle: 'See Clearly in the Digital Space',
       heroDescription:
-        'Ethical Reasoning & Digital Literacy — a concise study space for students and the public to verify claims, safeguard accounts, practice Pancasila digital ethics, and sharpen judgment through ranked quizzes.',
+        'Ethical Reasoning & Digital Literacy is a concise study space for students and the public to verify claims, safeguard accounts, practice Pancasila digital ethics, and sharpen judgment through ranked quizzes.',
       aboutEyebrow: 'About NETRA',
       aboutHeading: 'Clear Sight in a Noisy Online World',
       aboutParagraphs: [
-        '"Netra" means the eye or clarity of sight, while echoing "Net" for the connected web. Every day our chats and feeds fill up with forwarded rumors, out-of-context clips, and suspicious links. Without a steady habit of checking sources, anyone—students and the wider public alike—can fall for hoaxes, phishing traps, data leaks, or online harassment.',
+        '"Netra" means the eye or clarity of sight, while echoing "Net" for the connected web. Every day our chats and feeds fill up with forwarded rumors, out-of-context clips, and suspicious links. Without a steady habit of checking sources, anyone (students and the wider public alike) can fall for hoaxes, phishing traps, data leaks, or online harassment.',
         'NETRA (Ethical Reasoning & Digital Literacy) is built as a self-paced, source-backed learning space that reads cleanly on both phones and laptops. Inside, you can read 10 practical guides on fact-checking and account security, search 10 digital glossary entries with real attack patterns and cases, and explore how Pancasila’s five principles and civic rights apply online.',
         'Whenever you want to put your reading to the test, try a randomized 10-, 15-, or 20-question quiz drawn from a 90-question bank, complete with per-item explanations and 3 Top 10 standings ranked by accuracy and speed. NETRA was created for the 2026 OBE Showcase of the Informatics Study Program, FTIK Universitas Pancasakti Tegal.',
       ],
@@ -503,7 +503,7 @@ export const UI_TRANSLATIONS = {
       leaderboardsHeading: 'Top 10 Across All Modes',
       leaderboardsSubtitle:
         'Ranked by highest accuracy first and shortest completion duration second.',
-      adminActiveNotice: 'Admin mode active — standings reset controls enabled',
+      adminActiveNotice: 'Admin mode active. Standings reset controls are enabled.',
       questionCounter: function (current, total) {
         return 'Item ' + current + ' of ' + total;
       },
